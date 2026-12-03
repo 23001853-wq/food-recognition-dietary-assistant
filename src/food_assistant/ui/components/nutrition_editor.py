@@ -16,8 +16,9 @@ def render_estimate(estimate):
     if estimate.get("source_type") == "user_input":
         st.caption("Nguồn: Người dùng nhập (user_input). Không thay đổi dữ liệu USDA.")
     elif estimate.get("source_name"):
+        record_label = "FDC" if estimate["source_name"].startswith("USDA") else "Mã nguồn"
         st.caption(
-            f"Nguồn: {estimate['source_name']} · FDC {estimate['source_record_id']} · "
+            f"Nguồn: {estimate['source_name']} · {record_label} {estimate['source_record_id']} · "
             f"{estimate['source_version']}"
         )
         st.caption(

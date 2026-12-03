@@ -1,0 +1,94 @@
+name: food101-v3-staging
+
+services:
+  postgres:
+    image: postgres:16
+    environment:
+      POSTGRES_USER: food_stage
+      POSTGRES_PASSWORD: ${FOOD_V3_DB_PASSWORD:?Run scripts/start_v3_staging.ps1}
+      POSTGRES_DB: food_assistant_v3_stage
+    volumes:
+      - v3_stage_db:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD", "pg_isready", "-h", "127.0.0.1", "-U", "food_stage", "-d", "food_assistant_v3_stage"]
+      interval: 5s
+      timeout: 5s
+      retries: 12
+
+  backend:
+    image: ${FOOD_V3_IMAGE:-food-assistant-runtime:local}
+    mem_limit: 1024m
+    environment:
+      APP_ENV: staging
+      DATABASE_URL: postgresql+psycopg://food_stage:${FOOD_V3_DB_PASSWORD:?Run scripts/start_v3_staging.ps1}@postgres:5432/food_assistant_v3_stage
+      DEFAULT_MODEL: efficientnet_b0/v3-rtx3050-v1
+      ARTIFACT_ROOT: /app/v3-stage-models
+      MODEL_POINTER: /app/v3-stage-models/staging-only-pointer.json
+      ALLOW_MOCK_AI: "false"
+      INFERENCE_DEVICE: cpu
+      OMP_NUM_THREADS: "2"
+      MKL_NUM_THREADS: "2"
+      PYTHONPATH: /app/src
+      CORS_ORIGINS: '["http://127.0.0.1:8502","http://localhost:8502"]'
+    command:
+      - sh
+      - -ec
+      - |
+        python -c 'from pathlib import Path; from food_assistant.services.model_registry import Release; Release(Path("/app/v3-stage-models/efficientnet_b0/v3-rtx3050-v1"), "cpu")'
+        alembic upgrade head
+        python scripts/seed_database.py
+        exec uvicorn food_assistant.api.main:app --host 0.0.0.0 --port 8000
+    ports:
+      - "127.0.0.1:8001:8000"
+    volumes:
+      - ./src:/app/src:ro
+      - ./migrations:/app/migrations:ro
+      - ./alembic.ini:/app/alembic.ini:ro
+      - ./scripts/seed_database.py:/app/scripts/seed_database.py:ro
+      - ./data/nutrition/v3/source_catalog.csv:/app/data/nutrition/source_catalog.csv:ro
+      - ./data/nutrition/v3/curated_mapping.csv:/app/data/nutrition/curated_mapping.csv:ro
+      - type: bind
+        source: ./staging/label_catalog_v3.json
+        target: /app/data/nutrition/label_catalog.json
+        read_only: true
+        bind:
+          create_host_path: false
+      - type: bind
+        source: ./artifacts/models/food101_v3/efficientnet_b0/v3-rtx3050-v1
+        target: /app/v3-stage-models/efficientnet_b0/v3-rtx3050-v1
+        read_only: true
+        bind:
+          create_host_path: false
+    depends_on:
+      postgres:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8000/health')"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+
+  frontend:
+    image: ${FOOD_V3_IMAGE:-food-assistant-runtime:local}
+    mem_limit: 768m
+    environment:
+      APP_ENV: staging
+      API_BASE_URL: http://backend:8000
+      PYTHONPATH: /app/src
+    command: ["streamlit", "run", "src/food_assistant/app.py", "--server.address=0.0.0.0"]
+    ports:
+      - "127.0.0.1:8502:8501"
+    volumes:
+      - ./src:/app/src:ro
+      - ./.streamlit:/app/.streamlit:ro
+    depends_on:
+      backend:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8501/_stcore/health')"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+
+volumes:
+  v3_stage_db:

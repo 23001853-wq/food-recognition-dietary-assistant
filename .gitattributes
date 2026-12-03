@@ -1,0 +1,7 @@
+# Historical evidence must retain the exact source bytes recorded in its index.
+evidence/** -text
+
+# The published manifest and sealed reports are verified by SHA-256.
+/data/splits/v3/** -text
+/artifacts/reports/food101_v3/** -text
+/docs/ml/full_v3_101class_training_protocol_v1.md -text

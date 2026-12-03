@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "source_commit": "79d72e1c5634c7c2f61cc4d31f59100fd56557ca",
+  "scope": "historical evidence, not a new execution or V3 model evaluation",
+  "files": [
+    {
+      "source_path": "data/reports/elt/v2/phase_2_5_verification_retry/food101_report.json",
+      "source_git_blob": "7d35572d34b7a01c8efc78cc44c01675d23fc999",
+      "source_sha256": "d2bc1bfe341d0da7a16b8c6c3ce5d8b76ac200c57c3c5d1c32098479ad5e5748",
+      "source_bytes": 3793743,
+      "stored_path": "data/reports/elt/v2/phase_2_5_verification_retry/food101_report.json.gz",
+      "stored_sha256": "a3aec2ecb5ac4462ca5b51c73b7f9b666be8ef56b20d7e247228474f6cf7c901",
+      "encoding": "gzip"
+    }
+  ]
+}

@@ -1,5 +1,83 @@
 # Test report — 2026-10-31
 
+## Danh mục dinh dưỡng Food-101 V3 — 2026-12-03
+
+- PASS 28 kiểm thử pytest trong 11.13 giây. Có một cảnh báo deprecation
+  từ Starlette TestClient.
+- PASS staging ở cổng 8001 và web chính ở cổng 8000. Mỗi môi trường khớp
+  101 lớp và 404 phản hồi khẩu phần, gồm Nhỏ, Vừa, Lớn, gram tùy chỉnh.
+  Kiểm tra gram, kcal, ba macro, mã, phiên bản và URL nguồn.
+- PASS nhận diện thật trên staging với EfficientNet-B0 V3. Mẫu Takoyaki
+  trả ba kết quả, sau đó lưu và đọc lại bữa ăn với 120 g và 180.00 kcal.
+  Dashboard cập nhật và bản ghi thử được dọn khỏi nhật ký staging.
+- PASS đối chiếu trước/sau. Mỗi môi trường giữ nguyên hồ sơ 10 món cũ,
+  danh mục mô hình và nhật ký trong khoảng 2024–2026 (1 bản ghi staging,
+  5 bản ghi web chính). Health check Streamlit ở cả hai môi trường trả `ok`.
+- PASS định dạng điểm gần 1, điểm dương rất nhỏ và số 0 thật. Mẫu staging
+  trả `1.0`, `2.994990713767187e-11`, `1.6903907093523962e-11` từ API.
+  Container web chính đã nạp thành phần hiển thị mới.
+
+```powershell
+$env:PYTHONPATH = Join-Path (Get-Location) 'src'
+& .\.venv\Scripts\python.exe -B -m pytest -q tests/unit/test_nutrition_v3.py tests/unit/test_nutrition_catalog.py tests/unit/test_nutrition.py tests/integration/test_automatic_nutrition.py tests/integration/test_camera_flow.py tests/integration/test_diary_presentation.py
+& .\.venv\Scripts\python.exe -B scripts/check_nutrition.py --v3 --base-url http://127.0.0.1:8001
+& .\.venv\Scripts\python.exe -B scripts/check_nutrition.py --v3 --base-url http://127.0.0.1:8000
+```
+
+## ResNet18 / HOG+SVM 101-class preparation — 2026-11-01
+
+Actually executed (preflight only, sequential):
+
+```powershell
+& .\.venv-cuda\Scripts\python.exe scripts/train_resnet18.py --config configs/food101_101/resnet18_rtx3050.yaml --manifest-dir data/splits/food101-101-v2 --output-root artifacts/models/food101_101 --check-batch
+& .\.venv\Scripts\python.exe scripts/train_hog_svm.py --config configs/food101_101/hog_svm.yaml --manifest-dir data/splits/food101-101-v2 --output-root artifacts/models/food101_101 --check-batch
+& .\.venv\Scripts\python.exe -m pytest tests/unit/test_full101_training.py tests/unit/test_gpu_training_helpers.py tests/unit/test_poc_preprocessing.py -q
+```
+
+PASS: ResNet18 real GPU batch[4,101], AMPfloat16, loss4.580078125, finite gradients and
+one disposable optimizer step, no checkpoint/validation/test evaluation. Peak allocated
+236.81MiB/reserved262MiB in probe, not a guarantee for full-run total VRAM use.
+Evidence: artifacts/reports/food101_101/resnet18/preflight_20261101T105943852482.json.
+
+PASS: HOG four train images -> [4,1764], all classIDs0–100 in train/validation, no fit
+or test image opened. Evidence: artifacts/reports/food101_101/hog_svm/
+preflight_20261101T110020060072.json. Resource profile is64x64, different from POC128.
+
+15 tests passed in5.08s: added common frozen-config contract, finite HOG1764 features,
+and low-memory guard rejecting a simulated1GiB and accepting6GiB without allocations.
+Existing checkpoint, accumulation and POC transform tests remain passing. PowerShell
+parser and targeted Ruff passed. No full training launched; full HOG fit RAM usage,
+runtime and convergence remain unverified until the user executes the job. RAM guard
+requires5GiB currently available after metadata loading. No dependency installs/downloads.
+
+## EfficientNet-B0 101-class preparation — 2026-11-01
+
+Actual one-batch GPU command (no epoch loop or checkpoint export):
+
+```powershell
+& .\.venv-cuda\Scripts\python.exe scripts/train_efficientnet_b0.py --config configs/food101_101/efficientnet_b0_rtx3050.yaml --manifest-dir data/splits/food101-101-v2 --output-root artifacts/models/food101_101 --check-batch
+```
+
+PASS: RTX3050Ti Laptop 4GB, cached ImageNet weights, true training DataLoader batch4,
+fixed-label targets [33,37,53,67], [4,101] output, AMP float16, finite loss/gradients,
+one disposable in-memory AdamW step. Loss4.626953125 is a preflight batch loss, not
+validation accuracy. Peak allocated220.43MiB/reserved246MiB. No checkpoints saved,
+no validation/test evaluation and pointer unchanged. JSON evidence is in
+artifacts/reports/food101_101/efficientnet_b0/preflight_20261101T053508638078.json.
+
+```powershell
+& .\.venv\Scripts\python.exe -m pytest tests/unit/test_full101_training.py tests/unit/test_gpu_training_helpers.py tests/unit/test_poc_preprocessing.py -q
+```
+
+12 passed (4.78s final selected run), with no food-model training. Tests cover cached
+manifest reuse without raw image opening, invalid label order/path/SHA leakage,
+initial and epoch checkpoint payload restoration, accumulation math, atomic saves,
+weights-only RNG payloads and existing POC transform/EXIF behavior. PowerShell parser
+validated launcher syntax; targeted Ruff passed. Not run: full training launcher, epoch
+training, GPU resume from a full trained checkpoint, full test suite or test-set Evaluate.
+Epoch-level resume is prepared/tested at payload/contract level, not claimed as an
+already-completed 101-class training experiment. Existing PyTorch packages/cache reused.
+
 ## Latest midterm notebook checks — actual execution
 
 Executed in existing CPU .venv, no package installation:

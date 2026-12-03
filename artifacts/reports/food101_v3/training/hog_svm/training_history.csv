@@ -1,0 +1,3 @@
+epoch,trial_C,train_loss,val_macro_f1,fit_seconds,iterations,converged
+0,0.1,,0.03622083608794295,11848.50268939999,10,True
+1,1.0,,0.03657010626020099,11504.900772699999,12,True

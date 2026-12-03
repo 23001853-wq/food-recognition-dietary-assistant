@@ -1,0 +1,15 @@
+{
+  "scope": "V2/V3 manifests: current row SHA, not new raw-image rehash",
+  "v2_exact_duplicate_groups": 6,
+  "v2_cross_split_duplicate_groups": 0,
+  "v3_exact_duplicate_groups": 0,
+  "v3_same_label_groups_removed": 4,
+  "v3_label_conflict_groups": 2,
+  "v3_quarantined_references": 4,
+  "raw_historical_only": {
+    "duplicate_groups": 8,
+    "official_train_test_leakage_groups": 2
+  },
+  "near_duplicate_full_scan": "NOT RUN",
+  "capture_group_independence": "NOT EVALUABLE"
+}

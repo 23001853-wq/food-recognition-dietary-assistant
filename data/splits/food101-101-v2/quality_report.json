@@ -1,0 +1,42 @@
+{
+  "dataset_version": "food101-101-v2",
+  "root": "D:\\food-recognition-dietary-assistant\\food-recognition-dietary-assistant\\data\\raw\\food-101",
+  "seed": 42,
+  "prepared_at": "2026-11-01T05:25:58.938267+00:00",
+  "image_count": 100998,
+  "class_count": 101,
+  "split_counts": {
+    "train": 60598,
+    "test": 25250,
+    "val": 15150
+  },
+  "excluded_images": 2,
+  "official_test_preserved": true,
+  "duplicate_paths": 0,
+  "cross_split_SHA256_groups": 0,
+  "remaining_duplicate_groups": 6,
+  "conflicting_label_groups_retained_in_train": 2,
+  "warning": "Identical content has different source labels in two train-only groups; no relabeling performed",
+  "audit_reused": "D:\\food-recognition-dietary-assistant\\food-recognition-dietary-assistant\\artifacts\\reports\\food101_audit\\run_20261101T051409_459684Z",
+  "source_audit_checksums": {
+    "audit.log": "f40665bb3b4dd90055ad7e61a35c83d9024a1b682ecf2cf49157202b5e20fc40",
+    "duplicates.csv": "bac2a9549ad3b1eb4872fdd66921fd229a8c689eb5d65b4d4b86e6ccecf7857a",
+    "duplicates.json": "e3bc246a730769cf976f2c5f05593b5d7af6c34844c9c597ae089952a5395445",
+    "image_inventory.csv": "8849abad04099603468d9681fa126500006ef3c82153fda2fcdb7c59fe85d6d1",
+    "image_issues.csv": "418b9b6e7c9132241bbaf52d55110ed6571f08a554a3576277a748f30874ef8a",
+    "image_issues.json": "f1786aeade6124aa8105d3d06f303778dfab9aa5aa7d543ddd6aee84ad9dda3a",
+    "missing_images.csv": "5d8a88bbe18442d4bab7f7d7c702ac6984d494bc8cf7d9341b7b1fad8b3135e1",
+    "per_class.csv": "56a3516ecf00fdd18694c59d0e1e06ee7f6a31207de3f7c8b324767104764b63",
+    "summary.json": "d1b7d3a237655e7cc02e068ed592698a263cf2497bb7960ec66a426c93842ebc"
+  },
+  "raw_pixels_rescanned": 0,
+  "raw_checksums_rechecked": 117,
+  "existence_and_mtime_checked": 101000,
+  "full_SHA_verification_basis": "cached inventory from complete audit",
+  "validation_fraction": 0.2,
+  "method": "seeded SHA-grouped class-stratified development split; exclude train/test matches",
+  "source": "Food-101 official ETH release",
+  "ready_for_training_101": true,
+  "readiness": "READY_WITH_LABEL_QUALITY_WARNINGS",
+  "report_dir": "D:\\food-recognition-dietary-assistant\\food-recognition-dietary-assistant\\artifacts\\reports\\food101_audit\\preparation_20261101T052510_394668Z"
+}

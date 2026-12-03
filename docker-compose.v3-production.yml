@@ -1,0 +1,29 @@
+# Apply with docker-compose.yml to enable the verified V3 release on the existing backend.
+services:
+  backend:
+    mem_limit: 1024m
+    environment:
+      DEFAULT_MODEL: production
+      ARTIFACT_ROOT: /app/artifacts/v3-deployment/models
+      MODEL_POINTER: /app/artifacts/v3-deployment/current.json
+      INFERENCE_DEVICE: cpu
+      PYTHONPATH: /app/src
+      OMP_NUM_THREADS: "2"
+      MKL_NUM_THREADS: "2"
+    volumes:
+      - ./src:/app/src:ro
+      - ./scripts/seed_database.py:/app/scripts/seed_database.py:ro
+      - ./data/nutrition/v3/source_catalog.csv:/app/data/nutrition/source_catalog.csv:ro
+      - ./data/nutrition/v3/curated_mapping.csv:/app/data/nutrition/curated_mapping.csv:ro
+      - type: bind
+        source: ./staging/label_catalog_v3.json
+        target: /app/data/nutrition/label_catalog.json
+        read_only: true
+        bind:
+          create_host_path: false
+  frontend:
+    environment:
+      PYTHONPATH: /app/src
+    volumes:
+      - ./src/food_assistant/ui/components/prediction_card.py:/app/src/food_assistant/ui/components/prediction_card.py:ro
+      - ./src/food_assistant/ui/components/nutrition_editor.py:/app/src/food_assistant/ui/components/nutrition_editor.py:ro

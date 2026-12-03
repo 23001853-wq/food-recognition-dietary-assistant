@@ -222,6 +222,10 @@ __marimo__/
 !/data/raw/.gitkeep
 /data/processed/**
 !/data/processed/.gitkeep
+/data/reports/food101/food101_checkpoint.json
+/data/reports/food101/food101_checkpoint.json.*.pending
+/data/reports/food101/food101_checkpoint.json.pending
+/data/reports/food101/food101_audit.lock
 /data/local_eval/**
 !/data/local_eval/.gitkeep
 /storage/uploads/**
@@ -244,3 +248,21 @@ __marimo__/
 .venv-*/
 .env.*
 !.env.example
+
+# Local prompts, generated reports and resource lock files stay out of source releases.
+/promts/
+/artifacts/reports/
+/data/reports/
+/MODEL_EVALUATION_REPORT.md
+/TEST_REPORT.md
+/docs/evaluation_report.md
+*.lock
+
+# Local V3 deployments and credentials
+/artifacts/v3-deployment/
+/artifacts/feature_cache/
+/artifacts/hog_v3_preflight/
+*.ipynb.bak
+*.sqlite*
+/.cloudflared/
+credentials.json

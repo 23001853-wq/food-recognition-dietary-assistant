@@ -1,0 +1,42 @@
+{
+  "candidate": "artifacts\\models\\food101_v3\\hog_svm\\v3-hog-cpu-20261202_234536_176",
+  "scaler_fit_samples": 68166,
+  "features": 1764,
+  "C": 1.0,
+  "dual": false,
+  "tol": 0.001,
+  "max_iter": 2000,
+  "iterations": 12,
+  "classes": 101,
+  "splits": {
+    "train": {
+      "chunks": 267,
+      "cache_key": "5ecabb8584da237bcf1aaece8fb74ac7ef8c4989c9cbf764a38c30bc49369537",
+      "exact_raw_feature_matches": [
+        "apple_pie/1005649",
+        "edamame/3407635",
+        "omelette/2168761",
+        "waffles/999047"
+      ]
+    },
+    "val": {
+      "chunks": 30,
+      "cache_key": "5710967ee298bf2216c8eea84ab1ee0fdf5ea77a9d9a2529abd5a3190e9bcf54",
+      "exact_raw_feature_matches": [
+        "apple_pie/1014775",
+        "edamame/3371332",
+        "omelette/2071819",
+        "waffles/978448"
+      ]
+    }
+  },
+  "validation_reproduced": {
+    "top1_accuracy": 0.04330604700290468,
+    "macro_precision": 0.03429175834517914,
+    "macro_recall": 0.043321737579163314,
+    "macro_f1": 0.03657010626020099,
+    "sample_count": 7574
+  },
+  "predicted_classes_validation": 101,
+  "status": "PASS"
+}

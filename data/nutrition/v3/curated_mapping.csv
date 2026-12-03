@@ -1,0 +1,102 @@
+dataset_key,source_name,source_record_id,is_default,confidence_note,source_version
+pizza,USDA FoodData Central SR Legacy,170317,true,"Representative cooked regular-crust cheese pizza only; other recipes vary. S/M/L = 100/200/300 g is an explicit demo convention, not a USDA serving measurement. Mapping reviewed against the exact USDA description by the implementation agent.",SR Legacy 2018-04 (FDC 2019 publication)
+apple_pie,USDA FoodData Central SR Legacy,175011,true,"Tham chiếu bánh táo thương mại dùng bột tăng cường vi chất; khác công thức, vỏ bánh hoặc nhân có thể thay đổi dinh dưỡng.",SR Legacy 2018-04 (FDC 2019 publication)
+caesar_salad,USDA FoodData Central FNDDS,2709591,true,"CHỈ tham chiếu Caesar salad KHÔNG SỐT. Nếu món có sốt, thịt gà hoặc topping thêm, hồ sơ này chưa bao gồm các thành phần đó; cần chọn/nhập giá trị phù hợp thay vì coi là toàn bộ món.",FNDDS 2021-2023 (2024-10-31 release)
+cheesecake,USDA FoodData Central SR Legacy,172711,true,"Tham chiếu cheesecake thương mại; topping, đế bánh và công thức kem phô mai có thể khác.",SR Legacy 2018-04 (FDC 2019 publication)
+chicken_curry,USDA FoodData Central FNDDS,2706437,true,"Tham chiếu Chicken curry trong khảo sát USDA, không bao gồm cơm ăn kèm. Tỷ lệ thịt, nước sốt, dầu và nước cốt dừa của món thực tế có thể rất khác.",FNDDS 2021-2023 (2024-10-31 release)
+french_fries,USDA FoodData Central SR Legacy,170698,true,"Tham chiếu khoai tây chiên dầu thực vật, không gồm sốt chấm; khoai nướng/nồi chiên không dầu có thể khác.",SR Legacy 2018-04 (FDC 2019 publication)
+hamburger,USDA FoodData Central SR Legacy,170694,true,"Tham chiếu hamburger gồm bánh mì, một patty thường và gia vị; không đại diện burger nhiều tầng, thêm phô mai hoặc nhiều mayonnaise.",SR Legacy 2018-04 (FDC 2019 publication)
+ice_cream,USDA FoodData Central SR Legacy,167575,true,"Tham chiếu kem vanilla thông thường; không gồm vỏ ốc quế/topping, không đại diện kem ít béo hoặc hương vị khác.",SR Legacy 2018-04 (FDC 2019 publication)
+omelette,USDA FoodData Central SR Legacy,172185,true,"Tham chiếu omelet trứng nguyên quả đã nấu; nhân thịt, phô mai và dầu/bơ thêm có thể làm thay đổi giá trị.",SR Legacy 2018-04 (FDC 2019 publication)
+sushi,USDA FoodData Central FNDDS,2708959,true,"Tham chiếu sushi chưa xác định loại trong khảo sát USDA (NFS); không đại diện chính xác từng loại cuộn, sushi chiên hoặc thêm sốt mayonnaise.",FNDDS 2021-2023 (2024-10-31 release)
+baby_back_ribs,USDA FoodData Central SR Legacy,168377,true,"Phần thịt sườn lưng heo nướng đã bỏ xương, chỉ tính thịt nạc và chưa tính sốt.",SR Legacy 2018-04 (FDC 2019 publication)
+breakfast_burrito,USDA FoodData Central SR Legacy,170787,true,"Biến thể trứng, phô mai và xúc xích.",SR Legacy 2018-04 (FDC 2019 publication)
+chocolate_mousse,USDA FoodData Central SR Legacy,168777,true,Tham chiếu cho biến thể ghi ở tên nguồn. Công thức thực tế có thể khác.,SR Legacy 2018-04 (FDC 2019 publication)
+filet_mignon,USDA FoodData Central SR Legacy,168722,true,"Thăn nội bò đã nướng, không tính sốt.",SR Legacy 2018-04 (FDC 2019 publication)
+foie_gras,USDA FoodData Central SR Legacy,171100,true,"Chỉ phù hợp cho pâté foie gras gan ngỗng hun khói, không đại diện gan áp chảo.",SR Legacy 2018-04 (FDC 2019 publication)
+prime_rib,USDA FoodData Central SR Legacy,168679,true,Tham chiếu cho biến thể ghi ở tên nguồn. Công thức thực tế có thể khác.,SR Legacy 2018-04 (FDC 2019 publication)
+spaghetti_bolognese,USDA FoodData Central SR Legacy,167680,true,"Tham chiếu spaghetti nhà hàng với sốt thịt, công thức Bolognese có thể khác.",SR Legacy 2018-04 (FDC 2019 publication)
+baklava,USDA FoodData Central FNDDS,2708044,true,Tham chiếu cho biến thể ghi ở tên nguồn. Công thức thực tế có thể khác.,FNDDS 2021-2023 (2024-10-31 release)
+beef_tartare,USDA FoodData Central FNDDS,2706394,true,Tham chiếu cho biến thể ghi ở tên nguồn. Công thức thực tế có thể khác.,FNDDS 2021-2023 (2024-10-31 release)
+beignets,USDA FoodData Central FNDDS,2708071,true,Tham chiếu cho biến thể ghi ở tên nguồn. Công thức thực tế có thể khác.,FNDDS 2021-2023 (2024-10-31 release)
+bibimbap,USDA FoodData Central FNDDS,2708950,true,Tham chiếu cho biến thể ghi ở tên nguồn. Công thức thực tế có thể khác.,FNDDS 2021-2023 (2024-10-31 release)
+bread_pudding,USDA FoodData Central FNDDS,2705680,true,Tham chiếu cho biến thể ghi ở tên nguồn. Công thức thực tế có thể khác.,FNDDS 2021-2023 (2024-10-31 release)
+bruschetta,USDA FoodData Central FNDDS,2707652,true,Tham chiếu cho biến thể ghi ở tên nguồn. Công thức thực tế có thể khác.,FNDDS 2021-2023 (2024-10-31 release)
+carrot_cake,USDA FoodData Central FNDDS,2707859,true,Tham chiếu cho biến thể ghi ở tên nguồn. Công thức thực tế có thể khác.,FNDDS 2021-2023 (2024-10-31 release)
+ceviche,USDA FoodData Central FNDDS,2706463,true,Tham chiếu cho biến thể ghi ở tên nguồn. Công thức thực tế có thể khác.,FNDDS 2021-2023 (2024-10-31 release)
+chicken_quesadilla,USDA FoodData Central FNDDS,2708593,true,Tham chiếu cho biến thể ghi ở tên nguồn. Công thức thực tế có thể khác.,FNDDS 2021-2023 (2024-10-31 release)
+chicken_wings,USDA FoodData Central FNDDS,2706063,true,Tham chiếu cánh gà nướng có sốt. Cánh gà chiên có thành phần khác.,FNDDS 2021-2023 (2024-10-31 release)
+chocolate_cake,USDA FoodData Central FNDDS,2707866,true,Bánh chocolate có phủ kem chocolate.,FNDDS 2021-2023 (2024-10-31 release)
+churros,USDA FoodData Central FNDDS,2708070,true,Tham chiếu cho biến thể ghi ở tên nguồn. Công thức thực tế có thể khác.,FNDDS 2021-2023 (2024-10-31 release)
+clam_chowder,USDA FoodData Central FNDDS,2707139,true,Biến thể New England.,FNDDS 2021-2023 (2024-10-31 release)
+club_sandwich,USDA FoodData Central FNDDS,2706993,true,Bánh mì trắng.,FNDDS 2021-2023 (2024-10-31 release)
+crab_cakes,USDA FoodData Central FNDDS,2706549,true,Tham chiếu cho biến thể ghi ở tên nguồn. Công thức thực tế có thể khác.,FNDDS 2021-2023 (2024-10-31 release)
+creme_brulee,USDA FoodData Central FNDDS,2705684,true,Tham chiếu cho biến thể ghi ở tên nguồn. Công thức thực tế có thể khác.,FNDDS 2021-2023 (2024-10-31 release)
+cup_cakes,USDA FoodData Central FNDDS,2707891,true,Cupcake trắng có kem phủ trắng.,FNDDS 2021-2023 (2024-10-31 release)
+deviled_eggs,USDA FoodData Central FNDDS,2707181,true,Tham chiếu cho biến thể ghi ở tên nguồn. Công thức thực tế có thể khác.,FNDDS 2021-2023 (2024-10-31 release)
+donuts,USDA FoodData Central FNDDS,2708062,true,Tham chiếu cho biến thể ghi ở tên nguồn. Công thức thực tế có thể khác.,FNDDS 2021-2023 (2024-10-31 release)
+dumplings,USDA FoodData Central FNDDS,2708708,true,Tham chiếu há cảo/bánh nhân hấp.,FNDDS 2021-2023 (2024-10-31 release)
+edamame,USDA FoodData Central FNDDS,2707436,true,Tham chiếu cho biến thể ghi ở tên nguồn. Công thức thực tế có thể khác.,FNDDS 2021-2023 (2024-10-31 release)
+eggs_benedict,USDA FoodData Central FNDDS,2707180,true,Tham chiếu cho biến thể ghi ở tên nguồn. Công thức thực tế có thể khác.,FNDDS 2021-2023 (2024-10-31 release)
+escargots,USDA FoodData Central FNDDS,2706368,true,Tham chiếu cho biến thể ghi ở tên nguồn. Công thức thực tế có thể khác.,FNDDS 2021-2023 (2024-10-31 release)
+falafel,USDA FoodData Central FNDDS,2707408,true,Tham chiếu cho biến thể ghi ở tên nguồn. Công thức thực tế có thể khác.,FNDDS 2021-2023 (2024-10-31 release)
+french_onion_soup,USDA FoodData Central FNDDS,2710108,true,Tham chiếu cho biến thể ghi ở tên nguồn. Công thức thực tế có thể khác.,FNDDS 2021-2023 (2024-10-31 release)
+french_toast,USDA FoodData Central FNDDS,2708335,true,"French toast thường, chưa gồm syrup hoặc topping.",FNDDS 2021-2023 (2024-10-31 release)
+fried_calamari,USDA FoodData Central FNDDS,2706334,true,Tham chiếu cho biến thể ghi ở tên nguồn. Công thức thực tế có thể khác.,FNDDS 2021-2023 (2024-10-31 release)
+fried_rice,USDA FoodData Central FNDDS,2708952,true,Tham chiếu cho biến thể ghi ở tên nguồn. Công thức thực tế có thể khác.,FNDDS 2021-2023 (2024-10-31 release)
+frozen_yogurt,USDA FoodData Central FNDDS,2705451,true,Tham chiếu cho biến thể ghi ở tên nguồn. Công thức thực tế có thể khác.,FNDDS 2021-2023 (2024-10-31 release)
+garlic_bread,USDA FoodData Central FNDDS,2707626,true,Tham chiếu cho biến thể ghi ở tên nguồn. Công thức thực tế có thể khác.,FNDDS 2021-2023 (2024-10-31 release)
+gnocchi,USDA FoodData Central FNDDS,2708722,true,"Gnocchi khoai tây, chưa tính sốt thêm.",FNDDS 2021-2023 (2024-10-31 release)
+greek_salad,USDA FoodData Central FNDDS,2709830,true,Bản ghi không có sốt trộn salad.,FNDDS 2021-2023 (2024-10-31 release)
+grilled_cheese_sandwich,USDA FoodData Central FNDDS,2705801,true,Tham chiếu cho biến thể ghi ở tên nguồn. Công thức thực tế có thể khác.,FNDDS 2021-2023 (2024-10-31 release)
+grilled_salmon,USDA FoodData Central FNDDS,2706287,true,Tham chiếu cho biến thể ghi ở tên nguồn. Công thức thực tế có thể khác.,FNDDS 2021-2023 (2024-10-31 release)
+guacamole,USDA FoodData Central FNDDS,2709307,true,Tham chiếu cho biến thể ghi ở tên nguồn. Công thức thực tế có thể khác.,FNDDS 2021-2023 (2024-10-31 release)
+gyoza,USDA FoodData Central FNDDS,2708705,true,"Tham chiếu bánh nhân chiên/pot sticker, khác gyoza hấp hoặc nhân chay.",FNDDS 2021-2023 (2024-10-31 release)
+hot_and_sour_soup,USDA FoodData Central FNDDS,2707136,true,Tham chiếu cho biến thể ghi ở tên nguồn. Công thức thực tế có thể khác.,FNDDS 2021-2023 (2024-10-31 release)
+hot_dog,USDA FoodData Central FNDDS,2707056,true,Gồm xúc xích và bánh mì trắng.,FNDDS 2021-2023 (2024-10-31 release)
+huevos_rancheros,USDA FoodData Central FNDDS,2707191,true,Tham chiếu cho biến thể ghi ở tên nguồn. Công thức thực tế có thể khác.,FNDDS 2021-2023 (2024-10-31 release)
+hummus,USDA FoodData Central FNDDS,2707402,true,Tham chiếu cho biến thể ghi ở tên nguồn. Công thức thực tế có thể khác.,FNDDS 2021-2023 (2024-10-31 release)
+lasagna,USDA FoodData Central FNDDS,2708750,true,Biến thể có thịt.,FNDDS 2021-2023 (2024-10-31 release)
+macaroni_and_cheese,USDA FoodData Central FNDDS,2708811,true,Tham chiếu cho biến thể ghi ở tên nguồn. Công thức thực tế có thể khác.,FNDDS 2021-2023 (2024-10-31 release)
+miso_soup,USDA FoodData Central FNDDS,2707455,true,"Tham chiếu súp miso hoặc đậu phụ, không tính đồ ăn kèm.",FNDDS 2021-2023 (2024-10-31 release)
+mussels,USDA FoodData Central FNDDS,2706350,true,Tham chiếu cho biến thể ghi ở tên nguồn. Công thức thực tế có thể khác.,FNDDS 2021-2023 (2024-10-31 release)
+nachos,USDA FoodData Central FNDDS,2708576,true,Tham chiếu cho biến thể ghi ở tên nguồn. Công thức thực tế có thể khác.,FNDDS 2021-2023 (2024-10-31 release)
+onion_rings,USDA FoodData Central FNDDS,2710055,true,Tham chiếu cho biến thể ghi ở tên nguồn. Công thức thực tế có thể khác.,FNDDS 2021-2023 (2024-10-31 release)
+oysters,USDA FoodData Central FNDDS,2706351,true,"Tham chiếu phần thịt hàu sống, không gồm vỏ hay topping.",FNDDS 2021-2023 (2024-10-31 release)
+pad_thai,USDA FoodData Central FNDDS,2708804,true,Tham chiếu cho biến thể ghi ở tên nguồn. Công thức thực tế có thể khác.,FNDDS 2021-2023 (2024-10-31 release)
+paella,USDA FoodData Central FNDDS,2706723,true,Tham chiếu cho biến thể ghi ở tên nguồn. Công thức thực tế có thể khác.,FNDDS 2021-2023 (2024-10-31 release)
+pancakes,USDA FoodData Central FNDDS,2708294,true,Tham chiếu cho biến thể ghi ở tên nguồn. Công thức thực tế có thể khác.,FNDDS 2021-2023 (2024-10-31 release)
+peking_duck,USDA FoodData Central FNDDS,2706139,true,"Ước tính cho thịt vịt quay có da, không áp cho cả phần có bánh cuốn và sốt.",FNDDS 2021-2023 (2024-10-31 release)
+pho,USDA FoodData Central FNDDS,2707124,true,"Biến thể phở có thịt, không tính rau/sốt thêm.",FNDDS 2021-2023 (2024-10-31 release)
+pork_chop,USDA FoodData Central FNDDS,2705866,true,Tham chiếu cho biến thể ghi ở tên nguồn. Công thức thực tế có thể khác.,FNDDS 2021-2023 (2024-10-31 release)
+pulled_pork_sandwich,USDA FoodData Central FNDDS,2706975,true,Biến thể sandwich thịt heo BBQ trên bánh mì trắng.,FNDDS 2021-2023 (2024-10-31 release)
+ramen,USDA FoodData Central FNDDS,2709153,true,Tham chiếu cho biến thể ghi ở tên nguồn. Công thức thực tế có thể khác.,FNDDS 2021-2023 (2024-10-31 release)
+ravioli,USDA FoodData Central FNDDS,2708760,true,Chưa tính sốt.,FNDDS 2021-2023 (2024-10-31 release)
+red_velvet_cake,USDA FoodData Central FNDDS,2707884,true,Tham chiếu cho biến thể ghi ở tên nguồn. Công thức thực tế có thể khác.,FNDDS 2021-2023 (2024-10-31 release)
+samosa,USDA FoodData Central FNDDS,2708730,true,Tham chiếu cho biến thể ghi ở tên nguồn. Công thức thực tế có thể khác.,FNDDS 2021-2023 (2024-10-31 release)
+scallops,USDA FoodData Central FNDDS,2706357,true,Tham chiếu cho biến thể ghi ở tên nguồn. Công thức thực tế có thể khác.,FNDDS 2021-2023 (2024-10-31 release)
+spring_rolls,USDA FoodData Central FNDDS,2708704,true,"Chỉ áp cho gỏi cuốn bánh tráng không chiên, có rau và thịt/tôm.",FNDDS 2021-2023 (2024-10-31 release)
+steak,USDA FoodData Central FNDDS,2705824,true,Tham chiếu cho biến thể ghi ở tên nguồn. Công thức thực tế có thể khác.,FNDDS 2021-2023 (2024-10-31 release)
+strawberry_shortcake,USDA FoodData Central FNDDS,2707896,true,Tham chiếu cho biến thể ghi ở tên nguồn. Công thức thực tế có thể khác.,FNDDS 2021-2023 (2024-10-31 release)
+tacos,USDA FoodData Central FNDDS,2708514,true,Tham chiếu cho biến thể ghi ở tên nguồn. Công thức thực tế có thể khác.,FNDDS 2021-2023 (2024-10-31 release)
+tiramisu,USDA FoodData Central FNDDS,2705702,true,Tham chiếu cho biến thể ghi ở tên nguồn. Công thức thực tế có thể khác.,FNDDS 2021-2023 (2024-10-31 release)
+waffles,USDA FoodData Central FNDDS,2708312,true,Tham chiếu cho biến thể ghi ở tên nguồn. Công thức thực tế có thể khác.,FNDDS 2021-2023 (2024-10-31 release)
+poutine,Health Canada,6772,true,Poutine theo Health Canada. Dữ liệu công bố cho 165 g được quy đổi về 100 g.,Nutrient Value of Some Common Foods 2008
+beef_carpaccio,ANSES Ciqual,25538,true,"Bò carpaccio kiểu Ciqual, gồm dầu, rau thơm và phô mai.",2025
+beet_salad,ANSES Ciqual,26258,true,"Salad củ dền đóng gói có sốt, theo công thức Ciqual.",2025
+cannoli,CIBO Espresso,cannoli-siciliani,true,Cannoli Siciliani theo công thức của CIBO Espresso.,Nutrition and allergens sheet
+caprese_salad,UC San Diego HDH Dining,041145,true,Caprese theo công thức phục vụ tại UC San Diego.,Dining nutrition label
+cheese_plate,Woolworths NZ / Chrystal,331692,true,"Khay bốn loại phô mai theo nhãn sản phẩm, chưa gồm bánh quy hoặc trái cây. Năng lượng 1800 kJ/100 g được đổi sang kcal.",Product nutrition label
+croque_madame,ANSES Ciqual,25542,true,Croque-madame làm tại nhà theo công thức Ciqual.,2025
+fish_and_chips,On The Menu / Ritchies,pub-faves-320g,true,"Suất cá tẩm bột và khoai tây kèm sốt, đậu Hà Lan và cà rốt. Năng lượng 538 kJ/100 g được đổi sang kcal.",Product nutrition label
+lobster_bisque,Sysco,14693,true,Súp kem tôm hùm theo bảng kỹ thuật sản phẩm Sysco.,Technical sheet 2026-02-09
+lobster_roll_sandwich,USDA FoodData Central Branded,2089970,true,"Bánh mì kẹp tôm hùm có thêm tôm và sốt cay, theo nhãn trong USDA.",2021-10-28
+macarons,ANSES Ciqual,23024,true,Bánh macaron mềm có nhân mứt hoặc kem.,2025
+panna_cotta,ANSES Ciqual,19685,true,Panna cotta dùng lạnh có trái cây hoặc caramel.,2025
+risotto,UK CoFID,11-999,true,"Risotto cơ bản làm tại nhà theo CoFID, chưa tính thịt hoặc hải sản thêm.",2021
+sashimi,Taverna Racilor,tuna-sashimi,true,"Sashimi cá ngừ theo menu Taverna Racilor, thành phần thay đổi với cá và đồ ăn kèm.",Nutrition menu 2023
+seaweed_salad,University of Maryland Dining,090572,true,Salad rong biển wakame có sốt mè theo công thức phục vụ tại UMD.,Dining nutrition label
+shrimp_and_grits,USDA FoodData Central Branded,2120942,true,Tôm ăn với grits theo nhãn Harris Teeter trong USDA.,2021-10-28
+spaghetti_carbonara,ANSES Ciqual,25135,true,"Pasta carbonara đóng gói theo Ciqual, bao gồm spaghetti hoặc tagliatelle.",2025
+takoyaki,Nissui,4902150664216,true,"Viên bạch tuộc takoyaki Nissui, chưa tính sốt hoặc topping thêm.",Product nutrition label
+tuna_tartare,Ittica Brianza,tartare-di-tonno,true,"Cá ngừ tartare theo nhãn, chưa tính sốt hoặc nguyên liệu thêm.",Product nutrition label

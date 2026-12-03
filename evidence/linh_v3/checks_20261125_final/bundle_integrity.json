@@ -1,0 +1,157 @@
+{
+  "status": "PASS",
+  "files": [
+    {
+      "source_path": "MODEL_EVALUATION_REPORT.md",
+      "status": "PASS"
+    },
+    {
+      "source_path": "TEST_REPORT.md",
+      "status": "PASS"
+    },
+    {
+      "source_path": "artifacts/reports/elt/baseline.md",
+      "status": "PASS"
+    },
+    {
+      "source_path": "artifacts/reports/elt/phase_3_extract.md",
+      "status": "PASS"
+    },
+    {
+      "source_path": "artifacts/reports/elt/phase_4_5_demos_final2/food_image_color_spaces.png",
+      "status": "PASS"
+    },
+    {
+      "source_path": "artifacts/reports/elt/phase_4_5_demos_final2/food_image_geometry.png",
+      "status": "PASS"
+    },
+    {
+      "source_path": "artifacts/reports/elt/phase_4_5_demos_final2/food_image_morphology.png",
+      "status": "PASS"
+    },
+    {
+      "source_path": "artifacts/reports/elt/phase_4_5_demos_final2/food_image_pixel_ops.png",
+      "status": "PASS"
+    },
+    {
+      "source_path": "artifacts/reports/elt/phase_4_5_demos_final2/food_image_processing.png",
+      "status": "PASS"
+    },
+    {
+      "source_path": "artifacts/reports/elt/phase_4_5_demos_final2/metrics.json",
+      "status": "PASS"
+    },
+    {
+      "source_path": "artifacts/reports/elt/phase_4_5_demos_final2/near_duplicate_fixtures.png",
+      "status": "PASS"
+    },
+    {
+      "source_path": "artifacts/reports/elt/phase_4_5_demos_final2/train_augmentation.png",
+      "status": "PASS"
+    },
+    {
+      "source_path": "artifacts/reports/elt/phase_4_5_ml_image_processing.md",
+      "status": "PASS"
+    },
+    {
+      "source_path": "artifacts/reports/elt/phase_4_5_real_v3_smoke.md",
+      "status": "PASS"
+    },
+    {
+      "source_path": "artifacts/reports/elt/phase_4_5_real_v3_smoke_final2/real_v3_edges_regions.png",
+      "status": "PASS"
+    },
+    {
+      "source_path": "artifacts/reports/elt/phase_4_5_real_v3_smoke_final2/real_v3_near_duplicate.png",
+      "status": "PASS"
+    },
+    {
+      "source_path": "artifacts/reports/elt/phase_4_5_real_v3_smoke_final2/real_v3_processing.png",
+      "status": "PASS"
+    },
+    {
+      "source_path": "artifacts/reports/elt/phase_4_5_real_v3_smoke_final2/sample_manifest/dataset_manifest.csv",
+      "status": "PASS"
+    },
+    {
+      "source_path": "artifacts/reports/elt/phase_4_5_real_v3_smoke_final2/sample_manifest/dataset_metadata.json",
+      "status": "PASS"
+    },
+    {
+      "source_path": "artifacts/reports/elt/phase_4_5_real_v3_smoke_final2/sample_manifest/labels.json",
+      "status": "PASS"
+    },
+    {
+      "source_path": "artifacts/reports/elt/phase_4_5_real_v3_smoke_final2/sampling_metadata.json",
+      "status": "PASS"
+    },
+    {
+      "source_path": "artifacts/reports/elt/phase_4_5_real_v3_smoke_final2/smoke_metrics.json",
+      "status": "PASS"
+    },
+    {
+      "source_path": "artifacts/reports/elt/phase_4_full_v3_validation.md",
+      "status": "PASS"
+    },
+    {
+      "source_path": "artifacts/reports/elt/phase_4_full_v3_validation_final.md",
+      "status": "PASS"
+    },
+    {
+      "source_path": "artifacts/reports/elt/phase_4_full_v3_validation_retry.md",
+      "status": "PASS"
+    },
+    {
+      "source_path": "artifacts/reports/experiment_comparison.csv",
+      "status": "PASS"
+    },
+    {
+      "source_path": "artifacts/reports/experiment_comparison.md",
+      "status": "PASS"
+    },
+    {
+      "source_path": "artifacts/reports/poc10-rtx3050-v1/frozen_protocol.json",
+      "status": "PASS"
+    },
+    {
+      "source_path": "data/reports/elt/v2/phase_2_5_verification_retry/food101_checkpoint.json",
+      "status": "PASS"
+    },
+    {
+      "source_path": "data/reports/elt/v2/phase_2_5_verification_retry/food101_report.json",
+      "status": "PASS"
+    },
+    {
+      "source_path": "data/reports/elt/v2/phase_2_5_verification_retry/food101_report.md",
+      "status": "PASS"
+    },
+    {
+      "source_path": "data/reports/elt/v2/phase_2_6/clean_split_v2_report.json",
+      "status": "PASS"
+    },
+    {
+      "source_path": "data/reports/elt/v2/phase_2_6_analysis/phase_2_6_report.md",
+      "status": "PASS"
+    },
+    {
+      "source_path": "data/reports/elt/v3/phase_2_7/excluded_images.json",
+      "status": "PASS"
+    },
+    {
+      "source_path": "data/reports/elt/v3/phase_2_7/failure_report.json",
+      "status": "PASS"
+    },
+    {
+      "source_path": "data/reports/elt/v3/phase_2_7/label_conflicts.json",
+      "status": "PASS"
+    },
+    {
+      "source_path": "data/reports/elt/v3/phase_2_7/phase_2_7_report.md",
+      "status": "PASS"
+    },
+    {
+      "source_path": "data/reports/elt/v3/phase_2_7/quality_report.json",
+      "status": "PASS"
+    }
+  ]
+}

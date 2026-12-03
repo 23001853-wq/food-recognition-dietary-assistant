@@ -1,0 +1,5 @@
+{
+  "linh_protected_tracked_diff": "",
+  "status": "PASS",
+  "method": "git diff HEAD on protected paths; no images/checkpoints written by this task"
+}

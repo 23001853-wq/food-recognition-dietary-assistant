@@ -1,0 +1,7 @@
+{
+  "confusion_matrix.csv": "bdc62d99fc22fdc6147f742451cbe1c4c97af18a22c2d4e8fc452b3f2c6766d6",
+  "confusion_matrix.png": "11ec1bb665fa922f0df895522a8b46fab21da3ce5412ce4922a0bea502ee5e9a",
+  "metrics.json": "645dcf61157e5f803fa17fbf91a18eb9dd48ad046cbc34fcd913b9cae38e7a72",
+  "per_class_metrics.csv": "1892d37af9e4b0a7b26a75958120015cfeaa9dded767fe0d314bf67d63cbf116",
+  "predictions.csv": "1b65c9f4731405123f4ef8250c956bfc751531525bc52e7aa39794f9a0a4b588"
+}

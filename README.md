@@ -1,13 +1,19 @@
 # Food Recognition & Dietary Assistant
 
+## Project 18 · Bản nộp giữa kỳ Food-101 V3
+
+- [Notebook tổng hợp](notebooks/Project18_Food101.ipynb) có sẵn kết quả để xem.
+- [Cài đặt và tái lập trên một máy mới](MIDTERM_V3.md).
+- [Báo cáo đánh giá chính thức](artifacts/reports/food101_v3/evaluation/test_20261203/REPORT.md).
+
 **Tiếp tục từ trạng thái hiện tại:** đọc [RUN_COMMANDS.md](RUN_COMMANDS.md).
 Tác vụ dài được bạn chủ động chạy từng bước trong Terminal; script tổng hợp mặc định chỉ in lệnh.
 
-**POC AI thật hiện tại:** production `efficientnet_b0/poc10-rtx3050-v1` đã có checkpoint
+**Kết quả POC trước V3:** production `efficientnet_b0/poc10-rtx3050-v1` đã có checkpoint
 và kết quả test được lưu (Accuracy 89.80%). Phiên bổ sung Nutrition không huấn luyện
 hoặc đánh giá lại model. Hướng dẫn training độc lập giữ tại [POC_REAL_AI.md](POC_REAL_AI.md).
 
-**Dinh dưỡng tự động cho 10 lớp:** xem [NUTRITION_GUIDE.md](NUTRITION_GUIDE.md) để
+**Dinh dưỡng trong POC trước V3:** xem [NUTRITION_GUIDE.md](NUTRITION_GUIDE.md) để
 nạp catalog USDA, khởi động lại ứng dụng và kiểm tra Hamburger/Kem/Pizza. Gram S/M/L
 là quy ước thiết kế có ghi chú; không đo khối lượng bằng ảnh. Không cần migration mới.
 

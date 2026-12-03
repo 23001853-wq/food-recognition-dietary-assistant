@@ -1,0 +1,193 @@
+{
+  "schema": 1,
+  "dataset": "Food-101 V3",
+  "counts": {
+    "train": 68166,
+    "val": 7574,
+    "test": 25250
+  },
+  "manifest_files": {
+    "dataset_manifest.csv": "f135b5492bc3767a5f18268838de67a5535004f8d361c3a659ff9946d4f9f3c4",
+    "labels.json": "36644eecc29c8561db2315fd075fea64c84e9af1cadcc318298bbacf7b97799e",
+    "dataset_metadata.json": "3eb055a85183552790c02560f56f330004c039939ed0e8cfe29357e7a4a8ee03",
+    "test.csv": "20463d2b878ac115ce24006256e4a5722e5305949e17ff28d477f2bcceb770ed"
+  },
+  "selection": "highest saved validation Macro-F1; validation latency if tied",
+  "preferred_model": "efficientnet_b0",
+  "evaluation": {
+    "device": "cpu",
+    "batch_size": 1,
+    "torch_threads": 2,
+    "native_threads": 2,
+    "warmup_count": 5,
+    "top_k": 3,
+    "latency_scope": "Release.predict on decoded RGB, including preprocessing and top-3",
+    "latency_excludes": "cold load, file read, SHA-256, EXIF transpose and RGB decode",
+    "image_integrity": "SHA-256 of every evaluated image before prediction"
+  },
+  "runtime": {
+    "python": "3.11.0",
+    "opencv": "4.11.0",
+    "numpy": "1.26.4",
+    "Pillow": "11.3.0",
+    "scikit-learn": "1.7.2",
+    "scikit-image": "0.26.0",
+    "torch": "2.9.1",
+    "torchvision": "0.24.1",
+    "joblib": "1.5.2",
+    "matplotlib": "3.11.2",
+    "threadpoolctl": "3.6.0"
+  },
+  "sources": {
+    "scripts/evaluate_food101_v3.py": "4c1ad12547b2a2a9d419e5044ef87b1b5b186afe0f906ef1aa59968f501da8e7",
+    "src/food_assistant/services/model_registry.py": "59c07fa7311f4be1de156ac819e7daa63879b23bdf9bfe938e21ff98b9b726d5",
+    "src/food_assistant/ml/model_factory.py": "398633577b7f3d6fd45411a2bf29ca8238cf5afda62142b914388edbb9afa180",
+    "src/food_assistant/ml/transforms.py": "d7148002cd85d01b1bd1334f0d3e5a739ad295cf95e84bc407c6e17cb6c6c2b0",
+    "src/food_assistant/ml/hog_features.py": "809b605a61c950946ee4430a4a8188a1b7f48ffc7c18b3c257ad6c0266158f85",
+    "src/food_assistant/ml/metrics.py": "908c6446590134d70cacb84f94757b15392742f103f37dc95412aa8a0da278df"
+  },
+  "candidates": [
+    {
+      "model": "efficientnet_b0",
+      "run_id": "v3-rtx3050-v1",
+      "path": "artifacts/models/food101_v3/efficientnet_b0/v3-rtx3050-v1",
+      "weights_bytes": 16846859,
+      "seal_sha256": "eda5379aed99fba03f1f78b63d9255ab8ae8acf2c54fd59cab195049133c038d",
+      "sealed_files": {
+        "class_to_idx.json": "d40d4ae021e0a8d48ba7f39b80e3fdeda4e66ec1aa7ba9352edcab0a828a4c45",
+        "idx_to_class.json": "14f3cdd7647faf3c08232dc39443d25e977bfa8f29d8372995bbc0ccbf98faba",
+        "labels.json": "b80ce882769587fdaf2b1ed0534ccfffb1e6c70a8c7b6c3deac45ef167a0ae43",
+        "metrics_val.json": "d6e4287e4f67713d38716c0b22fb927bbc72b45f3e89544f0c1530ff2c805fe7",
+        "model.pth": "cf0534c5ade03cbd004543d85dc0c65e9c61518cf4dea33c86e26f245cb61ee3",
+        "model_config.json": "540b168bc433f52e58829374334968e19c967320addee4fd2b344fabf9b200ae",
+        "preprocessing.json": "a32756c02cd5fd449c984ae12e044928902f92114604076c7e0610c19cdaac5d",
+        "resume.pth": "02fc07ff1ae8bd602d1d688076cc9aa53b1f6235a1a5f25e6dda1f9d3048470b",
+        "source_commit.txt": "cd8a266b800212c861ed4ded3ff71ca61de3e0e3897d7e7d57c273f97355c37d",
+        "source_state.json": "a1db9e0f1f16667c682ea5d24ef005d65914d06408b88f95cf2a5a7590c7201f",
+        "train_config.yaml": "ab4323b6c6f0f34195e1d97b1f9adcd1a6e99961135c0efe3ed727d45406bc80",
+        "training_history.csv": "6004dacd557e9625297e9569793e2ee7e31a16ddaa80001f7b359697e8f75d13"
+      },
+      "validation": {
+        "top1_accuracy": 0.7792447847900713,
+        "macro_precision": 0.7861795135419573,
+        "macro_recall": 0.7792667915440193,
+        "macro_f1": 0.7763199081083663,
+        "sample_count": 7574
+      },
+      "best_history": {
+        "epoch": "13",
+        "trial_C": "",
+        "train_loss": "1.2150501238251918",
+        "val_macro_f1": "0.7763199081083663",
+        "fit_seconds": "",
+        "iterations": "",
+        "converged": ""
+      },
+      "final_history": {
+        "epoch": "14",
+        "trial_C": "",
+        "train_loss": "1.1876450389196944",
+        "val_macro_f1": "0.7684060449769821",
+        "fit_seconds": "",
+        "iterations": "",
+        "converged": ""
+      },
+      "history_rows": 15
+    },
+    {
+      "model": "resnet18",
+      "run_id": "v3-rtx3050-v1",
+      "path": "artifacts/models/food101_v3/resnet18/v3-rtx3050-v1",
+      "weights_bytes": 44992779,
+      "seal_sha256": "a34da4d009030052e819f003ac08b91de0c133392c5fd63006e573e7f59fec9a",
+      "sealed_files": {
+        "class_to_idx.json": "d40d4ae021e0a8d48ba7f39b80e3fdeda4e66ec1aa7ba9352edcab0a828a4c45",
+        "idx_to_class.json": "14f3cdd7647faf3c08232dc39443d25e977bfa8f29d8372995bbc0ccbf98faba",
+        "labels.json": "b80ce882769587fdaf2b1ed0534ccfffb1e6c70a8c7b6c3deac45ef167a0ae43",
+        "metrics_val.json": "51377c147a7c2d3ac5ba831a4e03cc112022410b538c851337fba590122a9d60",
+        "model.pth": "3d6773efec8d9109c5bd9aa759ec4954cadece6960f0c5fdb63ad3b004d6caae",
+        "model_config.json": "5e2099b64188cb483ae5ebbb281db40494077a6fb188b9064dd5b5c272eab561",
+        "preprocessing.json": "67e84a89c892190eb7a3f9d29be767f2b038f890afe1e899a843ea1b48093cb1",
+        "resume.pth": "9f96bc65716ebaea0a484bd250a60810083a07edaba669086e2447153600871f",
+        "source_commit.txt": "cd8a266b800212c861ed4ded3ff71ca61de3e0e3897d7e7d57c273f97355c37d",
+        "source_state.json": "a1db9e0f1f16667c682ea5d24ef005d65914d06408b88f95cf2a5a7590c7201f",
+        "train_config.yaml": "41f28e4eb67dda536a3678a5d3631d1c8c0c131d04470a46b49e6c947bba8323",
+        "training_history.csv": "b046c2df1a39c5a80f694560683ee60396ec2217d8fc1221c9258eb1a262b288"
+      },
+      "validation": {
+        "top1_accuracy": 0.7232637972009506,
+        "macro_precision": 0.7275357965630757,
+        "macro_recall": 0.7232878422977433,
+        "macro_f1": 0.7181768836417123,
+        "sample_count": 7574
+      },
+      "best_history": {
+        "epoch": "13",
+        "trial_C": "",
+        "train_loss": "1.5228202142719371",
+        "val_macro_f1": "0.7181768836417123",
+        "fit_seconds": "",
+        "iterations": "",
+        "converged": ""
+      },
+      "final_history": {
+        "epoch": "14",
+        "trial_C": "",
+        "train_loss": "1.482065978110809",
+        "val_macro_f1": "0.7124447539160924",
+        "fit_seconds": "",
+        "iterations": "",
+        "converged": ""
+      },
+      "history_rows": 15
+    },
+    {
+      "model": "hog_svm",
+      "run_id": "v3-hog-cpu-20261202_234536_176",
+      "path": "artifacts/models/food101_v3/hog_svm/v3-hog-cpu-20261202_234536_176",
+      "weights_bytes": 1470077,
+      "seal_sha256": "5c5e9a4dbe1b4b46995c2854f58fafa45f1194fdafc532d511711ca162cbd87f",
+      "sealed_files": {
+        "best_candidate.joblib": "ced3c5043f29f6773bc8ba14c38e4f1d47ba5f3eac2a2d4ed368193a9120198b",
+        "class_to_idx.json": "d40d4ae021e0a8d48ba7f39b80e3fdeda4e66ec1aa7ba9352edcab0a828a4c45",
+        "idx_to_class.json": "14f3cdd7647faf3c08232dc39443d25e977bfa8f29d8372995bbc0ccbf98faba",
+        "labels.json": "b80ce882769587fdaf2b1ed0534ccfffb1e6c70a8c7b6c3deac45ef167a0ae43",
+        "metrics_val.json": "86f6e4274d5147b24b6b518f65a9df85dc4544851301e50214f613898a9b022b",
+        "model.joblib": "ced3c5043f29f6773bc8ba14c38e4f1d47ba5f3eac2a2d4ed368193a9120198b",
+        "model_config.json": "ecf3a56fd5120f43cfbdf3e2781bf651770b0dfa6eabc6ab149b9c1093c952b3",
+        "preprocessing.json": "1478612d98932d7e9e5d408d78b347ef96f3855d658eec802e71780e845a94f6",
+        "source_commit.txt": "cd8a266b800212c861ed4ded3ff71ca61de3e0e3897d7e7d57c273f97355c37d",
+        "source_state.json": "2d7f222a54afd5701cc2333582cfdf1ed97b6faea0d894602504228deff339fb",
+        "svm_trials.json": "4617a42a796c728f04b2aaf613928f43a8ad52b9f11be121bf32acb5a99841ba",
+        "train_config.yaml": "5cec4808dd0550eec67d9c10a70ff0ee14b3b63bc0299826546ea35d9e5f6ed2",
+        "training_history.csv": "09326a09ef67fd4128ba5e6cfea8aaa37d060ad84e6120aa8344aa9784d7b80e"
+      },
+      "validation": {
+        "top1_accuracy": 0.04330604700290468,
+        "macro_precision": 0.03429175834517914,
+        "macro_recall": 0.043321737579163314,
+        "macro_f1": 0.03657010626020099,
+        "sample_count": 7574
+      },
+      "best_history": {
+        "epoch": "1",
+        "trial_C": "1.0",
+        "train_loss": "",
+        "val_macro_f1": "0.03657010626020099",
+        "fit_seconds": "11504.900772699999",
+        "iterations": "12",
+        "converged": "True"
+      },
+      "final_history": {
+        "epoch": "1",
+        "trial_C": "1.0",
+        "train_loss": "",
+        "val_macro_f1": "0.03657010626020099",
+        "fit_seconds": "11504.900772699999",
+        "iterations": "12",
+        "converged": "True"
+      },
+      "history_rows": 2
+    }
+  ]
+}

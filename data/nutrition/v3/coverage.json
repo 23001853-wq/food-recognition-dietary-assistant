@@ -1,0 +1,2812 @@
+{
+  "source_archives": {
+    "sr_legacy": {
+      "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_sr_legacy_food_csv_2018-04.zip",
+      "archive_sha256": "b80817294b8850530aaedf2e515c02593b1824f763a0ff356e5c2081643e6fd0"
+    },
+    "fndds": {
+      "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_survey_food_json_2024-10-31.zip",
+      "archive_sha256": "dfb06ae7ddc397ccd570b91c14b75438ab2ba39f64f22d321f61d4a52a77f3eb"
+    },
+    "health_canada": {
+      "url": "https://www.canada.ca/en/health-canada/services/food-nutrition/healthy-eating/nutrient-data/table-12-mixed-dishes-nutrient-value-some-common-foods-2008.html",
+      "poutine_serving_g": 165
+    },
+    "ciqual": {
+      "url": "https://doi.org/10.57745/RDMHWY",
+      "xlsx_sha256": "5555c572fa3735991298d832d0427788fa69a11b4fd20a5d580d58942369fbb0"
+    },
+    "cofid": {
+      "url": "https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid",
+      "xlsx_sha256": "436e9445ef2adb2a75f3d7edd51302de3adad25385f9795fc94ba58bd030e97d"
+    }
+  },
+  "preserved": [
+    "apple_pie",
+    "caesar_salad",
+    "cheesecake",
+    "chicken_curry",
+    "french_fries",
+    "hamburger",
+    "ice_cream",
+    "omelette",
+    "pizza",
+    "sushi"
+  ],
+  "covered": [
+    "apple_pie",
+    "baby_back_ribs",
+    "baklava",
+    "beef_carpaccio",
+    "beef_tartare",
+    "beet_salad",
+    "beignets",
+    "bibimbap",
+    "bread_pudding",
+    "breakfast_burrito",
+    "bruschetta",
+    "caesar_salad",
+    "cannoli",
+    "caprese_salad",
+    "carrot_cake",
+    "ceviche",
+    "cheese_plate",
+    "cheesecake",
+    "chicken_curry",
+    "chicken_quesadilla",
+    "chicken_wings",
+    "chocolate_cake",
+    "chocolate_mousse",
+    "churros",
+    "clam_chowder",
+    "club_sandwich",
+    "crab_cakes",
+    "creme_brulee",
+    "croque_madame",
+    "cup_cakes",
+    "deviled_eggs",
+    "donuts",
+    "dumplings",
+    "edamame",
+    "eggs_benedict",
+    "escargots",
+    "falafel",
+    "filet_mignon",
+    "fish_and_chips",
+    "foie_gras",
+    "french_fries",
+    "french_onion_soup",
+    "french_toast",
+    "fried_calamari",
+    "fried_rice",
+    "frozen_yogurt",
+    "garlic_bread",
+    "gnocchi",
+    "greek_salad",
+    "grilled_cheese_sandwich",
+    "grilled_salmon",
+    "guacamole",
+    "gyoza",
+    "hamburger",
+    "hot_and_sour_soup",
+    "hot_dog",
+    "huevos_rancheros",
+    "hummus",
+    "ice_cream",
+    "lasagna",
+    "lobster_bisque",
+    "lobster_roll_sandwich",
+    "macaroni_and_cheese",
+    "macarons",
+    "miso_soup",
+    "mussels",
+    "nachos",
+    "omelette",
+    "onion_rings",
+    "oysters",
+    "pad_thai",
+    "paella",
+    "pancakes",
+    "panna_cotta",
+    "peking_duck",
+    "pho",
+    "pizza",
+    "pork_chop",
+    "poutine",
+    "prime_rib",
+    "pulled_pork_sandwich",
+    "ramen",
+    "ravioli",
+    "red_velvet_cake",
+    "risotto",
+    "samosa",
+    "sashimi",
+    "scallops",
+    "seaweed_salad",
+    "shrimp_and_grits",
+    "spaghetti_bolognese",
+    "spaghetti_carbonara",
+    "spring_rolls",
+    "steak",
+    "strawberry_shortcake",
+    "sushi",
+    "tacos",
+    "takoyaki",
+    "tiramisu",
+    "tuna_tartare",
+    "waffles"
+  ],
+  "missing": [],
+  "added": [
+    {
+      "class_key": "baby_back_ribs",
+      "source_name": "USDA FoodData Central SR Legacy",
+      "source_version": "SR Legacy 2018-04 (FDC 2019 publication)",
+      "source_record_id": "168377",
+      "name": "Pork loin, fresh, backribs, bone-in, cooked-roasted, lean only",
+      "provenance_url": "https://fdc.nal.usda.gov/food-details/168377/nutrients",
+      "retrieved_at": "2026-12-03T04:23:54.547835+00:00",
+      "mapping_note": "{\"match_note\": \"Phần thịt sườn lưng heo nướng đã bỏ xương, chỉ tính thịt nạc và chưa tính sốt.\", \"portion_basis\": \"source_measure_scaled\", \"portion_note\": \"Khẩu phần tham khảo quy đổi từ đơn vị của nguồn, theo thứ tự Nhỏ/Vừa/Lớn: 1 × 3 oz (85 g), 2 × 3 oz (85 g), 3 × 3 oz (85 g). Có thể nhập gram thực tế.\"}",
+      "reviewed": "true",
+      "display_name_vi": "",
+      "kcal_per_100g": "255.00",
+      "protein_per_100g": "24.15",
+      "carbohydrate_per_100g": "0.00",
+      "fat_per_100g": "17.65",
+      "small_grams": "85.00",
+      "medium_grams": "170.00",
+      "large_grams": "255.00",
+      "notes": {
+        "match_note": "Phần thịt sườn lưng heo nướng đã bỏ xương, chỉ tính thịt nạc và chưa tính sốt.",
+        "portion_basis": "source_measure_scaled",
+        "portion_note": "Khẩu phần tham khảo quy đổi từ đơn vị của nguồn, theo thứ tự Nhỏ/Vừa/Lớn: 1 × 3 oz (85 g), 2 × 3 oz (85 g), 3 × 3 oz (85 g). Có thể nhập gram thực tế."
+      },
+      "source_portion_ids": [
+        "82988",
+        "82988",
+        "82988"
+      ]
+    },
+    {
+      "class_key": "baklava",
+      "source_name": "USDA FoodData Central FNDDS",
+      "source_version": "FNDDS 2021-2023 (2024-10-31 release)",
+      "source_record_id": "2708044",
+      "name": "Baklava",
+      "provenance_url": "https://fdc.nal.usda.gov/food-details/2708044/nutrients",
+      "retrieved_at": "2026-12-03T04:23:54.547835+00:00",
+      "mapping_note": "{\"match_note\": \"Tham chiếu cho biến thể ghi ở tên nguồn. Công thức thực tế có thể khác.\", \"portion_basis\": \"source_measure_scaled\", \"portion_note\": \"Khẩu phần tham khảo quy đổi từ đơn vị của nguồn, theo thứ tự Nhỏ/Vừa/Lớn: 0.5 × 1 piece (80 g), 1 × 1 piece (80 g), 1.5 × 1 piece (80 g). Có thể nhập gram thực tế.\"}",
+      "reviewed": "true",
+      "display_name_vi": "",
+      "kcal_per_100g": "440.00",
+      "protein_per_100g": "6.58",
+      "carbohydrate_per_100g": "37.60",
+      "fat_per_100g": "29.30",
+      "small_grams": "40.00",
+      "medium_grams": "80.00",
+      "large_grams": "120.00",
+      "notes": {
+        "match_note": "Tham chiếu cho biến thể ghi ở tên nguồn. Công thức thực tế có thể khác.",
+        "portion_basis": "source_measure_scaled",
+        "portion_note": "Khẩu phần tham khảo quy đổi từ đơn vị của nguồn, theo thứ tự Nhỏ/Vừa/Lớn: 0.5 × 1 piece (80 g), 1 × 1 piece (80 g), 1.5 × 1 piece (80 g). Có thể nhập gram thực tế."
+      },
+      "source_portion_ids": [
+        "301017",
+        "301017",
+        "301017"
+      ]
+    },
+    {
+      "class_key": "beef_carpaccio",
+      "source_name": "ANSES Ciqual",
+      "source_version": "2025",
+      "source_record_id": "25538",
+      "name": "Carpaccio de boeuf, avec marinade, fait maison",
+      "provenance_url": "https://doi.org/10.57745/RDMHWY",
+      "retrieved_at": "2026-12-03T04:23:54.547835+00:00",
+      "mapping_note": "{\"match_note\": \"Bò carpaccio kiểu Ciqual, gồm dầu, rau thơm và phô mai.\", \"portion_basis\": \"design_assumption\", \"portion_note\": \"Khẩu phần Nhỏ/Vừa/Lớn là quy ước của ứng dụng: 50.00/100.00/150.00 g. Có thể nhập gram thực tế.\"}",
+      "reviewed": "true",
+      "display_name_vi": "",
+      "kcal_per_100g": "271.00",
+      "protein_per_100g": "15.20",
+      "carbohydrate_per_100g": "0.55",
+      "fat_per_100g": "23.00",
+      "small_grams": "50.00",
+      "medium_grams": "100.00",
+      "large_grams": "150.00",
+      "notes": {
+        "match_note": "Bò carpaccio kiểu Ciqual, gồm dầu, rau thơm và phô mai.",
+        "portion_basis": "design_assumption",
+        "portion_note": "Khẩu phần Nhỏ/Vừa/Lớn là quy ước của ứng dụng: 50.00/100.00/150.00 g. Có thể nhập gram thực tế."
+      },
+      "source_nutrient_basis_grams": "100",
+      "source_nutrient_values": {
+        "kcal_per_100g": "271",
+        "protein_per_100g": "15.2",
+        "carbohydrate_per_100g": "0.55",
+        "fat_per_100g": "23"
+      }
+    },
+    {
+      "class_key": "beef_tartare",
+      "source_name": "USDA FoodData Central FNDDS",
+      "source_version": "FNDDS 2021-2023 (2024-10-31 release)",
+      "source_record_id": "2706394",
+      "name": "Steak tartare",
+      "provenance_url": "https://fdc.nal.usda.gov/food-details/2706394/nutrients",
+      "retrieved_at": "2026-12-03T04:23:54.547835+00:00",
+      "mapping_note": "{\"match_note\": \"Tham chiếu cho biến thể ghi ở tên nguồn. Công thức thực tế có thể khác.\", \"portion_basis\": \"source_measure_scaled\", \"portion_note\": \"Khẩu phần tham khảo quy đổi từ đơn vị của nguồn, theo thứ tự Nhỏ/Vừa/Lớn: 0.33 × 1 cup (225 g), 0.5 × 1 cup (225 g), 0.75 × 1 cup (225 g). Có thể nhập gram thực tế.\"}",
+      "reviewed": "true",
+      "display_name_vi": "",
+      "kcal_per_100g": "216.00",
+      "protein_per_100g": "17.40",
+      "carbohydrate_per_100g": "0.34",
+      "fat_per_100g": "15.60",
+      "small_grams": "74.25",
+      "medium_grams": "112.50",
+      "large_grams": "168.75",
+      "notes": {
+        "match_note": "Tham chiếu cho biến thể ghi ở tên nguồn. Công thức thực tế có thể khác.",
+        "portion_basis": "source_measure_scaled",
+        "portion_note": "Khẩu phần tham khảo quy đổi từ đơn vị của nguồn, theo thứ tự Nhỏ/Vừa/Lớn: 0.33 × 1 cup (225 g), 0.5 × 1 cup (225 g), 0.75 × 1 cup (225 g). Có thể nhập gram thực tế."
+      },
+      "source_portion_ids": [
+        "295161",
+        "295161",
+        "295161"
+      ]
+    },
+    {
+      "class_key": "beet_salad",
+      "source_name": "ANSES Ciqual",
+      "source_version": "2025",
+      "source_record_id": "26258",
+      "name": "Salade de betterave, avec sauce, préemballée",
+      "provenance_url": "https://doi.org/10.57745/RDMHWY",
+      "retrieved_at": "2026-12-03T04:23:54.547835+00:00",
+      "mapping_note": "{\"match_note\": \"Salad củ dền đóng gói có sốt, theo công thức Ciqual.\", \"portion_basis\": \"design_assumption\", \"portion_note\": \"Khẩu phần Nhỏ/Vừa/Lớn là quy ước của ứng dụng: 75.00/150.00/225.00 g. Có thể nhập gram thực tế.\"}",
+      "reviewed": "true",
+      "display_name_vi": "",
+      "kcal_per_100g": "59.40",
+      "protein_per_100g": "1.44",
+      "carbohydrate_per_100g": "5.11",
+      "fat_per_100g": "3.00",
+      "small_grams": "75.00",
+      "medium_grams": "150.00",
+      "large_grams": "225.00",
+      "notes": {
+        "match_note": "Salad củ dền đóng gói có sốt, theo công thức Ciqual.",
+        "portion_basis": "design_assumption",
+        "portion_note": "Khẩu phần Nhỏ/Vừa/Lớn là quy ước của ứng dụng: 75.00/150.00/225.00 g. Có thể nhập gram thực tế."
+      },
+      "source_nutrient_basis_grams": "100",
+      "source_nutrient_values": {
+        "kcal_per_100g": "59.4",
+        "protein_per_100g": "1.44",
+        "carbohydrate_per_100g": "5.11",
+        "fat_per_100g": "3"
+      }
+    },
+    {
+      "class_key": "beignets",
+      "source_name": "USDA FoodData Central FNDDS",
+      "source_version": "FNDDS 2021-2023 (2024-10-31 release)",
+      "source_record_id": "2708071",
+      "name": "Beignet",
+      "provenance_url": "https://fdc.nal.usda.gov/food-details/2708071/nutrients",
+      "retrieved_at": "2026-12-03T04:23:54.547835+00:00",
+      "mapping_note": "{\"match_note\": \"Tham chiếu cho biến thể ghi ở tên nguồn. Công thức thực tế có thể khác.\", \"portion_basis\": \"source_measure_scaled\", \"portion_note\": \"Khẩu phần tham khảo quy đổi từ đơn vị của nguồn, theo thứ tự Nhỏ/Vừa/Lớn: 1 × 1 beignet (45 g), 2 × 1 beignet (45 g), 3 × 1 beignet (45 g). Có thể nhập gram thực tế.\"}",
+      "reviewed": "true",
+      "display_name_vi": "",
+      "kcal_per_100g": "417.00",
+      "protein_per_100g": "5.46",
+      "carbohydrate_per_100g": "53.70",
+      "fat_per_100g": "20.20",
+      "small_grams": "45.00",
+      "medium_grams": "90.00",
+      "large_grams": "135.00",
+      "notes": {
+        "match_note": "Tham chiếu cho biến thể ghi ở tên nguồn. Công thức thực tế có thể khác.",
+        "portion_basis": "source_measure_scaled",
+        "portion_note": "Khẩu phần tham khảo quy đổi từ đơn vị của nguồn, theo thứ tự Nhỏ/Vừa/Lớn: 1 × 1 beignet (45 g), 2 × 1 beignet (45 g), 3 × 1 beignet (45 g). Có thể nhập gram thực tế."
+      },
+      "source_portion_ids": [
+        "301122",
+        "301122",
+        "301122"
+      ]
+    },
+    {
+      "class_key": "bibimbap",
+      "source_name": "USDA FoodData Central FNDDS",
+      "source_version": "FNDDS 2021-2023 (2024-10-31 release)",
+      "source_record_id": "2708950",
+      "name": "Bibimbap, Korean",
+      "provenance_url": "https://fdc.nal.usda.gov/food-details/2708950/nutrients",
+      "retrieved_at": "2026-12-03T04:23:54.547835+00:00",
+      "mapping_note": "{\"match_note\": \"Tham chiếu cho biến thể ghi ở tên nguồn. Công thức thực tế có thể khác.\", \"portion_basis\": \"source_measure_scaled\", \"portion_note\": \"Khẩu phần tham khảo quy đổi từ đơn vị của nguồn, theo thứ tự Nhỏ/Vừa/Lớn: 1 × 1 cup (162 g), 1.5 × 1 cup (162 g), 2 × 1 cup (162 g). Có thể nhập gram thực tế.\"}",
+      "reviewed": "true",
+      "display_name_vi": "",
+      "kcal_per_100g": "76.00",
+      "protein_per_100g": "5.50",
+      "carbohydrate_per_100g": "8.11",
+      "fat_per_100g": "2.44",
+      "small_grams": "162.00",
+      "medium_grams": "243.00",
+      "large_grams": "324.00",
+      "notes": {
+        "match_note": "Tham chiếu cho biến thể ghi ở tên nguồn. Công thức thực tế có thể khác.",
+        "portion_basis": "source_measure_scaled",
+        "portion_note": "Khẩu phần tham khảo quy đổi từ đơn vị của nguồn, theo thứ tự Nhỏ/Vừa/Lớn: 1 × 1 cup (162 g), 1.5 × 1 cup (162 g), 2 × 1 cup (162 g). Có thể nhập gram thực tế."
+      },
+      "source_portion_ids": [
+        "305363",
+        "305363",
+        "305363"
+      ]
+    },
+    {
+      "class_key": "bread_pudding",
+      "source_name": "USDA FoodData Central FNDDS",
+      "source_version": "FNDDS 2021-2023 (2024-10-31 release)",
+      "source_record_id": "2705680",
+      "name": "Pudding, bread",
+      "provenance_url": "https://fdc.nal.usda.gov/food-details/2705680/nutrients",
+      "retrieved_at": "2026-12-03T04:23:54.547835+00:00",
+      "mapping_note": "{\"match_note\": \"Tham chiếu cho biến thể ghi ở tên nguồn. Công thức thực tế có thể khác.\", \"portion_basis\": \"source_measure_scaled\", \"portion_note\": \"Khẩu phần tham khảo quy đổi từ đơn vị của nguồn, theo thứ tự Nhỏ/Vừa/Lớn: 0.5 × 1 cup (200 g), 1 × 1 cup (200 g), 1.5 × 1 cup (200 g). Có thể nhập gram thực tế.\"}",
+      "reviewed": "true",
+      "display_name_vi": "",
+      "kcal_per_100g": "156.00",
+      "protein_per_100g": "5.60",
+      "carbohydrate_per_100g": "23.50",
+      "fat_per_100g": "4.86",
+      "small_grams": "100.00",
+      "medium_grams": "200.00",
+      "large_grams": "300.00",
+      "notes": {
+        "match_note": "Tham chiếu cho biến thể ghi ở tên nguồn. Công thức thực tế có thể khác.",
+        "portion_basis": "source_measure_scaled",
+        "portion_note": "Khẩu phần tham khảo quy đổi từ đơn vị của nguồn, theo thứ tự Nhỏ/Vừa/Lớn: 0.5 × 1 cup (200 g), 1 × 1 cup (200 g), 1.5 × 1 cup (200 g). Có thể nhập gram thực tế."
+      },
+      "source_portion_ids": [
+        "291468",
+        "291468",
+        "291468"
+      ]
+    },
+    {
+      "class_key": "breakfast_burrito",
+      "source_name": "USDA FoodData Central SR Legacy",
+      "source_version": "SR Legacy 2018-04 (FDC 2019 publication)",
+      "source_record_id": "170787",
+      "name": "Fast foods, breakfast burrito, with egg, cheese, and sausage",
+      "provenance_url": "https://fdc.nal.usda.gov/food-details/170787/nutrients",
+      "retrieved_at": "2026-12-03T04:23:54.547835+00:00",
+      "mapping_note": "{\"match_note\": \"Biến thể trứng, phô mai và xúc xích.\", \"portion_basis\": \"source_measure_scaled\", \"portion_note\": \"Khẩu phần tham khảo quy đổi từ đơn vị của nguồn, theo thứ tự Nhỏ/Vừa/Lớn: 0.5 × 1 burrito (109 g), 1 × 1 burrito (109 g), 1.5 × 1 burrito (109 g). Có thể nhập gram thực tế.\"}",
+      "reviewed": "true",
+      "display_name_vi": "",
+      "kcal_per_100g": "277.00",
+      "protein_per_100g": "11.10",
+      "carbohydrate_per_100g": "22.97",
+      "fat_per_100g": "15.63",
+      "small_grams": "54.50",
+      "medium_grams": "109.00",
+      "large_grams": "163.50",
+      "notes": {
+        "match_note": "Biến thể trứng, phô mai và xúc xích.",
+        "portion_basis": "source_measure_scaled",
+        "portion_note": "Khẩu phần tham khảo quy đổi từ đơn vị của nguồn, theo thứ tự Nhỏ/Vừa/Lớn: 0.5 × 1 burrito (109 g), 1 × 1 burrito (109 g), 1.5 × 1 burrito (109 g). Có thể nhập gram thực tế."
+      },
+      "source_portion_ids": [
+        "87260",
+        "87260",
+        "87260"
+      ]
+    },
+    {
+      "class_key": "bruschetta",
+      "source_name": "USDA FoodData Central FNDDS",
+      "source_version": "FNDDS 2021-2023 (2024-10-31 release)",
+      "source_record_id": "2707652",
+      "name": "Bruschetta",
+      "provenance_url": "https://fdc.nal.usda.gov/food-details/2707652/nutrients",
+      "retrieved_at": "2026-12-03T04:23:54.547835+00:00",
+      "mapping_note": "{\"match_note\": \"Tham chiếu cho biến thể ghi ở tên nguồn. Công thức thực tế có thể khác.\", \"portion_basis\": \"source_measure_scaled\", \"portion_note\": \"Khẩu phần tham khảo quy đổi từ đơn vị của nguồn, theo thứ tự Nhỏ/Vừa/Lớn: 1 × 1 small or thin/very thin slice (32 g), 1 × 1 medium or regular slice (43 g), 1 × 1 large or thick slice (59 g). Có thể nhập gram thực tế.\"}",
+      "reviewed": "true",
+      "display_name_vi": "",
+      "kcal_per_100g": "171.00",
+      "protein_per_100g": "4.29",
+      "carbohydrate_per_100g": "21.30",
+      "fat_per_100g": "7.61",
+      "small_grams": "32.00",
+      "medium_grams": "43.00",
+      "large_grams": "59.00",
+      "notes": {
+        "match_note": "Tham chiếu cho biến thể ghi ở tên nguồn. Công thức thực tế có thể khác.",
+        "portion_basis": "source_measure_scaled",
+        "portion_note": "Khẩu phần tham khảo quy đổi từ đơn vị của nguồn, theo thứ tự Nhỏ/Vừa/Lớn: 1 × 1 small or thin/very thin slice (32 g), 1 × 1 medium or regular slice (43 g), 1 × 1 large or thick slice (59 g). Có thể nhập gram thực tế."
+      },
+      "source_portion_ids": [
+        "299143",
+        "299144",
+        "299145"
+      ]
+    },
+    {
+      "class_key": "cannoli",
+      "source_name": "CIBO Espresso",
+      "source_version": "Nutrition and allergens sheet",
+      "source_record_id": "cannoli-siciliani",
+      "name": "Cannoli Siciliani",
+      "provenance_url": "https://www.ciboespresso.com.au/wp-content/uploads/2016/12/RZCM-5158-CIBO-NIPSALLERGN-for-Website_FOOD_HR.pdf#page=3",
+      "retrieved_at": "2026-12-03T04:23:54.547835+00:00",
+      "mapping_note": "{\"match_note\": \"Cannoli Siciliani theo công thức của CIBO Espresso.\", \"portion_basis\": \"source_measure_scaled\", \"portion_note\": \"Khẩu phần tham khảo quy đổi từ đơn vị của nguồn, theo thứ tự Nhỏ/Vừa/Lớn: 0.5 × 1 bánh theo bảng công bố (85 g), 1 × 1 bánh theo bảng công bố (85 g), 2 × 1 bánh theo bảng công bố (85 g). Có thể nhập gram thực tế.\"}",
+      "reviewed": "true",
+      "display_name_vi": "",
+      "kcal_per_100g": "328.00",
+      "protein_per_100g": "6.80",
+      "carbohydrate_per_100g": "36.10",
+      "fat_per_100g": "16.70",
+      "small_grams": "42.50",
+      "medium_grams": "85.00",
+      "large_grams": "170.00",
+      "notes": {
+        "match_note": "Cannoli Siciliani theo công thức của CIBO Espresso.",
+        "portion_basis": "source_measure_scaled",
+        "portion_note": "Khẩu phần tham khảo quy đổi từ đơn vị của nguồn, theo thứ tự Nhỏ/Vừa/Lớn: 0.5 × 1 bánh theo bảng công bố (85 g), 1 × 1 bánh theo bảng công bố (85 g), 2 × 1 bánh theo bảng công bố (85 g). Có thể nhập gram thực tế."
+      },
+      "source_nutrient_basis_grams": "100",
+      "source_nutrient_values": {
+        "kcal_per_100g": "328",
+        "protein_per_100g": "6.8",
+        "carbohydrate_per_100g": "36.1",
+        "fat_per_100g": "16.7"
+      }
+    },
+    {
+      "class_key": "caprese_salad",
+      "source_name": "UC San Diego HDH Dining",
+      "source_version": "Dining nutrition label",
+      "source_record_id": "041145",
+      "name": "Caprese Side Salad",
+      "provenance_url": "https://hdh-web.ucsd.edu/dining/apps/diningservices/Nutrition/Nutritionfacts2?id=1386917551&recId=041145",
+      "retrieved_at": "2026-12-03T04:23:54.547835+00:00",
+      "mapping_note": "{\"match_note\": \"Caprese theo công thức phục vụ tại UC San Diego.\", \"portion_basis\": \"source_measure_scaled\", \"portion_note\": \"Khẩu phần tham khảo quy đổi từ đơn vị của nguồn, theo thứ tự Nhỏ/Vừa/Lớn: 0.5 × 1 phần 4.1 oz quy đổi sang gram (116.2330448125 g), 1 × 1 phần 4.1 oz quy đổi sang gram (116.2330448125 g), 1.5 × 1 phần 4.1 oz quy đổi sang gram (116.2330448125 g). Có thể nhập gram thực tế.\"}",
+      "reviewed": "true",
+      "display_name_vi": "",
+      "kcal_per_100g": "150.56",
+      "protein_per_100g": "4.82",
+      "carbohydrate_per_100g": "6.97",
+      "fat_per_100g": "12.04",
+      "small_grams": "58.12",
+      "medium_grams": "116.23",
+      "large_grams": "174.35",
+      "notes": {
+        "match_note": "Caprese theo công thức phục vụ tại UC San Diego.",
+        "portion_basis": "source_measure_scaled",
+        "portion_note": "Khẩu phần tham khảo quy đổi từ đơn vị của nguồn, theo thứ tự Nhỏ/Vừa/Lớn: 0.5 × 1 phần 4.1 oz quy đổi sang gram (116.2330448125 g), 1 × 1 phần 4.1 oz quy đổi sang gram (116.2330448125 g), 1.5 × 1 phần 4.1 oz quy đổi sang gram (116.2330448125 g). Có thể nhập gram thực tế."
+      },
+      "source_nutrient_basis_grams": "116.2330448125",
+      "source_nutrient_values": {
+        "kcal_per_100g": "175",
+        "protein_per_100g": "5.6",
+        "carbohydrate_per_100g": "8.1",
+        "fat_per_100g": "14"
+      }
+    },
+    {
+      "class_key": "carrot_cake",
+      "source_name": "USDA FoodData Central FNDDS",
+      "source_version": "FNDDS 2021-2023 (2024-10-31 release)",
+      "source_record_id": "2707859",
+      "name": "Cake or cupcake, carrot",
+      "provenance_url": "https://fdc.nal.usda.gov/food-details/2707859/nutrients",
+      "retrieved_at": "2026-12-03T04:23:54.547835+00:00",
+      "mapping_note": "{\"match_note\": \"Tham chiếu cho biến thể ghi ở tên nguồn. Công thức thực tế có thể khác.\", \"portion_basis\": \"source_measure_scaled\", \"portion_note\": \"Khẩu phần tham khảo quy đổi từ đơn vị của nguồn, theo thứ tự Nhỏ/Vừa/Lớn: 0.33 × 1 piece/slice, any size (200 g), 0.5 × 1 piece/slice, any size (200 g), 0.75 × 1 piece/slice, any size (200 g). Có thể nhập gram thực tế.\"}",
+      "reviewed": "true",
+      "display_name_vi": "",
+      "kcal_per_100g": "374.00",
+      "protein_per_100g": "2.49",
+      "carbohydrate_per_100g": "51.80",
+      "fat_per_100g": "17.50",
+      "small_grams": "66.00",
+      "medium_grams": "100.00",
+      "large_grams": "150.00",
+      "notes": {
+        "match_note": "Tham chiếu cho biến thể ghi ở tên nguồn. Công thức thực tế có thể khác.",
+        "portion_basis": "source_measure_scaled",
+        "portion_note": "Khẩu phần tham khảo quy đổi từ đơn vị của nguồn, theo thứ tự Nhỏ/Vừa/Lớn: 0.33 × 1 piece/slice, any size (200 g), 0.5 × 1 piece/slice, any size (200 g), 0.75 × 1 piece/slice, any size (200 g). Có thể nhập gram thực tế."
+      },
+      "source_portion_ids": [
+        "300135",
+        "300135",
+        "300135"
+      ]
+    },
+    {
+      "class_key": "ceviche",
+      "source_name": "USDA FoodData Central FNDDS",
+      "source_version": "FNDDS 2021-2023 (2024-10-31 release)",
+      "source_record_id": "2706463",
+      "name": "Ceviche",
+      "provenance_url": "https://fdc.nal.usda.gov/food-details/2706463/nutrients",
+      "retrieved_at": "2026-12-03T04:23:54.547835+00:00",
+      "mapping_note": "{\"match_note\": \"Tham chiếu cho biến thể ghi ở tên nguồn. Công thức thực tế có thể khác.\", \"portion_basis\": \"source_measure_scaled\", \"portion_note\": \"Khẩu phần tham khảo quy đổi từ đơn vị của nguồn, theo thứ tự Nhỏ/Vừa/Lớn: 0.5 × 1 cup (250 g), 0.75 × 1 cup (250 g), 1 × 1 cup (250 g). Có thể nhập gram thực tế.\"}",
+      "reviewed": "true",
+      "display_name_vi": "",
+      "kcal_per_100g": "63.00",
+      "protein_per_100g": "10.50",
+      "carbohydrate_per_100g": "3.58",
+      "fat_per_100g": "0.76",
+      "small_grams": "125.00",
+      "medium_grams": "187.50",
+      "large_grams": "250.00",
+      "notes": {
+        "match_note": "Tham chiếu cho biến thể ghi ở tên nguồn. Công thức thực tế có thể khác.",
+        "portion_basis": "source_measure_scaled",
+        "portion_note": "Khẩu phần tham khảo quy đổi từ đơn vị của nguồn, theo thứ tự Nhỏ/Vừa/Lớn: 0.5 × 1 cup (250 g), 0.75 × 1 cup (250 g), 1 × 1 cup (250 g). Có thể nhập gram thực tế."
+      },
+      "source_portion_ids": [
+        "295376",
+        "295376",
+        "295376"
+      ]
+    },
+    {
+      "class_key": "cheese_plate",
+      "source_name": "Woolworths NZ / Chrystal",
+      "source_version": "Product nutrition label",
+      "source_record_id": "331692",
+      "name": "Chrystal Fresh Deli Cheese Platter Selection",
+      "provenance_url": "https://www.woolworths.co.nz/shop/product-details/331692/chrystal-fresh-deli-cheese-platter-selection",
+      "retrieved_at": "2026-12-03T04:23:54.547835+00:00",
+      "mapping_note": "{\"match_note\": \"Khay bốn loại phô mai theo nhãn sản phẩm, chưa gồm bánh quy hoặc trái cây. Năng lượng 1800 kJ/100 g được đổi sang kcal.\", \"portion_basis\": \"source_measure_scaled\", \"portion_note\": \"Khẩu phần tham khảo quy đổi từ đơn vị của nguồn, theo thứ tự Nhỏ/Vừa/Lớn: 1 × cỡ phần 25 g theo nhãn (25 g), 2 × cỡ phần 25 g theo nhãn (25 g), 4 × cỡ phần 25 g theo nhãn (25 g). Có thể nhập gram thực tế.\"}",
+      "reviewed": "true",
+      "display_name_vi": "",
+      "kcal_per_100g": "430.21",
+      "protein_per_100g": "18.90",
+      "carbohydrate_per_100g": "1.20",
+      "fat_per_100g": "31.50",
+      "small_grams": "25.00",
+      "medium_grams": "50.00",
+      "large_grams": "100.00",
+      "notes": {
+        "match_note": "Khay bốn loại phô mai theo nhãn sản phẩm, chưa gồm bánh quy hoặc trái cây. Năng lượng 1800 kJ/100 g được đổi sang kcal.",
+        "portion_basis": "source_measure_scaled",
+        "portion_note": "Khẩu phần tham khảo quy đổi từ đơn vị của nguồn, theo thứ tự Nhỏ/Vừa/Lớn: 1 × cỡ phần 25 g theo nhãn (25 g), 2 × cỡ phần 25 g theo nhãn (25 g), 4 × cỡ phần 25 g theo nhãn (25 g). Có thể nhập gram thực tế."
+      },
+      "source_nutrient_basis_grams": "100",
+      "source_nutrient_values": {
+        "kcal_per_100g": "430.21",
+        "protein_per_100g": "18.9",
+        "carbohydrate_per_100g": "1.2",
+        "fat_per_100g": "31.5"
+      }
+    },
+    {
+      "class_key": "chicken_quesadilla",
+      "source_name": "USDA FoodData Central FNDDS",
+      "source_version": "FNDDS 2021-2023 (2024-10-31 release)",
+      "source_record_id": "2708593",
+      "name": "Quesadilla, chicken",
+      "provenance_url": "https://fdc.nal.usda.gov/food-details/2708593/nutrients",
+      "retrieved_at": "2026-12-03T04:23:54.547835+00:00",
+      "mapping_note": "{\"match_note\": \"Tham chiếu cho biến thể ghi ở tên nguồn. Công thức thực tế có thể khác.\", \"portion_basis\": \"source_measure_scaled\", \"portion_note\": \"Khẩu phần tham khảo quy đổi từ đơn vị của nguồn, theo thứ tự Nhỏ/Vừa/Lớn: 1 × 1 triangular piece (35 g), 1 × 1 half circle (70 g), 1 × 1 full circle (140 g). Có thể nhập gram thực tế.\"}",
+      "reviewed": "true",
+      "display_name_vi": "",
+      "kcal_per_100g": "287.00",
+      "protein_per_100g": "14.40",
+      "carbohydrate_per_100g": "27.30",
+      "fat_per_100g": "13.00",
+      "small_grams": "35.00",
+      "medium_grams": "70.00",
+      "large_grams": "140.00",
+      "notes": {
+        "match_note": "Tham chiếu cho biến thể ghi ở tên nguồn. Công thức thực tế có thể khác.",
+        "portion_basis": "source_measure_scaled",
+        "portion_note": "Khẩu phần tham khảo quy đổi từ đơn vị của nguồn, theo thứ tự Nhỏ/Vừa/Lớn: 1 × 1 triangular piece (35 g), 1 × 1 half circle (70 g), 1 × 1 full circle (140 g). Có thể nhập gram thực tế."
+      },
+      "source_portion_ids": [
+        "303558",
+        "303557",
+        "303556"
+      ]
+    },
+    {
+      "class_key": "chicken_wings",
+      "source_name": "USDA FoodData Central FNDDS",
+      "source_version": "FNDDS 2021-2023 (2024-10-31 release)",
+      "source_record_id": "2706063",
+      "name": "Chicken wing, grilled with sauce",
+      "provenance_url": "https://fdc.nal.usda.gov/food-details/2706063/nutrients",
+      "retrieved_at": "2026-12-03T04:23:54.547835+00:00",
+      "mapping_note": "{\"match_note\": \"Tham chiếu cánh gà nướng có sốt. Cánh gà chiên có thành phần khác.\", \"portion_basis\": \"source_measure_scaled\", \"portion_note\": \"Khẩu phần tham khảo quy đổi từ đơn vị của nguồn, theo thứ tự Nhỏ/Vừa/Lớn: 1 × 1 wing, any size (55 g), 2 × 1 wing, any size (55 g), 3 × 1 wing, any size (55 g). Có thể nhập gram thực tế.\"}",
+      "reviewed": "true",
+      "display_name_vi": "",
+      "kcal_per_100g": "250.00",
+      "protein_per_100g": "19.00",
+      "carbohydrate_per_100g": "7.28",
+      "fat_per_100g": "15.50",
+      "small_grams": "55.00",
+      "medium_grams": "110.00",
+      "large_grams": "165.00",
+      "notes": {
+        "match_note": "Tham chiếu cánh gà nướng có sốt. Cánh gà chiên có thành phần khác.",
+        "portion_basis": "source_measure_scaled",
+        "portion_note": "Khẩu phần tham khảo quy đổi từ đơn vị của nguồn, theo thứ tự Nhỏ/Vừa/Lớn: 1 × 1 wing, any size (55 g), 2 × 1 wing, any size (55 g), 3 × 1 wing, any size (55 g). Có thể nhập gram thực tế."
+      },
+      "source_portion_ids": [
+        "293499",
+        "293499",
+        "293499"
+      ]
+    },
+    {
+      "class_key": "chocolate_cake",
+      "source_name": "USDA FoodData Central FNDDS",
+      "source_version": "FNDDS 2021-2023 (2024-10-31 release)",
+      "source_record_id": "2707866",
+      "name": "Cake or cupcake, chocolate with chocolate icing, bakery",
+      "provenance_url": "https://fdc.nal.usda.gov/food-details/2707866/nutrients",
+      "retrieved_at": "2026-12-03T04:23:54.547835+00:00",
+      "mapping_note": "{\"match_note\": \"Bánh chocolate có phủ kem chocolate.\", \"portion_basis\": \"source_measure_scaled\", \"portion_note\": \"Khẩu phần tham khảo quy đổi từ đơn vị của nguồn, theo thứ tự Nhỏ/Vừa/Lớn: 0.5 × 1 regular or small piece/slice, 1 layer cake (115 g), 1 × 1 regular or small piece/slice, 1 layer cake (115 g), 1.5 × 1 regular or small piece/slice, 1 layer cake (115 g). Có thể nhập gram thực tế.\"}",
+      "reviewed": "true",
+      "display_name_vi": "",
+      "kcal_per_100g": "345.00",
+      "protein_per_100g": "3.29",
+      "carbohydrate_per_100g": "52.20",
+      "fat_per_100g": "15.20",
+      "small_grams": "57.50",
+      "medium_grams": "115.00",
+      "large_grams": "172.50",
+      "notes": {
+        "match_note": "Bánh chocolate có phủ kem chocolate.",
+        "portion_basis": "source_measure_scaled",
+        "portion_note": "Khẩu phần tham khảo quy đổi từ đơn vị của nguồn, theo thứ tự Nhỏ/Vừa/Lớn: 0.5 × 1 regular or small piece/slice, 1 layer cake (115 g), 1 × 1 regular or small piece/slice, 1 layer cake (115 g), 1.5 × 1 regular or small piece/slice, 1 layer cake (115 g). Có thể nhập gram thực tế."
+      },
+      "source_portion_ids": [
+        "300171",
+        "300171",
+        "300171"
+      ]
+    },
+    {
+      "class_key": "chocolate_mousse",
+      "source_name": "USDA FoodData Central SR Legacy",
+      "source_version": "SR Legacy 2018-04 (FDC 2019 publication)",
+      "source_record_id": "168777",
+      "name": "Desserts, mousse, chocolate, prepared-from-recipe",
+      "provenance_url": "https://fdc.nal.usda.gov/food-details/168777/nutrients",
+      "retrieved_at": "2026-12-03T04:23:54.547835+00:00",
+      "mapping_note": "{\"match_note\": \"Tham chiếu cho biến thể ghi ở tên nguồn. Công thức thực tế có thể khác.\", \"portion_basis\": \"source_measure_scaled\", \"portion_note\": \"Khẩu phần tham khảo quy đổi từ đơn vị của nguồn, theo thứ tự Nhỏ/Vừa/Lớn: 0.33 × 0.5 cup (202 g), 0.5 × 0.5 cup (202 g), 0.75 × 0.5 cup (202 g). Có thể nhập gram thực tế.\"}",
+      "reviewed": "true",
+      "display_name_vi": "",
+      "kcal_per_100g": "225.00",
+      "protein_per_100g": "4.14",
+      "carbohydrate_per_100g": "16.07",
+      "fat_per_100g": "16.00",
+      "small_grams": "66.66",
+      "medium_grams": "101.00",
+      "large_grams": "151.50",
+      "notes": {
+        "match_note": "Tham chiếu cho biến thể ghi ở tên nguồn. Công thức thực tế có thể khác.",
+        "portion_basis": "source_measure_scaled",
+        "portion_note": "Khẩu phần tham khảo quy đổi từ đơn vị của nguồn, theo thứ tự Nhỏ/Vừa/Lớn: 0.33 × 0.5 cup (202 g), 0.5 × 0.5 cup (202 g), 0.75 × 0.5 cup (202 g). Có thể nhập gram thực tế."
+      },
+      "source_portion_ids": [
+        "83761",
+        "83761",
+        "83761"
+      ]
+    },
+    {
+      "class_key": "churros",
+      "source_name": "USDA FoodData Central FNDDS",
+      "source_version": "FNDDS 2021-2023 (2024-10-31 release)",
+      "source_record_id": "2708070",
+      "name": "Churros",
+      "provenance_url": "https://fdc.nal.usda.gov/food-details/2708070/nutrients",
+      "retrieved_at": "2026-12-03T04:23:54.547835+00:00",
+      "mapping_note": "{\"match_note\": \"Tham chiếu cho biến thể ghi ở tên nguồn. Công thức thực tế có thể khác.\", \"portion_basis\": \"source_measure_scaled\", \"portion_note\": \"Khẩu phần tham khảo quy đổi từ đơn vị của nguồn, theo thứ tự Nhỏ/Vừa/Lớn: 1 × 1 miniature (15 g), 1 × 1 regular (45 g), 2 × 1 regular (45 g). Có thể nhập gram thực tế.\"}",
+      "reviewed": "true",
+      "display_name_vi": "",
+      "kcal_per_100g": "419.00",
+      "protein_per_100g": "6.05",
+      "carbohydrate_per_100g": "48.90",
+      "fat_per_100g": "22.20",
+      "small_grams": "15.00",
+      "medium_grams": "45.00",
+      "large_grams": "90.00",
+      "notes": {
+        "match_note": "Tham chiếu cho biến thể ghi ở tên nguồn. Công thức thực tế có thể khác.",
+        "portion_basis": "source_measure_scaled",
+        "portion_note": "Khẩu phần tham khảo quy đổi từ đơn vị của nguồn, theo thứ tự Nhỏ/Vừa/Lớn: 1 × 1 miniature (15 g), 1 × 1 regular (45 g), 2 × 1 regular (45 g). Có thể nhập gram thực tế."
+      },
+      "source_portion_ids": [
+        "301120",
+        "301119",
+        "301119"
+      ]
+    },
+    {
+      "class_key": "clam_chowder",
+      "source_name": "USDA FoodData Central FNDDS",
+      "source_version": "FNDDS 2021-2023 (2024-10-31 release)",
+      "source_record_id": "2707139",
+      "name": "Soup, New England clam chowder",
+      "provenance_url": "https://fdc.nal.usda.gov/food-details/2707139/nutrients",
+      "retrieved_at": "2026-12-03T04:23:54.547835+00:00",
+      "mapping_note": "{\"match_note\": \"Biến thể New England.\", \"portion_basis\": \"source_measure_scaled\", \"portion_note\": \"Khẩu phần tham khảo quy đổi từ đơn vị của nguồn, theo thứ tự Nhỏ/Vừa/Lớn: 0.5 × 1 cup (255 g), 1 × 1 cup (255 g), 1.5 × 1 cup (255 g). Có thể nhập gram thực tế.\"}",
+      "reviewed": "true",
+      "display_name_vi": "",
+      "kcal_per_100g": "93.00",
+      "protein_per_100g": "3.12",
+      "carbohydrate_per_100g": "9.25",
+      "fat_per_100g": "4.80",
+      "small_grams": "127.50",
+      "medium_grams": "255.00",
+      "large_grams": "382.50",
+      "notes": {
+        "match_note": "Biến thể New England.",
+        "portion_basis": "source_measure_scaled",
+        "portion_note": "Khẩu phần tham khảo quy đổi từ đơn vị của nguồn, theo thứ tự Nhỏ/Vừa/Lớn: 0.5 × 1 cup (255 g), 1 × 1 cup (255 g), 1.5 × 1 cup (255 g). Có thể nhập gram thực tế."
+      },
+      "source_portion_ids": [
+        "297235",
+        "297235",
+        "297235"
+      ]
+    },
+    {
+      "class_key": "club_sandwich",
+      "source_name": "USDA FoodData Central FNDDS",
+      "source_version": "FNDDS 2021-2023 (2024-10-31 release)",
+      "source_record_id": "2706993",
+      "name": "Club sandwich on white",
+      "provenance_url": "https://fdc.nal.usda.gov/food-details/2706993/nutrients",
+      "retrieved_at": "2026-12-03T04:23:54.547835+00:00",
+      "mapping_note": "{\"match_note\": \"Bánh mì trắng.\", \"portion_basis\": \"source_measure_scaled\", \"portion_note\": \"Khẩu phần tham khảo quy đổi từ đơn vị của nguồn, theo thứ tự Nhỏ/Vừa/Lớn: 0.5 × 1 sandwich, any size (130 g), 1 × 1 sandwich, any size (130 g), 1.5 × 1 sandwich, any size (130 g). Có thể nhập gram thực tế.\"}",
+      "reviewed": "true",
+      "display_name_vi": "",
+      "kcal_per_100g": "222.00",
+      "protein_per_100g": "15.10",
+      "carbohydrate_per_100g": "23.10",
+      "fat_per_100g": "7.48",
+      "small_grams": "65.00",
+      "medium_grams": "130.00",
+      "large_grams": "195.00",
+      "notes": {
+        "match_note": "Bánh mì trắng.",
+        "portion_basis": "source_measure_scaled",
+        "portion_note": "Khẩu phần tham khảo quy đổi từ đơn vị của nguồn, theo thứ tự Nhỏ/Vừa/Lớn: 0.5 × 1 sandwich, any size (130 g), 1 × 1 sandwich, any size (130 g), 1.5 × 1 sandwich, any size (130 g). Có thể nhập gram thực tế."
+      },
+      "source_portion_ids": [
+        "296738",
+        "296738",
+        "296738"
+      ]
+    },
+    {
+      "class_key": "crab_cakes",
+      "source_name": "USDA FoodData Central FNDDS",
+      "source_version": "FNDDS 2021-2023 (2024-10-31 release)",
+      "source_record_id": "2706549",
+      "name": "Crab, cake",
+      "provenance_url": "https://fdc.nal.usda.gov/food-details/2706549/nutrients",
+      "retrieved_at": "2026-12-03T04:23:54.547835+00:00",
+      "mapping_note": "{\"match_note\": \"Tham chiếu cho biến thể ghi ở tên nguồn. Công thức thực tế có thể khác.\", \"portion_basis\": \"source_measure_scaled\", \"portion_note\": \"Khẩu phần tham khảo quy đổi từ đơn vị của nguồn, theo thứ tự Nhỏ/Vừa/Lớn: 0.5 × 1 cake or patty (85 g), 1 × 1 cake or patty (85 g), 1.5 × 1 cake or patty (85 g). Có thể nhập gram thực tế.\"}",
+      "reviewed": "true",
+      "display_name_vi": "",
+      "kcal_per_100g": "214.00",
+      "protein_per_100g": "14.40",
+      "carbohydrate_per_100g": "4.48",
+      "fat_per_100g": "15.00",
+      "small_grams": "42.50",
+      "medium_grams": "85.00",
+      "large_grams": "127.50",
+      "notes": {
+        "match_note": "Tham chiếu cho biến thể ghi ở tên nguồn. Công thức thực tế có thể khác.",
+        "portion_basis": "source_measure_scaled",
+        "portion_note": "Khẩu phần tham khảo quy đổi từ đơn vị của nguồn, theo thứ tự Nhỏ/Vừa/Lớn: 0.5 × 1 cake or patty (85 g), 1 × 1 cake or patty (85 g), 1.5 × 1 cake or patty (85 g). Có thể nhập gram thực tế."
+      },
+      "source_portion_ids": [
+        "295630",
+        "295630",
+        "295630"
+      ]
+    },
+    {
+      "class_key": "creme_brulee",
+      "source_name": "USDA FoodData Central FNDDS",
+      "source_version": "FNDDS 2021-2023 (2024-10-31 release)",
+      "source_record_id": "2705684",
+      "name": "Creme brulee",
+      "provenance_url": "https://fdc.nal.usda.gov/food-details/2705684/nutrients",
+      "retrieved_at": "2026-12-03T04:23:54.547835+00:00",
+      "mapping_note": "{\"match_note\": \"Tham chiếu cho biến thể ghi ở tên nguồn. Công thức thực tế có thể khác.\", \"portion_basis\": \"source_measure_scaled\", \"portion_note\": \"Khẩu phần tham khảo quy đổi từ đơn vị của nguồn, theo thứ tự Nhỏ/Vừa/Lớn: 0.25 × 1 cup (260 g), 0.5 × 1 cup (260 g), 0.75 × 1 cup (260 g). Có thể nhập gram thực tế.\"}",
+      "reviewed": "true",
+      "display_name_vi": "",
+      "kcal_per_100g": "113.00",
+      "protein_per_100g": "4.06",
+      "carbohydrate_per_100g": "17.80",
+      "fat_per_100g": "2.83",
+      "small_grams": "65.00",
+      "medium_grams": "130.00",
+      "large_grams": "195.00",
+      "notes": {
+        "match_note": "Tham chiếu cho biến thể ghi ở tên nguồn. Công thức thực tế có thể khác.",
+        "portion_basis": "source_measure_scaled",
+        "portion_note": "Khẩu phần tham khảo quy đổi từ đơn vị của nguồn, theo thứ tự Nhỏ/Vừa/Lớn: 0.25 × 1 cup (260 g), 0.5 × 1 cup (260 g), 0.75 × 1 cup (260 g). Có thể nhập gram thực tế."
+      },
+      "source_portion_ids": [
+        "291478",
+        "291478",
+        "291478"
+      ]
+    },
+    {
+      "class_key": "croque_madame",
+      "source_name": "ANSES Ciqual",
+      "source_version": "2025",
+      "source_record_id": "25542",
+      "name": "Croque-madame, fait maison",
+      "provenance_url": "https://doi.org/10.57745/RDMHWY",
+      "retrieved_at": "2026-12-03T04:23:54.547835+00:00",
+      "mapping_note": "{\"match_note\": \"Croque-madame làm tại nhà theo công thức Ciqual.\", \"portion_basis\": \"design_assumption\", \"portion_note\": \"Khẩu phần Nhỏ/Vừa/Lớn là quy ước của ứng dụng: 80.00/160.00/240.00 g. Có thể nhập gram thực tế.\"}",
+      "reviewed": "true",
+      "display_name_vi": "",
+      "kcal_per_100g": "261.00",
+      "protein_per_100g": "13.70",
+      "carbohydrate_per_100g": "16.10",
+      "fat_per_100g": "15.50",
+      "small_grams": "80.00",
+      "medium_grams": "160.00",
+      "large_grams": "240.00",
+      "notes": {
+        "match_note": "Croque-madame làm tại nhà theo công thức Ciqual.",
+        "portion_basis": "design_assumption",
+        "portion_note": "Khẩu phần Nhỏ/Vừa/Lớn là quy ước của ứng dụng: 80.00/160.00/240.00 g. Có thể nhập gram thực tế."
+      },
+      "source_nutrient_basis_grams": "100",
+      "source_nutrient_values": {
+        "kcal_per_100g": "261",
+        "protein_per_100g": "13.7",
+        "carbohydrate_per_100g": "16.1",
+        "fat_per_100g": "15.5"
+      }
+    },
+    {
+      "class_key": "cup_cakes",
+      "source_name": "USDA FoodData Central FNDDS",
+      "source_version": "FNDDS 2021-2023 (2024-10-31 release)",
+      "source_record_id": "2707891",
+      "name": "Cake or cupcake, white with white icing, bakery",
+      "provenance_url": "https://fdc.nal.usda.gov/food-details/2707891/nutrients",
+      "retrieved_at": "2026-12-03T04:23:54.547835+00:00",
+      "mapping_note": "{\"match_note\": \"Cupcake trắng có kem phủ trắng.\", \"portion_basis\": \"source_measure_scaled\", \"portion_note\": \"Khẩu phần tham khảo quy đổi từ đơn vị của nguồn, theo thứ tự Nhỏ/Vừa/Lớn: 1 × 1 miniature/bite size (30 g), 1 × 1 regular cupcake (90 g), 1.5 × 1 regular cupcake (90 g). Có thể nhập gram thực tế.\"}",
+      "reviewed": "true",
+      "display_name_vi": "",
+      "kcal_per_100g": "359.00",
+      "protein_per_100g": "2.40",
+      "carbohydrate_per_100g": "55.00",
+      "fat_per_100g": "14.30",
+      "small_grams": "30.00",
+      "medium_grams": "90.00",
+      "large_grams": "135.00",
+      "notes": {
+        "match_note": "Cupcake trắng có kem phủ trắng.",
+        "portion_basis": "source_measure_scaled",
+        "portion_note": "Khẩu phần tham khảo quy đổi từ đơn vị của nguồn, theo thứ tự Nhỏ/Vừa/Lớn: 1 × 1 miniature/bite size (30 g), 1 × 1 regular cupcake (90 g), 1.5 × 1 regular cupcake (90 g). Có thể nhập gram thực tế."
+      },
+      "source_portion_ids": [
+        "300276",
+        "300277",
+        "300277"
+      ]
+    },
+    {
+      "class_key": "deviled_eggs",
+      "source_name": "USDA FoodData Central FNDDS",
+      "source_version": "FNDDS 2021-2023 (2024-10-31 release)",
+      "source_record_id": "2707181",
+      "name": "Egg, deviled",
+      "provenance_url": "https://fdc.nal.usda.gov/food-details/2707181/nutrients",
+      "retrieved_at": "2026-12-03T04:23:54.547835+00:00",
+      "mapping_note": "{\"match_note\": \"Tham chiếu cho biến thể ghi ở tên nguồn. Công thức thực tế có thể khác.\", \"portion_basis\": \"source_measure_scaled\", \"portion_note\": \"Khẩu phần tham khảo quy đổi từ đơn vị của nguồn, theo thứ tự Nhỏ/Vừa/Lớn: 1 × 1 egg (30 g), 2 × 1 egg (30 g), 3 × 1 egg (30 g). Có thể nhập gram thực tế.\"}",
+      "reviewed": "true",
+      "display_name_vi": "",
+      "kcal_per_100g": "198.00",
+      "protein_per_100g": "11.50",
+      "carbohydrate_per_100g": "1.07",
+      "fat_per_100g": "15.90",
+      "small_grams": "30.00",
+      "medium_grams": "60.00",
+      "large_grams": "90.00",
+      "notes": {
+        "match_note": "Tham chiếu cho biến thể ghi ở tên nguồn. Công thức thực tế có thể khác.",
+        "portion_basis": "source_measure_scaled",
+        "portion_note": "Khẩu phần tham khảo quy đổi từ đơn vị của nguồn, theo thứ tự Nhỏ/Vừa/Lớn: 1 × 1 egg (30 g), 2 × 1 egg (30 g), 3 × 1 egg (30 g). Có thể nhập gram thực tế."
+      },
+      "source_portion_ids": [
+        "297347",
+        "297347",
+        "297347"
+      ]
+    },
+    {
+      "class_key": "donuts",
+      "source_name": "USDA FoodData Central FNDDS",
+      "source_version": "FNDDS 2021-2023 (2024-10-31 release)",
+      "source_record_id": "2708062",
+      "name": "Doughnut, NFS",
+      "provenance_url": "https://fdc.nal.usda.gov/food-details/2708062/nutrients",
+      "retrieved_at": "2026-12-03T04:23:54.547835+00:00",
+      "mapping_note": "{\"match_note\": \"Tham chiếu cho biến thể ghi ở tên nguồn. Công thức thực tế có thể khác.\", \"portion_basis\": \"source_measure_scaled\", \"portion_note\": \"Khẩu phần tham khảo quy đổi từ đơn vị của nguồn, theo thứ tự Nhỏ/Vừa/Lớn: 0.5 × 1 doughnut (75 g), 1 × 1 doughnut (75 g), 1.5 × 1 doughnut (75 g). Có thể nhập gram thực tế.\"}",
+      "reviewed": "true",
+      "display_name_vi": "",
+      "kcal_per_100g": "426.00",
+      "protein_per_100g": "5.52",
+      "carbohydrate_per_100g": "49.50",
+      "fat_per_100g": "22.90",
+      "small_grams": "37.50",
+      "medium_grams": "75.00",
+      "large_grams": "112.50",
+      "notes": {
+        "match_note": "Tham chiếu cho biến thể ghi ở tên nguồn. Công thức thực tế có thể khác.",
+        "portion_basis": "source_measure_scaled",
+        "portion_note": "Khẩu phần tham khảo quy đổi từ đơn vị của nguồn, theo thứ tự Nhỏ/Vừa/Lớn: 0.5 × 1 doughnut (75 g), 1 × 1 doughnut (75 g), 1.5 × 1 doughnut (75 g). Có thể nhập gram thực tế."
+      },
+      "source_portion_ids": [
+        "301088",
+        "301088",
+        "301088"
+      ]
+    },
+    {
+      "class_key": "dumplings",
+      "source_name": "USDA FoodData Central FNDDS",
+      "source_version": "FNDDS 2021-2023 (2024-10-31 release)",
+      "source_record_id": "2708708",
+      "name": "Wonton, dumpling or pot sticker, steamed",
+      "provenance_url": "https://fdc.nal.usda.gov/food-details/2708708/nutrients",
+      "retrieved_at": "2026-12-03T04:23:54.547835+00:00",
+      "mapping_note": "{\"match_note\": \"Tham chiếu há cảo/bánh nhân hấp.\", \"portion_basis\": \"source_measure_scaled\", \"portion_note\": \"Khẩu phần tham khảo quy đổi từ đơn vị của nguồn, theo thứ tự Nhỏ/Vừa/Lớn: 2 × 1 item, any size (25 g), 4 × 1 item, any size (25 g), 6 × 1 item, any size (25 g). Có thể nhập gram thực tế.\"}",
+      "reviewed": "true",
+      "display_name_vi": "",
+      "kcal_per_100g": "113.00",
+      "protein_per_100g": "6.90",
+      "carbohydrate_per_100g": "11.10",
+      "fat_per_100g": "4.60",
+      "small_grams": "50.00",
+      "medium_grams": "100.00",
+      "large_grams": "150.00",
+      "notes": {
+        "match_note": "Tham chiếu há cảo/bánh nhân hấp.",
+        "portion_basis": "source_measure_scaled",
+        "portion_note": "Khẩu phần tham khảo quy đổi từ đơn vị của nguồn, theo thứ tự Nhỏ/Vừa/Lớn: 2 × 1 item, any size (25 g), 4 × 1 item, any size (25 g), 6 × 1 item, any size (25 g). Có thể nhập gram thực tế."
+      },
+      "source_portion_ids": [
+        "304639",
+        "304639",
+        "304639"
+      ]
+    },
+    {
+      "class_key": "edamame",
+      "source_name": "USDA FoodData Central FNDDS",
+      "source_version": "FNDDS 2021-2023 (2024-10-31 release)",
+      "source_record_id": "2707436",
+      "name": "Edamame, cooked",
+      "provenance_url": "https://fdc.nal.usda.gov/food-details/2707436/nutrients",
+      "retrieved_at": "2026-12-03T04:23:54.547835+00:00",
+      "mapping_note": "{\"match_note\": \"Tham chiếu cho biến thể ghi ở tên nguồn. Công thức thực tế có thể khác.\", \"portion_basis\": \"source_measure_scaled\", \"portion_note\": \"Khẩu phần tham khảo quy đổi từ đơn vị của nguồn, theo thứ tự Nhỏ/Vừa/Lớn: 0.5 × 1 cup (160 g), 1 × 1 cup (160 g), 1.5 × 1 cup (160 g). Có thể nhập gram thực tế.\"}",
+      "reviewed": "true",
+      "display_name_vi": "",
+      "kcal_per_100g": "140.00",
+      "protein_per_100g": "11.50",
+      "carbohydrate_per_100g": "8.63",
+      "fat_per_100g": "7.58",
+      "small_grams": "80.00",
+      "medium_grams": "160.00",
+      "large_grams": "240.00",
+      "notes": {
+        "match_note": "Tham chiếu cho biến thể ghi ở tên nguồn. Công thức thực tế có thể khác.",
+        "portion_basis": "source_measure_scaled",
+        "portion_note": "Khẩu phần tham khảo quy đổi từ đơn vị của nguồn, theo thứ tự Nhỏ/Vừa/Lớn: 0.5 × 1 cup (160 g), 1 × 1 cup (160 g), 1.5 × 1 cup (160 g). Có thể nhập gram thực tế."
+      },
+      "source_portion_ids": [
+        "298121",
+        "298121",
+        "298121"
+      ]
+    },
+    {
+      "class_key": "eggs_benedict",
+      "source_name": "USDA FoodData Central FNDDS",
+      "source_version": "FNDDS 2021-2023 (2024-10-31 release)",
+      "source_record_id": "2707180",
+      "name": "Egg, Benedict",
+      "provenance_url": "https://fdc.nal.usda.gov/food-details/2707180/nutrients",
+      "retrieved_at": "2026-12-03T04:23:54.547835+00:00",
+      "mapping_note": "{\"match_note\": \"Tham chiếu cho biến thể ghi ở tên nguồn. Công thức thực tế có thể khác.\", \"portion_basis\": \"source_measure_scaled\", \"portion_note\": \"Khẩu phần tham khảo quy đổi từ đơn vị của nguồn, theo thứ tự Nhỏ/Vừa/Lớn: 0.5 × 1 egg (155 g), 1 × 1 egg (155 g), 1.5 × 1 egg (155 g). Có thể nhập gram thực tế.\"}",
+      "reviewed": "true",
+      "display_name_vi": "",
+      "kcal_per_100g": "288.00",
+      "protein_per_100g": "13.80",
+      "carbohydrate_per_100g": "8.48",
+      "fat_per_100g": "22.10",
+      "small_grams": "77.50",
+      "medium_grams": "155.00",
+      "large_grams": "232.50",
+      "notes": {
+        "match_note": "Tham chiếu cho biến thể ghi ở tên nguồn. Công thức thực tế có thể khác.",
+        "portion_basis": "source_measure_scaled",
+        "portion_note": "Khẩu phần tham khảo quy đổi từ đơn vị của nguồn, theo thứ tự Nhỏ/Vừa/Lớn: 0.5 × 1 egg (155 g), 1 × 1 egg (155 g), 1.5 × 1 egg (155 g). Có thể nhập gram thực tế."
+      },
+      "source_portion_ids": [
+        "297345",
+        "297345",
+        "297345"
+      ]
+    },
+    {
+      "class_key": "escargots",
+      "source_name": "USDA FoodData Central FNDDS",
+      "source_version": "FNDDS 2021-2023 (2024-10-31 release)",
+      "source_record_id": "2706368",
+      "name": "Escargot",
+      "provenance_url": "https://fdc.nal.usda.gov/food-details/2706368/nutrients",
+      "retrieved_at": "2026-12-03T04:23:54.547835+00:00",
+      "mapping_note": "{\"match_note\": \"Tham chiếu cho biến thể ghi ở tên nguồn. Công thức thực tế có thể khác.\", \"portion_basis\": \"source_measure_scaled\", \"portion_note\": \"Khẩu phần tham khảo quy đổi từ đơn vị của nguồn, theo thứ tự Nhỏ/Vừa/Lớn: 6 × 1 snail (5 g), 12 × 1 snail (5 g), 18 × 1 snail (5 g). Có thể nhập gram thực tế.\"}",
+      "reviewed": "true",
+      "display_name_vi": "",
+      "kcal_per_100g": "158.00",
+      "protein_per_100g": "20.00",
+      "carbohydrate_per_100g": "2.48",
+      "fat_per_100g": "6.91",
+      "small_grams": "30.00",
+      "medium_grams": "60.00",
+      "large_grams": "90.00",
+      "notes": {
+        "match_note": "Tham chiếu cho biến thể ghi ở tên nguồn. Công thức thực tế có thể khác.",
+        "portion_basis": "source_measure_scaled",
+        "portion_note": "Khẩu phần tham khảo quy đổi từ đơn vị của nguồn, theo thứ tự Nhỏ/Vừa/Lớn: 6 × 1 snail (5 g), 12 × 1 snail (5 g), 18 × 1 snail (5 g). Có thể nhập gram thực tế."
+      },
+      "source_portion_ids": [
+        "295091",
+        "295091",
+        "295091"
+      ]
+    },
+    {
+      "class_key": "falafel",
+      "source_name": "USDA FoodData Central FNDDS",
+      "source_version": "FNDDS 2021-2023 (2024-10-31 release)",
+      "source_record_id": "2707408",
+      "name": "Falafel",
+      "provenance_url": "https://fdc.nal.usda.gov/food-details/2707408/nutrients",
+      "retrieved_at": "2026-12-03T04:23:54.547835+00:00",
+      "mapping_note": "{\"match_note\": \"Tham chiếu cho biến thể ghi ở tên nguồn. Công thức thực tế có thể khác.\", \"portion_basis\": \"source_measure_scaled\", \"portion_note\": \"Khẩu phần tham khảo quy đổi từ đơn vị của nguồn, theo thứ tự Nhỏ/Vừa/Lớn: 2 × 1 patty (17 g), 4 × 1 patty (17 g), 6 × 1 patty (17 g). Có thể nhập gram thực tế.\"}",
+      "reviewed": "true",
+      "display_name_vi": "",
+      "kcal_per_100g": "514.00",
+      "protein_per_100g": "8.28",
+      "carbohydrate_per_100g": "29.00",
+      "fat_per_100g": "41.20",
+      "small_grams": "34.00",
+      "medium_grams": "68.00",
+      "large_grams": "102.00",
+      "notes": {
+        "match_note": "Tham chiếu cho biến thể ghi ở tên nguồn. Công thức thực tế có thể khác.",
+        "portion_basis": "source_measure_scaled",
+        "portion_note": "Khẩu phần tham khảo quy đổi từ đơn vị của nguồn, theo thứ tự Nhỏ/Vừa/Lớn: 2 × 1 patty (17 g), 4 × 1 patty (17 g), 6 × 1 patty (17 g). Có thể nhập gram thực tế."
+      },
+      "source_portion_ids": [
+        "298037",
+        "298037",
+        "298037"
+      ]
+    },
+    {
+      "class_key": "filet_mignon",
+      "source_name": "USDA FoodData Central SR Legacy",
+      "source_version": "SR Legacy 2018-04 (FDC 2019 publication)",
+      "source_record_id": "168722",
+      "name": "Beef, tenderloin, steak, separable lean and fat, trimmed to 1/8\" fat, choice, cooked, broiled",
+      "provenance_url": "https://fdc.nal.usda.gov/food-details/168722/nutrients",
+      "retrieved_at": "2026-12-03T04:23:54.547835+00:00",
+      "mapping_note": "{\"match_note\": \"Thăn nội bò đã nướng, không tính sốt.\", \"portion_basis\": \"source_measure_scaled\", \"portion_note\": \"Khẩu phần tham khảo quy đổi từ đơn vị của nguồn, theo thứ tự Nhỏ/Vừa/Lớn: 1 × 3 oz (85 g), 1 × 1 steak (yield from 181 g raw meat) (140 g), 1.5 × 1 steak (yield from 181 g raw meat) (140 g). Có thể nhập gram thực tế.\"}",
+      "reviewed": "true",
+      "display_name_vi": "",
+      "kcal_per_100g": "273.00",
+      "protein_per_100g": "26.43",
+      "carbohydrate_per_100g": "0.00",
+      "fat_per_100g": "17.78",
+      "small_grams": "85.00",
+      "medium_grams": "140.00",
+      "large_grams": "210.00",
+      "notes": {
+        "match_note": "Thăn nội bò đã nướng, không tính sốt.",
+        "portion_basis": "source_measure_scaled",
+        "portion_note": "Khẩu phần tham khảo quy đổi từ đơn vị của nguồn, theo thứ tự Nhỏ/Vừa/Lớn: 1 × 3 oz (85 g), 1 × 1 steak (yield from 181 g raw meat) (140 g), 1.5 × 1 steak (yield from 181 g raw meat) (140 g). Có thể nhập gram thực tế."
+      },
+      "source_portion_ids": [
+        "83644",
+        "83643",
+        "83643"
+      ]
+    },
+    {
+      "class_key": "fish_and_chips",
+      "source_name": "On The Menu / Ritchies",
+      "source_version": "Product nutrition label",
+      "source_record_id": "pub-faves-320g",
+      "name": "On The Menu Pub Faves Beer Battered Fish & Chips",
+      "provenance_url": "https://rowville.shop.ritchies.com.au/lines/on-the-menu-fish-chips-320g",
+      "retrieved_at": "2026-12-03T04:23:54.547835+00:00",
+      "mapping_note": "{\"match_note\": \"Suất cá tẩm bột và khoai tây kèm sốt, đậu Hà Lan và cà rốt. Năng lượng 538 kJ/100 g được đổi sang kcal.\", \"portion_basis\": \"source_measure_scaled\", \"portion_note\": \"Khẩu phần tham khảo quy đổi từ đơn vị của nguồn, theo thứ tự Nhỏ/Vừa/Lớn: 0.5 × 1 hộp ghi trên nhãn (320 g), 1 × 1 hộp ghi trên nhãn (320 g), 1.5 × 1 hộp ghi trên nhãn (320 g). Có thể nhập gram thực tế.\"}",
+      "reviewed": "true",
+      "display_name_vi": "",
+      "kcal_per_100g": "128.59",
+      "protein_per_100g": "4.40",
+      "carbohydrate_per_100g": "15.30",
+      "fat_per_100g": "5.50",
+      "small_grams": "160.00",
+      "medium_grams": "320.00",
+      "large_grams": "480.00",
+      "notes": {
+        "match_note": "Suất cá tẩm bột và khoai tây kèm sốt, đậu Hà Lan và cà rốt. Năng lượng 538 kJ/100 g được đổi sang kcal.",
+        "portion_basis": "source_measure_scaled",
+        "portion_note": "Khẩu phần tham khảo quy đổi từ đơn vị của nguồn, theo thứ tự Nhỏ/Vừa/Lớn: 0.5 × 1 hộp ghi trên nhãn (320 g), 1 × 1 hộp ghi trên nhãn (320 g), 1.5 × 1 hộp ghi trên nhãn (320 g). Có thể nhập gram thực tế."
+      },
+      "source_nutrient_basis_grams": "100",
+      "source_nutrient_values": {
+        "kcal_per_100g": "128.59",
+        "protein_per_100g": "4.4",
+        "carbohydrate_per_100g": "15.3",
+        "fat_per_100g": "5.5"
+      }
+    },
+    {
+      "class_key": "foie_gras",
+      "source_name": "USDA FoodData Central SR Legacy",
+      "source_version": "SR Legacy 2018-04 (FDC 2019 publication)",
+      "source_record_id": "171100",
+      "name": "Pate de foie gras, canned (goose liver pate), smoked",
+      "provenance_url": "https://fdc.nal.usda.gov/food-details/171100/nutrients",
+      "retrieved_at": "2026-12-03T04:23:54.547835+00:00",
+      "mapping_note": "{\"match_note\": \"Chỉ phù hợp cho pâté foie gras gan ngỗng hun khói, không đại diện gan áp chảo.\", \"portion_basis\": \"source_measure_scaled\", \"portion_note\": \"Khẩu phần tham khảo quy đổi từ đơn vị của nguồn, theo thứ tự Nhỏ/Vừa/Lớn: 1 × 1 tbsp (13 g), 2 × 1 tbsp (13 g), 3 × 1 tbsp (13 g). Có thể nhập gram thực tế.\"}",
+      "reviewed": "true",
+      "display_name_vi": "",
+      "kcal_per_100g": "462.00",
+      "protein_per_100g": "11.40",
+      "carbohydrate_per_100g": "4.67",
+      "fat_per_100g": "43.84",
+      "small_grams": "13.00",
+      "medium_grams": "26.00",
+      "large_grams": "39.00",
+      "notes": {
+        "match_note": "Chỉ phù hợp cho pâté foie gras gan ngỗng hun khói, không đại diện gan áp chảo.",
+        "portion_basis": "source_measure_scaled",
+        "portion_note": "Khẩu phần tham khảo quy đổi từ đơn vị của nguồn, theo thứ tự Nhỏ/Vừa/Lớn: 1 × 1 tbsp (13 g), 2 × 1 tbsp (13 g), 3 × 1 tbsp (13 g). Có thể nhập gram thực tế."
+      },
+      "source_portion_ids": [
+        "87965",
+        "87965",
+        "87965"
+      ]
+    },
+    {
+      "class_key": "french_onion_soup",
+      "source_name": "USDA FoodData Central FNDDS",
+      "source_version": "FNDDS 2021-2023 (2024-10-31 release)",
+      "source_record_id": "2710108",
+      "name": "Soup, French onion",
+      "provenance_url": "https://fdc.nal.usda.gov/food-details/2710108/nutrients",
+      "retrieved_at": "2026-12-03T04:23:54.547835+00:00",
+      "mapping_note": "{\"match_note\": \"Tham chiếu cho biến thể ghi ở tên nguồn. Công thức thực tế có thể khác.\", \"portion_basis\": \"source_measure_scaled\", \"portion_note\": \"Khẩu phần tham khảo quy đổi từ đơn vị của nguồn, theo thứ tự Nhỏ/Vừa/Lớn: 0.5 × 1 cup (245 g), 1 × 1 cup (245 g), 1.5 × 1 cup (245 g). Có thể nhập gram thực tế.\"}",
+      "reviewed": "true",
+      "display_name_vi": "",
+      "kcal_per_100g": "108.00",
+      "protein_per_100g": "5.45",
+      "carbohydrate_per_100g": "11.80",
+      "fat_per_100g": "4.47",
+      "small_grams": "122.50",
+      "medium_grams": "245.00",
+      "large_grams": "367.50",
+      "notes": {
+        "match_note": "Tham chiếu cho biến thể ghi ở tên nguồn. Công thức thực tế có thể khác.",
+        "portion_basis": "source_measure_scaled",
+        "portion_note": "Khẩu phần tham khảo quy đổi từ đơn vị của nguồn, theo thứ tự Nhỏ/Vừa/Lớn: 0.5 × 1 cup (245 g), 1 × 1 cup (245 g), 1.5 × 1 cup (245 g). Có thể nhập gram thực tế."
+      },
+      "source_portion_ids": [
+        "309248",
+        "309248",
+        "309248"
+      ]
+    },
+    {
+      "class_key": "french_toast",
+      "source_name": "USDA FoodData Central FNDDS",
+      "source_version": "FNDDS 2021-2023 (2024-10-31 release)",
+      "source_record_id": "2708335",
+      "name": "French toast, plain",
+      "provenance_url": "https://fdc.nal.usda.gov/food-details/2708335/nutrients",
+      "retrieved_at": "2026-12-03T04:23:54.547835+00:00",
+      "mapping_note": "{\"match_note\": \"French toast thường, chưa gồm syrup hoặc topping.\", \"portion_basis\": \"source_measure_scaled\", \"portion_note\": \"Khẩu phần tham khảo quy đổi từ đơn vị của nguồn, theo thứ tự Nhỏ/Vừa/Lớn: 1 × 1 slice, any size (65 g), 2 × 1 slice, any size (65 g), 3 × 1 slice, any size (65 g). Có thể nhập gram thực tế.\"}",
+      "reviewed": "true",
+      "display_name_vi": "",
+      "kcal_per_100g": "273.00",
+      "protein_per_100g": "10.40",
+      "carbohydrate_per_100g": "32.30",
+      "fat_per_100g": "11.40",
+      "small_grams": "65.00",
+      "medium_grams": "130.00",
+      "large_grams": "195.00",
+      "notes": {
+        "match_note": "French toast thường, chưa gồm syrup hoặc topping.",
+        "portion_basis": "source_measure_scaled",
+        "portion_note": "Khẩu phần tham khảo quy đổi từ đơn vị của nguồn, theo thứ tự Nhỏ/Vừa/Lớn: 1 × 1 slice, any size (65 g), 2 × 1 slice, any size (65 g), 3 × 1 slice, any size (65 g). Có thể nhập gram thực tế."
+      },
+      "source_portion_ids": [
+        "302613",
+        "302613",
+        "302613"
+      ]
+    },
+    {
+      "class_key": "fried_calamari",
+      "source_name": "USDA FoodData Central FNDDS",
+      "source_version": "FNDDS 2021-2023 (2024-10-31 release)",
+      "source_record_id": "2706334",
+      "name": "Calamari, fried",
+      "provenance_url": "https://fdc.nal.usda.gov/food-details/2706334/nutrients",
+      "retrieved_at": "2026-12-03T04:23:54.547835+00:00",
+      "mapping_note": "{\"match_note\": \"Tham chiếu cho biến thể ghi ở tên nguồn. Công thức thực tế có thể khác.\", \"portion_basis\": \"source_measure_scaled\", \"portion_note\": \"Khẩu phần tham khảo quy đổi từ đơn vị của nguồn, theo thứ tự Nhỏ/Vừa/Lớn: 0.5 × 1 cup (135 g), 1 × 1 cup (135 g), 1.5 × 1 cup (135 g). Có thể nhập gram thực tế.\"}",
+      "reviewed": "true",
+      "display_name_vi": "",
+      "kcal_per_100g": "234.00",
+      "protein_per_100g": "13.80",
+      "carbohydrate_per_100g": "14.10",
+      "fat_per_100g": "13.20",
+      "small_grams": "67.50",
+      "medium_grams": "135.00",
+      "large_grams": "202.50",
+      "notes": {
+        "match_note": "Tham chiếu cho biến thể ghi ở tên nguồn. Công thức thực tế có thể khác.",
+        "portion_basis": "source_measure_scaled",
+        "portion_note": "Khẩu phần tham khảo quy đổi từ đơn vị của nguồn, theo thứ tự Nhỏ/Vừa/Lớn: 0.5 × 1 cup (135 g), 1 × 1 cup (135 g), 1.5 × 1 cup (135 g). Có thể nhập gram thực tế."
+      },
+      "source_portion_ids": [
+        "294963",
+        "294963",
+        "294963"
+      ]
+    },
+    {
+      "class_key": "fried_rice",
+      "source_name": "USDA FoodData Central FNDDS",
+      "source_version": "FNDDS 2021-2023 (2024-10-31 release)",
+      "source_record_id": "2708952",
+      "name": "Rice, fried, NFS",
+      "provenance_url": "https://fdc.nal.usda.gov/food-details/2708952/nutrients",
+      "retrieved_at": "2026-12-03T04:23:54.547835+00:00",
+      "mapping_note": "{\"match_note\": \"Tham chiếu cho biến thể ghi ở tên nguồn. Công thức thực tế có thể khác.\", \"portion_basis\": \"source_measure_scaled\", \"portion_note\": \"Khẩu phần tham khảo quy đổi từ đơn vị của nguồn, theo thứ tự Nhỏ/Vừa/Lớn: 0.5 × 1 cup (198 g), 1 × 1 cup (198 g), 1.5 × 1 cup (198 g). Có thể nhập gram thực tế.\"}",
+      "reviewed": "true",
+      "display_name_vi": "",
+      "kcal_per_100g": "174.00",
+      "protein_per_100g": "3.84",
+      "carbohydrate_per_100g": "32.50",
+      "fat_per_100g": "3.19",
+      "small_grams": "99.00",
+      "medium_grams": "198.00",
+      "large_grams": "297.00",
+      "notes": {
+        "match_note": "Tham chiếu cho biến thể ghi ở tên nguồn. Công thức thực tế có thể khác.",
+        "portion_basis": "source_measure_scaled",
+        "portion_note": "Khẩu phần tham khảo quy đổi từ đơn vị của nguồn, theo thứ tự Nhỏ/Vừa/Lớn: 0.5 × 1 cup (198 g), 1 × 1 cup (198 g), 1.5 × 1 cup (198 g). Có thể nhập gram thực tế."
+      },
+      "source_portion_ids": [
+        "305367",
+        "305367",
+        "305367"
+      ]
+    },
+    {
+      "class_key": "frozen_yogurt",
+      "source_name": "USDA FoodData Central FNDDS",
+      "source_version": "FNDDS 2021-2023 (2024-10-31 release)",
+      "source_record_id": "2705451",
+      "name": "Frozen yogurt, NFS",
+      "provenance_url": "https://fdc.nal.usda.gov/food-details/2705451/nutrients",
+      "retrieved_at": "2026-12-03T04:23:54.547835+00:00",
+      "mapping_note": "{\"match_note\": \"Tham chiếu cho biến thể ghi ở tên nguồn. Công thức thực tế có thể khác.\", \"portion_basis\": \"source_measure_scaled\", \"portion_note\": \"Khẩu phần tham khảo quy đổi từ đơn vị của nguồn, theo thứ tự Nhỏ/Vừa/Lớn: 0.5 × 1 scoop (160 g), 0.75 × 1 scoop (160 g), 1 × 1 scoop (160 g). Có thể nhập gram thực tế.\"}",
+      "reviewed": "true",
+      "display_name_vi": "",
+      "kcal_per_100g": "127.00",
+      "protein_per_100g": "3.00",
+      "carbohydrate_per_100g": "21.60",
+      "fat_per_100g": "3.60",
+      "small_grams": "80.00",
+      "medium_grams": "120.00",
+      "large_grams": "160.00",
+      "notes": {
+        "match_note": "Tham chiếu cho biến thể ghi ở tên nguồn. Công thức thực tế có thể khác.",
+        "portion_basis": "source_measure_scaled",
+        "portion_note": "Khẩu phần tham khảo quy đổi từ đơn vị của nguồn, theo thứ tự Nhỏ/Vừa/Lớn: 0.5 × 1 scoop (160 g), 0.75 × 1 scoop (160 g), 1 × 1 scoop (160 g). Có thể nhập gram thực tế."
+      },
+      "source_portion_ids": [
+        "290818",
+        "290818",
+        "290818"
+      ]
+    },
+    {
+      "class_key": "garlic_bread",
+      "source_name": "USDA FoodData Central FNDDS",
+      "source_version": "FNDDS 2021-2023 (2024-10-31 release)",
+      "source_record_id": "2707626",
+      "name": "Garlic bread, NFS",
+      "provenance_url": "https://fdc.nal.usda.gov/food-details/2707626/nutrients",
+      "retrieved_at": "2026-12-03T04:23:54.547835+00:00",
+      "mapping_note": "{\"match_note\": \"Tham chiếu cho biến thể ghi ở tên nguồn. Công thức thực tế có thể khác.\", \"portion_basis\": \"source_measure_scaled\", \"portion_note\": \"Khẩu phần tham khảo quy đổi từ đơn vị của nguồn, theo thứ tự Nhỏ/Vừa/Lớn: 1 × 1 small slice (39 g), 1 × 1 medium slice (79 g), 1 × 1 large slice (118 g). Có thể nhập gram thực tế.\"}",
+      "reviewed": "true",
+      "display_name_vi": "",
+      "kcal_per_100g": "349.00",
+      "protein_per_100g": "8.34",
+      "carbohydrate_per_100g": "41.60",
+      "fat_per_100g": "16.60",
+      "small_grams": "39.00",
+      "medium_grams": "79.00",
+      "large_grams": "118.00",
+      "notes": {
+        "match_note": "Tham chiếu cho biến thể ghi ở tên nguồn. Công thức thực tế có thể khác.",
+        "portion_basis": "source_measure_scaled",
+        "portion_note": "Khẩu phần tham khảo quy đổi từ đơn vị của nguồn, theo thứ tự Nhỏ/Vừa/Lớn: 1 × 1 small slice (39 g), 1 × 1 medium slice (79 g), 1 × 1 large slice (118 g). Có thể nhập gram thực tế."
+      },
+      "source_portion_ids": [
+        "298979",
+        "298980",
+        "298981"
+      ]
+    },
+    {
+      "class_key": "gnocchi",
+      "source_name": "USDA FoodData Central FNDDS",
+      "source_version": "FNDDS 2021-2023 (2024-10-31 release)",
+      "source_record_id": "2708722",
+      "name": "Gnocchi, potato",
+      "provenance_url": "https://fdc.nal.usda.gov/food-details/2708722/nutrients",
+      "retrieved_at": "2026-12-03T04:23:54.547835+00:00",
+      "mapping_note": "{\"match_note\": \"Gnocchi khoai tây, chưa tính sốt thêm.\", \"portion_basis\": \"source_measure_scaled\", \"portion_note\": \"Khẩu phần tham khảo quy đổi từ đơn vị của nguồn, theo thứ tự Nhỏ/Vừa/Lớn: 0.5 × 1 cup (188 g), 1 × 1 cup (188 g), 1.5 × 1 cup (188 g). Có thể nhập gram thực tế.\"}",
+      "reviewed": "true",
+      "display_name_vi": "",
+      "kcal_per_100g": "135.00",
+      "protein_per_100g": "2.44",
+      "carbohydrate_per_100g": "17.20",
+      "fat_per_100g": "6.33",
+      "small_grams": "94.00",
+      "medium_grams": "188.00",
+      "large_grams": "282.00",
+      "notes": {
+        "match_note": "Gnocchi khoai tây, chưa tính sốt thêm.",
+        "portion_basis": "source_measure_scaled",
+        "portion_note": "Khẩu phần tham khảo quy đổi từ đơn vị của nguồn, theo thứ tự Nhỏ/Vừa/Lớn: 0.5 × 1 cup (188 g), 1 × 1 cup (188 g), 1.5 × 1 cup (188 g). Có thể nhập gram thực tế."
+      },
+      "source_portion_ids": [
+        "304676",
+        "304676",
+        "304676"
+      ]
+    },
+    {
+      "class_key": "greek_salad",
+      "source_name": "USDA FoodData Central FNDDS",
+      "source_version": "FNDDS 2021-2023 (2024-10-31 release)",
+      "source_record_id": "2709830",
+      "name": "Greek Salad, no dressing",
+      "provenance_url": "https://fdc.nal.usda.gov/food-details/2709830/nutrients",
+      "retrieved_at": "2026-12-03T04:23:54.547835+00:00",
+      "mapping_note": "{\"match_note\": \"Bản ghi không có sốt trộn salad.\", \"portion_basis\": \"source_measure_scaled\", \"portion_note\": \"Khẩu phần tham khảo quy đổi từ đơn vị của nguồn, theo thứ tự Nhỏ/Vừa/Lớn: 1 × 1 cup (105 g), 1.5 × 1 cup (105 g), 2 × 1 cup (105 g). Có thể nhập gram thực tế.\"}",
+      "reviewed": "true",
+      "display_name_vi": "",
+      "kcal_per_100g": "48.00",
+      "protein_per_100g": "2.75",
+      "carbohydrate_per_100g": "4.35",
+      "fat_per_100g": "2.26",
+      "small_grams": "105.00",
+      "medium_grams": "157.50",
+      "large_grams": "210.00",
+      "notes": {
+        "match_note": "Bản ghi không có sốt trộn salad.",
+        "portion_basis": "source_measure_scaled",
+        "portion_note": "Khẩu phần tham khảo quy đổi từ đơn vị của nguồn, theo thứ tự Nhỏ/Vừa/Lớn: 1 × 1 cup (105 g), 1.5 × 1 cup (105 g), 2 × 1 cup (105 g). Có thể nhập gram thực tế."
+      },
+      "source_portion_ids": [
+        "308407",
+        "308407",
+        "308407"
+      ]
+    },
+    {
+      "class_key": "grilled_cheese_sandwich",
+      "source_name": "USDA FoodData Central FNDDS",
+      "source_version": "FNDDS 2021-2023 (2024-10-31 release)",
+      "source_record_id": "2705801",
+      "name": "Grilled cheese sandwich, NFS",
+      "provenance_url": "https://fdc.nal.usda.gov/food-details/2705801/nutrients",
+      "retrieved_at": "2026-12-03T04:23:54.547835+00:00",
+      "mapping_note": "{\"match_note\": \"Tham chiếu cho biến thể ghi ở tên nguồn. Công thức thực tế có thể khác.\", \"portion_basis\": \"source_measure_scaled\", \"portion_note\": \"Khẩu phần tham khảo quy đổi từ đơn vị của nguồn, theo thứ tự Nhỏ/Vừa/Lớn: 0.5 × 1 sandwich (116 g), 1 × 1 sandwich (116 g), 1.5 × 1 sandwich (116 g). Có thể nhập gram thực tế.\"}",
+      "reviewed": "true",
+      "display_name_vi": "",
+      "kcal_per_100g": "343.00",
+      "protein_per_100g": "11.00",
+      "carbohydrate_per_100g": "28.10",
+      "fat_per_100g": "20.80",
+      "small_grams": "58.00",
+      "medium_grams": "116.00",
+      "large_grams": "174.00",
+      "notes": {
+        "match_note": "Tham chiếu cho biến thể ghi ở tên nguồn. Công thức thực tế có thể khác.",
+        "portion_basis": "source_measure_scaled",
+        "portion_note": "Khẩu phần tham khảo quy đổi từ đơn vị của nguồn, theo thứ tự Nhỏ/Vừa/Lớn: 0.5 × 1 sandwich (116 g), 1 × 1 sandwich (116 g), 1.5 × 1 sandwich (116 g). Có thể nhập gram thực tế."
+      },
+      "source_portion_ids": [
+        "292001",
+        "292001",
+        "292001"
+      ]
+    },
+    {
+      "class_key": "grilled_salmon",
+      "source_name": "USDA FoodData Central FNDDS",
+      "source_version": "FNDDS 2021-2023 (2024-10-31 release)",
+      "source_record_id": "2706287",
+      "name": "Fish, salmon, grilled",
+      "provenance_url": "https://fdc.nal.usda.gov/food-details/2706287/nutrients",
+      "retrieved_at": "2026-12-03T04:23:54.547835+00:00",
+      "mapping_note": "{\"match_note\": \"Tham chiếu cho biến thể ghi ở tên nguồn. Công thức thực tế có thể khác.\", \"portion_basis\": \"source_measure_scaled\", \"portion_note\": \"Khẩu phần tham khảo quy đổi từ đơn vị của nguồn, theo thứ tự Nhỏ/Vừa/Lớn: 0.5 × 1 small/regular fillet (140 g), 1 × 1 small/regular fillet (140 g), 1 × 1 large fillet (210 g). Có thể nhập gram thực tế.\"}",
+      "reviewed": "true",
+      "display_name_vi": "",
+      "kcal_per_100g": "259.00",
+      "protein_per_100g": "25.90",
+      "carbohydrate_per_100g": "0.00",
+      "fat_per_100g": "16.50",
+      "small_grams": "70.00",
+      "medium_grams": "140.00",
+      "large_grams": "210.00",
+      "notes": {
+        "match_note": "Tham chiếu cho biến thể ghi ở tên nguồn. Công thức thực tế có thể khác.",
+        "portion_basis": "source_measure_scaled",
+        "portion_note": "Khẩu phần tham khảo quy đổi từ đơn vị của nguồn, theo thứ tự Nhỏ/Vừa/Lớn: 0.5 × 1 small/regular fillet (140 g), 1 × 1 small/regular fillet (140 g), 1 × 1 large fillet (210 g). Có thể nhập gram thực tế."
+      },
+      "source_portion_ids": [
+        "294674",
+        "294674",
+        "294675"
+      ]
+    },
+    {
+      "class_key": "guacamole",
+      "source_name": "USDA FoodData Central FNDDS",
+      "source_version": "FNDDS 2021-2023 (2024-10-31 release)",
+      "source_record_id": "2709307",
+      "name": "Guacamole, NFS",
+      "provenance_url": "https://fdc.nal.usda.gov/food-details/2709307/nutrients",
+      "retrieved_at": "2026-12-03T04:23:54.547835+00:00",
+      "mapping_note": "{\"match_note\": \"Tham chiếu cho biến thể ghi ở tên nguồn. Công thức thực tế có thể khác.\", \"portion_basis\": \"source_measure_scaled\", \"portion_note\": \"Khẩu phần tham khảo quy đổi từ đơn vị của nguồn, theo thứ tự Nhỏ/Vừa/Lớn: 1 × 1 tablespoon (15 g), 2 × 1 tablespoon (15 g), 4 × 1 tablespoon (15 g). Có thể nhập gram thực tế.\"}",
+      "reviewed": "true",
+      "display_name_vi": "",
+      "kcal_per_100g": "155.00",
+      "protein_per_100g": "1.95",
+      "carbohydrate_per_100g": "8.45",
+      "fat_per_100g": "14.20",
+      "small_grams": "15.00",
+      "medium_grams": "30.00",
+      "large_grams": "60.00",
+      "notes": {
+        "match_note": "Tham chiếu cho biến thể ghi ở tên nguồn. Công thức thực tế có thể khác.",
+        "portion_basis": "source_measure_scaled",
+        "portion_note": "Khẩu phần tham khảo quy đổi từ đơn vị của nguồn, theo thứ tự Nhỏ/Vừa/Lớn: 1 × 1 tablespoon (15 g), 2 × 1 tablespoon (15 g), 4 × 1 tablespoon (15 g). Có thể nhập gram thực tế."
+      },
+      "source_portion_ids": [
+        "306381",
+        "306381",
+        "306381"
+      ]
+    },
+    {
+      "class_key": "gyoza",
+      "source_name": "USDA FoodData Central FNDDS",
+      "source_version": "FNDDS 2021-2023 (2024-10-31 release)",
+      "source_record_id": "2708705",
+      "name": "Wonton, dumpling or pot sticker, fried",
+      "provenance_url": "https://fdc.nal.usda.gov/food-details/2708705/nutrients",
+      "retrieved_at": "2026-12-03T04:23:54.547835+00:00",
+      "mapping_note": "{\"match_note\": \"Tham chiếu bánh nhân chiên/pot sticker, khác gyoza hấp hoặc nhân chay.\", \"portion_basis\": \"source_measure_scaled\", \"portion_note\": \"Khẩu phần tham khảo quy đổi từ đơn vị của nguồn, theo thứ tự Nhỏ/Vừa/Lớn: 2 × 1 item, any size (25 g), 4 × 1 item, any size (25 g), 6 × 1 item, any size (25 g). Có thể nhập gram thực tế.\"}",
+      "reviewed": "true",
+      "display_name_vi": "",
+      "kcal_per_100g": "192.00",
+      "protein_per_100g": "8.76",
+      "carbohydrate_per_100g": "14.00",
+      "fat_per_100g": "11.10",
+      "small_grams": "50.00",
+      "medium_grams": "100.00",
+      "large_grams": "150.00",
+      "notes": {
+        "match_note": "Tham chiếu bánh nhân chiên/pot sticker, khác gyoza hấp hoặc nhân chay.",
+        "portion_basis": "source_measure_scaled",
+        "portion_note": "Khẩu phần tham khảo quy đổi từ đơn vị của nguồn, theo thứ tự Nhỏ/Vừa/Lớn: 2 × 1 item, any size (25 g), 4 × 1 item, any size (25 g), 6 × 1 item, any size (25 g). Có thể nhập gram thực tế."
+      },
+      "source_portion_ids": [
+        "304629",
+        "304629",
+        "304629"
+      ]
+    },
+    {
+      "class_key": "hot_and_sour_soup",
+      "source_name": "USDA FoodData Central FNDDS",
+      "source_version": "FNDDS 2021-2023 (2024-10-31 release)",
+      "source_record_id": "2707136",
+      "name": "Soup, hot and sour",
+      "provenance_url": "https://fdc.nal.usda.gov/food-details/2707136/nutrients",
+      "retrieved_at": "2026-12-03T04:23:54.547835+00:00",
+      "mapping_note": "{\"match_note\": \"Tham chiếu cho biến thể ghi ở tên nguồn. Công thức thực tế có thể khác.\", \"portion_basis\": \"source_measure_scaled\", \"portion_note\": \"Khẩu phần tham khảo quy đổi từ đơn vị của nguồn, theo thứ tự Nhỏ/Vừa/Lớn: 0.5 × 1 cup (245 g), 1 × 1 cup (245 g), 1.5 × 1 cup (245 g). Có thể nhập gram thực tế.\"}",
+      "reviewed": "true",
+      "display_name_vi": "",
+      "kcal_per_100g": "39.00",
+      "protein_per_100g": "2.58",
+      "carbohydrate_per_100g": "4.35",
+      "fat_per_100g": "1.21",
+      "small_grams": "122.50",
+      "medium_grams": "245.00",
+      "large_grams": "367.50",
+      "notes": {
+        "match_note": "Tham chiếu cho biến thể ghi ở tên nguồn. Công thức thực tế có thể khác.",
+        "portion_basis": "source_measure_scaled",
+        "portion_note": "Khẩu phần tham khảo quy đổi từ đơn vị của nguồn, theo thứ tự Nhỏ/Vừa/Lớn: 0.5 × 1 cup (245 g), 1 × 1 cup (245 g), 1.5 × 1 cup (245 g). Có thể nhập gram thực tế."
+      },
+      "source_portion_ids": [
+        "297225",
+        "297225",
+        "297225"
+      ]
+    },
+    {
+      "class_key": "hot_dog",
+      "source_name": "USDA FoodData Central FNDDS",
+      "source_version": "FNDDS 2021-2023 (2024-10-31 release)",
+      "source_record_id": "2707056",
+      "name": "Hot dog sandwich, NFS, on white bun",
+      "provenance_url": "https://fdc.nal.usda.gov/food-details/2707056/nutrients",
+      "retrieved_at": "2026-12-03T04:23:54.547835+00:00",
+      "mapping_note": "{\"match_note\": \"Gồm xúc xích và bánh mì trắng.\", \"portion_basis\": \"source_measure_scaled\", \"portion_note\": \"Khẩu phần tham khảo quy đổi từ đơn vị của nguồn, theo thứ tự Nhỏ/Vừa/Lớn: 0.5 × 1 sandwich (102 g), 1 × 1 sandwich (102 g), 1.5 × 1 sandwich (102 g). Có thể nhập gram thực tế.\"}",
+      "reviewed": "true",
+      "display_name_vi": "",
+      "kcal_per_100g": "296.00",
+      "protein_per_100g": "10.80",
+      "carbohydrate_per_100g": "23.70",
+      "fat_per_100g": "17.40",
+      "small_grams": "51.00",
+      "medium_grams": "102.00",
+      "large_grams": "153.00",
+      "notes": {
+        "match_note": "Gồm xúc xích và bánh mì trắng.",
+        "portion_basis": "source_measure_scaled",
+        "portion_note": "Khẩu phần tham khảo quy đổi từ đơn vị của nguồn, theo thứ tự Nhỏ/Vừa/Lớn: 0.5 × 1 sandwich (102 g), 1 × 1 sandwich (102 g), 1.5 × 1 sandwich (102 g). Có thể nhập gram thực tế."
+      },
+      "source_portion_ids": [
+        "297009",
+        "297009",
+        "297009"
+      ]
+    },
+    {
+      "class_key": "huevos_rancheros",
+      "source_name": "USDA FoodData Central FNDDS",
+      "source_version": "FNDDS 2021-2023 (2024-10-31 release)",
+      "source_record_id": "2707191",
+      "name": "Huevos rancheros",
+      "provenance_url": "https://fdc.nal.usda.gov/food-details/2707191/nutrients",
+      "retrieved_at": "2026-12-03T04:23:54.547835+00:00",
+      "mapping_note": "{\"match_note\": \"Tham chiếu cho biến thể ghi ở tên nguồn. Công thức thực tế có thể khác.\", \"portion_basis\": \"source_measure_scaled\", \"portion_note\": \"Khẩu phần tham khảo quy đổi từ đơn vị của nguồn, theo thứ tự Nhỏ/Vừa/Lớn: 1 × 1 egg (118 g), 2 × 1 egg (118 g), 3 × 1 egg (118 g). Có thể nhập gram thực tế.\"}",
+      "reviewed": "true",
+      "display_name_vi": "",
+      "kcal_per_100g": "121.00",
+      "protein_per_100g": "6.68",
+      "carbohydrate_per_100g": "8.85",
+      "fat_per_100g": "6.65",
+      "small_grams": "118.00",
+      "medium_grams": "236.00",
+      "large_grams": "354.00",
+      "notes": {
+        "match_note": "Tham chiếu cho biến thể ghi ở tên nguồn. Công thức thực tế có thể khác.",
+        "portion_basis": "source_measure_scaled",
+        "portion_note": "Khẩu phần tham khảo quy đổi từ đơn vị của nguồn, theo thứ tự Nhỏ/Vừa/Lớn: 1 × 1 egg (118 g), 2 × 1 egg (118 g), 3 × 1 egg (118 g). Có thể nhập gram thực tế."
+      },
+      "source_portion_ids": [
+        "297403",
+        "297403",
+        "297403"
+      ]
+    },
+    {
+      "class_key": "hummus",
+      "source_name": "USDA FoodData Central FNDDS",
+      "source_version": "FNDDS 2021-2023 (2024-10-31 release)",
+      "source_record_id": "2707402",
+      "name": "Hummus, plain",
+      "provenance_url": "https://fdc.nal.usda.gov/food-details/2707402/nutrients",
+      "retrieved_at": "2026-12-03T04:23:54.547835+00:00",
+      "mapping_note": "{\"match_note\": \"Tham chiếu cho biến thể ghi ở tên nguồn. Công thức thực tế có thể khác.\", \"portion_basis\": \"source_measure_scaled\", \"portion_note\": \"Khẩu phần tham khảo quy đổi từ đơn vị của nguồn, theo thứ tự Nhỏ/Vừa/Lớn: 1 × 1 tablespoon (15 g), 2 × 1 tablespoon (15 g), 4 × 1 tablespoon (15 g). Có thể nhập gram thực tế.\"}",
+      "reviewed": "true",
+      "display_name_vi": "",
+      "kcal_per_100g": "243.00",
+      "protein_per_100g": "7.35",
+      "carbohydrate_per_100g": "14.90",
+      "fat_per_100g": "17.10",
+      "small_grams": "15.00",
+      "medium_grams": "30.00",
+      "large_grams": "60.00",
+      "notes": {
+        "match_note": "Tham chiếu cho biến thể ghi ở tên nguồn. Công thức thực tế có thể khác.",
+        "portion_basis": "source_measure_scaled",
+        "portion_note": "Khẩu phần tham khảo quy đổi từ đơn vị của nguồn, theo thứ tự Nhỏ/Vừa/Lớn: 1 × 1 tablespoon (15 g), 2 × 1 tablespoon (15 g), 4 × 1 tablespoon (15 g). Có thể nhập gram thực tế."
+      },
+      "source_portion_ids": [
+        "298023",
+        "298023",
+        "298023"
+      ]
+    },
+    {
+      "class_key": "lasagna",
+      "source_name": "USDA FoodData Central FNDDS",
+      "source_version": "FNDDS 2021-2023 (2024-10-31 release)",
+      "source_record_id": "2708750",
+      "name": "Lasagna with meat",
+      "provenance_url": "https://fdc.nal.usda.gov/food-details/2708750/nutrients",
+      "retrieved_at": "2026-12-03T04:23:54.547835+00:00",
+      "mapping_note": "{\"match_note\": \"Biến thể có thịt.\", \"portion_basis\": \"source_measure_scaled\", \"portion_note\": \"Khẩu phần tham khảo quy đổi từ đơn vị của nguồn, theo thứ tự Nhỏ/Vừa/Lớn: 0.5 × 1 cup (250 g), 1 × 1 cup (250 g), 1.5 × 1 cup (250 g). Có thể nhập gram thực tế.\"}",
+      "reviewed": "true",
+      "display_name_vi": "",
+      "kcal_per_100g": "139.00",
+      "protein_per_100g": "7.45",
+      "carbohydrate_per_100g": "16.20",
+      "fat_per_100g": "4.97",
+      "small_grams": "125.00",
+      "medium_grams": "250.00",
+      "large_grams": "375.00",
+      "notes": {
+        "match_note": "Biến thể có thịt.",
+        "portion_basis": "source_measure_scaled",
+        "portion_note": "Khẩu phần tham khảo quy đổi từ đơn vị của nguồn, theo thứ tự Nhỏ/Vừa/Lớn: 0.5 × 1 cup (250 g), 1 × 1 cup (250 g), 1.5 × 1 cup (250 g). Có thể nhập gram thực tế."
+      },
+      "source_portion_ids": [
+        "304769",
+        "304769",
+        "304769"
+      ]
+    },
+    {
+      "class_key": "lobster_bisque",
+      "source_name": "Sysco",
+      "source_version": "Technical sheet 2026-02-09",
+      "source_record_id": "14693",
+      "name": "Bisque de homard",
+      "provenance_url": "https://www.sysco.it/wp-content/uploads/2026/03/14693_Bisque_de_homard_FR.pdf#page=1",
+      "retrieved_at": "2026-12-03T04:23:54.547835+00:00",
+      "mapping_note": "{\"match_note\": \"Súp kem tôm hùm theo bảng kỹ thuật sản phẩm Sysco.\", \"portion_basis\": \"design_assumption\", \"portion_note\": \"Khẩu phần Nhỏ/Vừa/Lớn là quy ước của ứng dụng: 125.00/250.00/375.00 g. Có thể nhập gram thực tế.\"}",
+      "reviewed": "true",
+      "display_name_vi": "",
+      "kcal_per_100g": "66.00",
+      "protein_per_100g": "2.90",
+      "carbohydrate_per_100g": "5.70",
+      "fat_per_100g": "3.50",
+      "small_grams": "125.00",
+      "medium_grams": "250.00",
+      "large_grams": "375.00",
+      "notes": {
+        "match_note": "Súp kem tôm hùm theo bảng kỹ thuật sản phẩm Sysco.",
+        "portion_basis": "design_assumption",
+        "portion_note": "Khẩu phần Nhỏ/Vừa/Lớn là quy ước của ứng dụng: 125.00/250.00/375.00 g. Có thể nhập gram thực tế."
+      },
+      "source_nutrient_basis_grams": "100",
+      "source_nutrient_values": {
+        "kcal_per_100g": "66",
+        "protein_per_100g": "2.9",
+        "carbohydrate_per_100g": "5.7",
+        "fat_per_100g": "3.5"
+      }
+    },
+    {
+      "class_key": "lobster_roll_sandwich",
+      "source_name": "USDA FoodData Central Branded",
+      "source_version": "2021-10-28",
+      "source_record_id": "2089970",
+      "name": "Spicy Shrimp & Lobster Roll",
+      "provenance_url": "https://fdc.nal.usda.gov/food-details/2089970/nutrients",
+      "retrieved_at": "2026-12-03T04:23:54.547835+00:00",
+      "mapping_note": "{\"match_note\": \"Bánh mì kẹp tôm hùm có thêm tôm và sốt cay, theo nhãn trong USDA.\", \"portion_basis\": \"source_measure_scaled\", \"portion_note\": \"Khẩu phần tham khảo quy đổi từ đơn vị của nguồn, theo thứ tự Nhỏ/Vừa/Lớn: 0.5 × 1 bánh theo bản ghi USDA (213 g), 1 × 1 bánh theo bản ghi USDA (213 g), 1.5 × 1 bánh theo bản ghi USDA (213 g). Có thể nhập gram thực tế.\"}",
+      "reviewed": "true",
+      "display_name_vi": "",
+      "kcal_per_100g": "221.00",
+      "protein_per_100g": "9.86",
+      "carbohydrate_per_100g": "22.54",
+      "fat_per_100g": "10.33",
+      "small_grams": "106.50",
+      "medium_grams": "213.00",
+      "large_grams": "319.50",
+      "notes": {
+        "match_note": "Bánh mì kẹp tôm hùm có thêm tôm và sốt cay, theo nhãn trong USDA.",
+        "portion_basis": "source_measure_scaled",
+        "portion_note": "Khẩu phần tham khảo quy đổi từ đơn vị của nguồn, theo thứ tự Nhỏ/Vừa/Lớn: 0.5 × 1 bánh theo bản ghi USDA (213 g), 1 × 1 bánh theo bản ghi USDA (213 g), 1.5 × 1 bánh theo bản ghi USDA (213 g). Có thể nhập gram thực tế."
+      },
+      "source_nutrient_basis_grams": "100",
+      "source_nutrient_values": {
+        "kcal_per_100g": "221",
+        "protein_per_100g": "9.86",
+        "carbohydrate_per_100g": "22.54",
+        "fat_per_100g": "10.33"
+      }
+    },
+    {
+      "class_key": "macaroni_and_cheese",
+      "source_name": "USDA FoodData Central FNDDS",
+      "source_version": "FNDDS 2021-2023 (2024-10-31 release)",
+      "source_record_id": "2708811",
+      "name": "Macaroni or noodles with cheese",
+      "provenance_url": "https://fdc.nal.usda.gov/food-details/2708811/nutrients",
+      "retrieved_at": "2026-12-03T04:23:54.547835+00:00",
+      "mapping_note": "{\"match_note\": \"Tham chiếu cho biến thể ghi ở tên nguồn. Công thức thực tế có thể khác.\", \"portion_basis\": \"source_measure_scaled\", \"portion_note\": \"Khẩu phần tham khảo quy đổi từ đơn vị của nguồn, theo thứ tự Nhỏ/Vừa/Lớn: 0.5 × 1 cup (230 g), 1 × 1 cup (230 g), 1.5 × 1 cup (230 g). Có thể nhập gram thực tế.\"}",
+      "reviewed": "true",
+      "display_name_vi": "",
+      "kcal_per_100g": "223.00",
+      "protein_per_100g": "8.68",
+      "carbohydrate_per_100g": "23.10",
+      "fat_per_100g": "10.50",
+      "small_grams": "115.00",
+      "medium_grams": "230.00",
+      "large_grams": "345.00",
+      "notes": {
+        "match_note": "Tham chiếu cho biến thể ghi ở tên nguồn. Công thức thực tế có thể khác.",
+        "portion_basis": "source_measure_scaled",
+        "portion_note": "Khẩu phần tham khảo quy đổi từ đơn vị của nguồn, theo thứ tự Nhỏ/Vừa/Lớn: 0.5 × 1 cup (230 g), 1 × 1 cup (230 g), 1.5 × 1 cup (230 g). Có thể nhập gram thực tế."
+      },
+      "source_portion_ids": [
+        "304949",
+        "304949",
+        "304949"
+      ]
+    },
+    {
+      "class_key": "macarons",
+      "source_name": "ANSES Ciqual",
+      "source_version": "2025",
+      "source_record_id": "23024",
+      "name": "Macaron moelleux fourré à la confiture ou à la crème",
+      "provenance_url": "https://doi.org/10.57745/RDMHWY",
+      "retrieved_at": "2026-12-03T04:23:54.547835+00:00",
+      "mapping_note": "{\"match_note\": \"Bánh macaron mềm có nhân mứt hoặc kem.\", \"portion_basis\": \"design_assumption\", \"portion_note\": \"Khẩu phần Nhỏ/Vừa/Lớn là quy ước của ứng dụng: 20.00/40.00/60.00 g. Có thể nhập gram thực tế.\"}",
+      "reviewed": "true",
+      "display_name_vi": "",
+      "kcal_per_100g": "448.00",
+      "protein_per_100g": "11.00",
+      "carbohydrate_per_100g": "56.50",
+      "fat_per_100g": "19.00",
+      "small_grams": "20.00",
+      "medium_grams": "40.00",
+      "large_grams": "60.00",
+      "notes": {
+        "match_note": "Bánh macaron mềm có nhân mứt hoặc kem.",
+        "portion_basis": "design_assumption",
+        "portion_note": "Khẩu phần Nhỏ/Vừa/Lớn là quy ước của ứng dụng: 20.00/40.00/60.00 g. Có thể nhập gram thực tế."
+      },
+      "source_nutrient_basis_grams": "100",
+      "source_nutrient_values": {
+        "kcal_per_100g": "448",
+        "protein_per_100g": "11",
+        "carbohydrate_per_100g": "56.5",
+        "fat_per_100g": "19"
+      }
+    },
+    {
+      "class_key": "miso_soup",
+      "source_name": "USDA FoodData Central FNDDS",
+      "source_version": "FNDDS 2021-2023 (2024-10-31 release)",
+      "source_record_id": "2707455",
+      "name": "Soup, miso or tofu",
+      "provenance_url": "https://fdc.nal.usda.gov/food-details/2707455/nutrients",
+      "retrieved_at": "2026-12-03T04:23:54.547835+00:00",
+      "mapping_note": "{\"match_note\": \"Tham chiếu súp miso hoặc đậu phụ, không tính đồ ăn kèm.\", \"portion_basis\": \"source_measure_scaled\", \"portion_note\": \"Khẩu phần tham khảo quy đổi từ đơn vị của nguồn, theo thứ tự Nhỏ/Vừa/Lớn: 0.5 × 1 cup (245 g), 1 × 1 cup (245 g), 1.5 × 1 cup (245 g). Có thể nhập gram thực tế.\"}",
+      "reviewed": "true",
+      "display_name_vi": "",
+      "kcal_per_100g": "24.00",
+      "protein_per_100g": "2.21",
+      "carbohydrate_per_100g": "2.30",
+      "fat_per_100g": "0.85",
+      "small_grams": "122.50",
+      "medium_grams": "245.00",
+      "large_grams": "367.50",
+      "notes": {
+        "match_note": "Tham chiếu súp miso hoặc đậu phụ, không tính đồ ăn kèm.",
+        "portion_basis": "source_measure_scaled",
+        "portion_note": "Khẩu phần tham khảo quy đổi từ đơn vị của nguồn, theo thứ tự Nhỏ/Vừa/Lớn: 0.5 × 1 cup (245 g), 1 × 1 cup (245 g), 1.5 × 1 cup (245 g). Có thể nhập gram thực tế."
+      },
+      "source_portion_ids": [
+        "298175",
+        "298175",
+        "298175"
+      ]
+    },
+    {
+      "class_key": "mussels",
+      "source_name": "USDA FoodData Central FNDDS",
+      "source_version": "FNDDS 2021-2023 (2024-10-31 release)",
+      "source_record_id": "2706350",
+      "name": "Mussels",
+      "provenance_url": "https://fdc.nal.usda.gov/food-details/2706350/nutrients",
+      "retrieved_at": "2026-12-03T04:23:54.547835+00:00",
+      "mapping_note": "{\"match_note\": \"Tham chiếu cho biến thể ghi ở tên nguồn. Công thức thực tế có thể khác.\", \"portion_basis\": \"source_measure_scaled\", \"portion_note\": \"Khẩu phần tham khảo quy đổi từ đơn vị của nguồn, theo thứ tự Nhỏ/Vừa/Lớn: 4 × 1 mussel (15 g), 8 × 1 mussel (15 g), 12 × 1 mussel (15 g). Có thể nhập gram thực tế.\"}",
+      "reviewed": "true",
+      "display_name_vi": "",
+      "kcal_per_100g": "109.00",
+      "protein_per_100g": "15.10",
+      "carbohydrate_per_100g": "4.67",
+      "fat_per_100g": "2.84",
+      "small_grams": "60.00",
+      "medium_grams": "120.00",
+      "large_grams": "180.00",
+      "notes": {
+        "match_note": "Tham chiếu cho biến thể ghi ở tên nguồn. Công thức thực tế có thể khác.",
+        "portion_basis": "source_measure_scaled",
+        "portion_note": "Khẩu phần tham khảo quy đổi từ đơn vị của nguồn, theo thứ tự Nhỏ/Vừa/Lớn: 4 × 1 mussel (15 g), 8 × 1 mussel (15 g), 12 × 1 mussel (15 g). Có thể nhập gram thực tế."
+      },
+      "source_portion_ids": [
+        "295015",
+        "295015",
+        "295015"
+      ]
+    },
+    {
+      "class_key": "nachos",
+      "source_name": "USDA FoodData Central FNDDS",
+      "source_version": "FNDDS 2021-2023 (2024-10-31 release)",
+      "source_record_id": "2708576",
+      "name": "Nachos, NFS",
+      "provenance_url": "https://fdc.nal.usda.gov/food-details/2708576/nutrients",
+      "retrieved_at": "2026-12-03T04:23:54.547835+00:00",
+      "mapping_note": "{\"match_note\": \"Tham chiếu cho biến thể ghi ở tên nguồn. Công thức thực tế có thể khác.\", \"portion_basis\": \"source_measure_scaled\", \"portion_note\": \"Khẩu phần tham khảo quy đổi từ đơn vị của nguồn, theo thứ tự Nhỏ/Vừa/Lớn: 0.5 × 1 cup (135 g), 1 × 1 cup (135 g), 1 × 1 order (250 g). Có thể nhập gram thực tế.\"}",
+      "reviewed": "true",
+      "display_name_vi": "",
+      "kcal_per_100g": "265.00",
+      "protein_per_100g": "7.60",
+      "carbohydrate_per_100g": "23.80",
+      "fat_per_100g": "15.80",
+      "small_grams": "67.50",
+      "medium_grams": "135.00",
+      "large_grams": "250.00",
+      "notes": {
+        "match_note": "Tham chiếu cho biến thể ghi ở tên nguồn. Công thức thực tế có thể khác.",
+        "portion_basis": "source_measure_scaled",
+        "portion_note": "Khẩu phần tham khảo quy đổi từ đơn vị của nguồn, theo thứ tự Nhỏ/Vừa/Lớn: 0.5 × 1 cup (135 g), 1 × 1 cup (135 g), 1 × 1 order (250 g). Có thể nhập gram thực tế."
+      },
+      "source_portion_ids": [
+        "303488",
+        "303488",
+        "303487"
+      ]
+    },
+    {
+      "class_key": "onion_rings",
+      "source_name": "USDA FoodData Central FNDDS",
+      "source_version": "FNDDS 2021-2023 (2024-10-31 release)",
+      "source_record_id": "2710055",
+      "name": "Fried onion rings",
+      "provenance_url": "https://fdc.nal.usda.gov/food-details/2710055/nutrients",
+      "retrieved_at": "2026-12-03T04:23:54.547835+00:00",
+      "mapping_note": "{\"match_note\": \"Tham chiếu cho biến thể ghi ở tên nguồn. Công thức thực tế có thể khác.\", \"portion_basis\": \"source_measure_scaled\", \"portion_note\": \"Khẩu phần tham khảo quy đổi từ đơn vị của nguồn, theo thứ tự Nhỏ/Vừa/Lớn: 4 × 1 ring (10 g), 8 × 1 ring (10 g), 12 × 1 ring (10 g). Có thể nhập gram thực tế.\"}",
+      "reviewed": "true",
+      "display_name_vi": "",
+      "kcal_per_100g": "352.00",
+      "protein_per_100g": "4.19",
+      "carbohydrate_per_100g": "39.90",
+      "fat_per_100g": "19.80",
+      "small_grams": "40.00",
+      "medium_grams": "80.00",
+      "large_grams": "120.00",
+      "notes": {
+        "match_note": "Tham chiếu cho biến thể ghi ở tên nguồn. Công thức thực tế có thể khác.",
+        "portion_basis": "source_measure_scaled",
+        "portion_note": "Khẩu phần tham khảo quy đổi từ đơn vị của nguồn, theo thứ tự Nhỏ/Vừa/Lớn: 4 × 1 ring (10 g), 8 × 1 ring (10 g), 12 × 1 ring (10 g). Có thể nhập gram thực tế."
+      },
+      "source_portion_ids": [
+        "309089",
+        "309089",
+        "309089"
+      ]
+    },
+    {
+      "class_key": "oysters",
+      "source_name": "USDA FoodData Central FNDDS",
+      "source_version": "FNDDS 2021-2023 (2024-10-31 release)",
+      "source_record_id": "2706351",
+      "name": "Oysters, raw",
+      "provenance_url": "https://fdc.nal.usda.gov/food-details/2706351/nutrients",
+      "retrieved_at": "2026-12-03T04:23:54.547835+00:00",
+      "mapping_note": "{\"match_note\": \"Tham chiếu phần thịt hàu sống, không gồm vỏ hay topping.\", \"portion_basis\": \"source_measure_scaled\", \"portion_note\": \"Khẩu phần tham khảo quy đổi từ đơn vị của nguồn, theo thứ tự Nhỏ/Vừa/Lớn: 3 × 1 oyster (15 g), 6 × 1 oyster (15 g), 9 × 1 oyster (15 g). Có thể nhập gram thực tế.\"}",
+      "reviewed": "true",
+      "display_name_vi": "",
+      "kcal_per_100g": "51.00",
+      "protein_per_100g": "5.71",
+      "carbohydrate_per_100g": "2.72",
+      "fat_per_100g": "1.71",
+      "small_grams": "45.00",
+      "medium_grams": "90.00",
+      "large_grams": "135.00",
+      "notes": {
+        "match_note": "Tham chiếu phần thịt hàu sống, không gồm vỏ hay topping.",
+        "portion_basis": "source_measure_scaled",
+        "portion_note": "Khẩu phần tham khảo quy đổi từ đơn vị của nguồn, theo thứ tự Nhỏ/Vừa/Lớn: 3 × 1 oyster (15 g), 6 × 1 oyster (15 g), 9 × 1 oyster (15 g). Có thể nhập gram thực tế."
+      },
+      "source_portion_ids": [
+        "295018",
+        "295018",
+        "295018"
+      ]
+    },
+    {
+      "class_key": "pad_thai",
+      "source_name": "USDA FoodData Central FNDDS",
+      "source_version": "FNDDS 2021-2023 (2024-10-31 release)",
+      "source_record_id": "2708804",
+      "name": "Pad Thai, NFS",
+      "provenance_url": "https://fdc.nal.usda.gov/food-details/2708804/nutrients",
+      "retrieved_at": "2026-12-03T04:23:54.547835+00:00",
+      "mapping_note": "{\"match_note\": \"Tham chiếu cho biến thể ghi ở tên nguồn. Công thức thực tế có thể khác.\", \"portion_basis\": \"source_measure_scaled\", \"portion_note\": \"Khẩu phần tham khảo quy đổi từ đơn vị của nguồn, theo thứ tự Nhỏ/Vừa/Lớn: 0.5 × 1 cup (200 g), 1 × 1 cup (200 g), 1.5 × 1 cup (200 g). Có thể nhập gram thực tế.\"}",
+      "reviewed": "true",
+      "display_name_vi": "",
+      "kcal_per_100g": "154.00",
+      "protein_per_100g": "8.13",
+      "carbohydrate_per_100g": "14.40",
+      "fat_per_100g": "7.50",
+      "small_grams": "100.00",
+      "medium_grams": "200.00",
+      "large_grams": "300.00",
+      "notes": {
+        "match_note": "Tham chiếu cho biến thể ghi ở tên nguồn. Công thức thực tế có thể khác.",
+        "portion_basis": "source_measure_scaled",
+        "portion_note": "Khẩu phần tham khảo quy đổi từ đơn vị của nguồn, theo thứ tự Nhỏ/Vừa/Lớn: 0.5 × 1 cup (200 g), 1 × 1 cup (200 g), 1.5 × 1 cup (200 g). Có thể nhập gram thực tế."
+      },
+      "source_portion_ids": [
+        "304935",
+        "304935",
+        "304935"
+      ]
+    },
+    {
+      "class_key": "paella",
+      "source_name": "USDA FoodData Central FNDDS",
+      "source_version": "FNDDS 2021-2023 (2024-10-31 release)",
+      "source_record_id": "2706723",
+      "name": "Paella, NFS",
+      "provenance_url": "https://fdc.nal.usda.gov/food-details/2706723/nutrients",
+      "retrieved_at": "2026-12-03T04:23:54.547835+00:00",
+      "mapping_note": "{\"match_note\": \"Tham chiếu cho biến thể ghi ở tên nguồn. Công thức thực tế có thể khác.\", \"portion_basis\": \"source_measure_scaled\", \"portion_note\": \"Khẩu phần tham khảo quy đổi từ đơn vị của nguồn, theo thứ tự Nhỏ/Vừa/Lớn: 0.5 × 1 cup (240 g), 1 × 1 cup (240 g), 1.5 × 1 cup (240 g). Có thể nhập gram thực tế.\"}",
+      "reviewed": "true",
+      "display_name_vi": "",
+      "kcal_per_100g": "169.00",
+      "protein_per_100g": "9.53",
+      "carbohydrate_per_100g": "15.80",
+      "fat_per_100g": "7.17",
+      "small_grams": "120.00",
+      "medium_grams": "240.00",
+      "large_grams": "360.00",
+      "notes": {
+        "match_note": "Tham chiếu cho biến thể ghi ở tên nguồn. Công thức thực tế có thể khác.",
+        "portion_basis": "source_measure_scaled",
+        "portion_note": "Khẩu phần tham khảo quy đổi từ đơn vị của nguồn, theo thứ tự Nhỏ/Vừa/Lớn: 0.5 × 1 cup (240 g), 1 × 1 cup (240 g), 1.5 × 1 cup (240 g). Có thể nhập gram thực tế."
+      },
+      "source_portion_ids": [
+        "296054",
+        "296054",
+        "296054"
+      ]
+    },
+    {
+      "class_key": "pancakes",
+      "source_name": "USDA FoodData Central FNDDS",
+      "source_version": "FNDDS 2021-2023 (2024-10-31 release)",
+      "source_record_id": "2708294",
+      "name": "Pancakes, NFS",
+      "provenance_url": "https://fdc.nal.usda.gov/food-details/2708294/nutrients",
+      "retrieved_at": "2026-12-03T04:23:54.547835+00:00",
+      "mapping_note": "{\"match_note\": \"Tham chiếu cho biến thể ghi ở tên nguồn. Công thức thực tế có thể khác.\", \"portion_basis\": \"source_measure_scaled\", \"portion_note\": \"Khẩu phần tham khảo quy đổi từ đơn vị của nguồn, theo thứ tự Nhỏ/Vừa/Lớn: 2 × 1 small pancake (20 g), 2 × 1 medium pancake (50 g), 2 × 1 large pancake (90 g). Có thể nhập gram thực tế.\"}",
+      "reviewed": "true",
+      "display_name_vi": "",
+      "kcal_per_100g": "282.00",
+      "protein_per_100g": "7.41",
+      "carbohydrate_per_100g": "35.30",
+      "fat_per_100g": "12.10",
+      "small_grams": "40.00",
+      "medium_grams": "100.00",
+      "large_grams": "180.00",
+      "notes": {
+        "match_note": "Tham chiếu cho biến thể ghi ở tên nguồn. Công thức thực tế có thể khác.",
+        "portion_basis": "source_measure_scaled",
+        "portion_note": "Khẩu phần tham khảo quy đổi từ đơn vị của nguồn, theo thứ tự Nhỏ/Vừa/Lớn: 2 × 1 small pancake (20 g), 2 × 1 medium pancake (50 g), 2 × 1 large pancake (90 g). Có thể nhập gram thực tế."
+      },
+      "source_portion_ids": [
+        "302347",
+        "302348",
+        "302349"
+      ]
+    },
+    {
+      "class_key": "panna_cotta",
+      "source_name": "ANSES Ciqual",
+      "source_version": "2025",
+      "source_record_id": "19685",
+      "name": "Panna cotta, avec préparations de fruits ou caramel",
+      "provenance_url": "https://doi.org/10.57745/RDMHWY",
+      "retrieved_at": "2026-12-03T04:23:54.547835+00:00",
+      "mapping_note": "{\"match_note\": \"Panna cotta dùng lạnh có trái cây hoặc caramel.\", \"portion_basis\": \"design_assumption\", \"portion_note\": \"Khẩu phần Nhỏ/Vừa/Lớn là quy ước của ứng dụng: 60.00/120.00/180.00 g. Có thể nhập gram thực tế.\"}",
+      "reviewed": "true",
+      "display_name_vi": "",
+      "kcal_per_100g": "192.00",
+      "protein_per_100g": "2.69",
+      "carbohydrate_per_100g": "15.90",
+      "fat_per_100g": "12.10",
+      "small_grams": "60.00",
+      "medium_grams": "120.00",
+      "large_grams": "180.00",
+      "notes": {
+        "match_note": "Panna cotta dùng lạnh có trái cây hoặc caramel.",
+        "portion_basis": "design_assumption",
+        "portion_note": "Khẩu phần Nhỏ/Vừa/Lớn là quy ước của ứng dụng: 60.00/120.00/180.00 g. Có thể nhập gram thực tế."
+      },
+      "source_nutrient_basis_grams": "100",
+      "source_nutrient_values": {
+        "kcal_per_100g": "192",
+        "protein_per_100g": "2.69",
+        "carbohydrate_per_100g": "15.9",
+        "fat_per_100g": "12.1"
+      }
+    },
+    {
+      "class_key": "peking_duck",
+      "source_name": "USDA FoodData Central FNDDS",
+      "source_version": "FNDDS 2021-2023 (2024-10-31 release)",
+      "source_record_id": "2706139",
+      "name": "Duck, roasted, skin eaten",
+      "provenance_url": "https://fdc.nal.usda.gov/food-details/2706139/nutrients",
+      "retrieved_at": "2026-12-03T04:23:54.547835+00:00",
+      "mapping_note": "{\"match_note\": \"Ước tính cho thịt vịt quay có da, không áp cho cả phần có bánh cuốn và sốt.\", \"portion_basis\": \"source_measure_scaled\", \"portion_note\": \"Khẩu phần tham khảo quy đổi từ đơn vị của nguồn, theo thứ tự Nhỏ/Vừa/Lớn: 0.5 × 1 cup, cooked, diced (140 g), 1 × 1 cup, cooked, diced (140 g), 1.5 × 1 cup, cooked, diced (140 g). Có thể nhập gram thực tế.\"}",
+      "reviewed": "true",
+      "display_name_vi": "",
+      "kcal_per_100g": "336.00",
+      "protein_per_100g": "18.90",
+      "carbohydrate_per_100g": "0.00",
+      "fat_per_100g": "28.20",
+      "small_grams": "70.00",
+      "medium_grams": "140.00",
+      "large_grams": "210.00",
+      "notes": {
+        "match_note": "Ước tính cho thịt vịt quay có da, không áp cho cả phần có bánh cuốn và sốt.",
+        "portion_basis": "source_measure_scaled",
+        "portion_note": "Khẩu phần tham khảo quy đổi từ đơn vị của nguồn, theo thứ tự Nhỏ/Vừa/Lớn: 0.5 × 1 cup, cooked, diced (140 g), 1 × 1 cup, cooked, diced (140 g), 1.5 × 1 cup, cooked, diced (140 g). Có thể nhập gram thực tế."
+      },
+      "source_portion_ids": [
+        "293824",
+        "293824",
+        "293824"
+      ]
+    },
+    {
+      "class_key": "pho",
+      "source_name": "USDA FoodData Central FNDDS",
+      "source_version": "FNDDS 2021-2023 (2024-10-31 release)",
+      "source_record_id": "2707124",
+      "name": "Soup, pho, with meat",
+      "provenance_url": "https://fdc.nal.usda.gov/food-details/2707124/nutrients",
+      "retrieved_at": "2026-12-03T04:23:54.547835+00:00",
+      "mapping_note": "{\"match_note\": \"Biến thể phở có thịt, không tính rau/sốt thêm.\", \"portion_basis\": \"source_measure_scaled\", \"portion_note\": \"Khẩu phần tham khảo quy đổi từ đơn vị của nguồn, theo thứ tự Nhỏ/Vừa/Lớn: 1 × 1 cup (245 g), 1.5 × 1 cup (245 g), 2 × 1 cup (245 g). Có thể nhập gram thực tế.\"}",
+      "reviewed": "true",
+      "display_name_vi": "",
+      "kcal_per_100g": "77.00",
+      "protein_per_100g": "5.81",
+      "carbohydrate_per_100g": "5.60",
+      "fat_per_100g": "3.33",
+      "small_grams": "245.00",
+      "medium_grams": "367.50",
+      "large_grams": "490.00",
+      "notes": {
+        "match_note": "Biến thể phở có thịt, không tính rau/sốt thêm.",
+        "portion_basis": "source_measure_scaled",
+        "portion_note": "Khẩu phần tham khảo quy đổi từ đơn vị của nguồn, theo thứ tự Nhỏ/Vừa/Lớn: 1 × 1 cup (245 g), 1.5 × 1 cup (245 g), 2 × 1 cup (245 g). Có thể nhập gram thực tế."
+      },
+      "source_portion_ids": [
+        "297190",
+        "297190",
+        "297190"
+      ]
+    },
+    {
+      "class_key": "pork_chop",
+      "source_name": "USDA FoodData Central FNDDS",
+      "source_version": "FNDDS 2021-2023 (2024-10-31 release)",
+      "source_record_id": "2705866",
+      "name": "Pork, chop, NS as to fat eaten",
+      "provenance_url": "https://fdc.nal.usda.gov/food-details/2705866/nutrients",
+      "retrieved_at": "2026-12-03T04:23:54.547835+00:00",
+      "mapping_note": "{\"match_note\": \"Tham chiếu cho biến thể ghi ở tên nguồn. Công thức thực tế có thể khác.\", \"portion_basis\": \"source_measure_scaled\", \"portion_note\": \"Khẩu phần tham khảo quy đổi từ đơn vị của nguồn, theo thứ tự Nhỏ/Vừa/Lớn: 1 × 1 thin (90 g), 1 × 1 regular (120 g), 1 × 1 thick (180 g). Có thể nhập gram thực tế.\"}",
+      "reviewed": "true",
+      "display_name_vi": "",
+      "kcal_per_100g": "183.00",
+      "protein_per_100g": "27.50",
+      "carbohydrate_per_100g": "0.00",
+      "fat_per_100g": "7.55",
+      "small_grams": "90.00",
+      "medium_grams": "120.00",
+      "large_grams": "180.00",
+      "notes": {
+        "match_note": "Tham chiếu cho biến thể ghi ở tên nguồn. Công thức thực tế có thể khác.",
+        "portion_basis": "source_measure_scaled",
+        "portion_note": "Khẩu phần tham khảo quy đổi từ đơn vị của nguồn, theo thứ tự Nhỏ/Vừa/Lớn: 1 × 1 thin (90 g), 1 × 1 regular (120 g), 1 × 1 thick (180 g). Có thể nhập gram thực tế."
+      },
+      "source_portion_ids": [
+        "292334",
+        "292335",
+        "292336"
+      ]
+    },
+    {
+      "class_key": "poutine",
+      "source_name": "Health Canada",
+      "source_version": "Nutrient Value of Some Common Foods 2008",
+      "source_record_id": "6772",
+      "name": "Poutine",
+      "provenance_url": "https://www.canada.ca/en/health-canada/services/food-nutrition/healthy-eating/nutrient-data/table-12-mixed-dishes-nutrient-value-some-common-foods-2008.html",
+      "retrieved_at": "2026-12-03T04:23:54.547835+00:00",
+      "mapping_note": "{\"match_note\": \"Poutine theo Health Canada. Dữ liệu công bố cho 165 g được quy đổi về 100 g.\", \"portion_basis\": \"source_measure_scaled\", \"portion_note\": \"Khẩu phần tham khảo quy đổi từ đơn vị của nguồn, theo thứ tự Nhỏ/Vừa/Lớn: 0.5 × 250 mL (165 g), 1 × 250 mL (165 g), 1.5 × 250 mL (165 g). Có thể nhập gram thực tế.\"}",
+      "reviewed": "true",
+      "display_name_vi": "",
+      "kcal_per_100g": "230.30",
+      "protein_per_100g": "7.88",
+      "carbohydrate_per_100g": "15.15",
+      "fat_per_100g": "15.76",
+      "small_grams": "82.50",
+      "medium_grams": "165.00",
+      "large_grams": "247.50",
+      "notes": {
+        "match_note": "Poutine theo Health Canada. Dữ liệu công bố cho 165 g được quy đổi về 100 g.",
+        "portion_basis": "source_measure_scaled",
+        "portion_note": "Khẩu phần tham khảo quy đổi từ đơn vị của nguồn, theo thứ tự Nhỏ/Vừa/Lớn: 0.5 × 250 mL (165 g), 1 × 250 mL (165 g), 1.5 × 250 mL (165 g). Có thể nhập gram thực tế."
+      }
+    },
+    {
+      "class_key": "prime_rib",
+      "source_name": "USDA FoodData Central SR Legacy",
+      "source_version": "SR Legacy 2018-04 (FDC 2019 publication)",
+      "source_record_id": "168679",
+      "name": "Beef, rib, whole (ribs 6-12), separable lean and fat, trimmed to 1/8\" fat, prime, cooked, roasted",
+      "provenance_url": "https://fdc.nal.usda.gov/food-details/168679/nutrients",
+      "retrieved_at": "2026-12-03T04:23:54.547835+00:00",
+      "mapping_note": "{\"match_note\": \"Tham chiếu cho biến thể ghi ở tên nguồn. Công thức thực tế có thể khác.\", \"portion_basis\": \"source_measure_scaled\", \"portion_note\": \"Khẩu phần tham khảo quy đổi từ đơn vị của nguồn, theo thứ tự Nhỏ/Vừa/Lớn: 1 × 3 oz (85 g), 2 × 3 oz (85 g), 3 × 3 oz (85 g). Có thể nhập gram thực tế.\"}",
+      "reviewed": "true",
+      "display_name_vi": "",
+      "kcal_per_100g": "400.00",
+      "protein_per_100g": "22.57",
+      "carbohydrate_per_100g": "0.00",
+      "fat_per_100g": "33.70",
+      "small_grams": "85.00",
+      "medium_grams": "170.00",
+      "large_grams": "255.00",
+      "notes": {
+        "match_note": "Tham chiếu cho biến thể ghi ở tên nguồn. Công thức thực tế có thể khác.",
+        "portion_basis": "source_measure_scaled",
+        "portion_note": "Khẩu phần tham khảo quy đổi từ đơn vị của nguồn, theo thứ tự Nhỏ/Vừa/Lớn: 1 × 3 oz (85 g), 2 × 3 oz (85 g), 3 × 3 oz (85 g). Có thể nhập gram thực tế."
+      },
+      "source_portion_ids": [
+        "83556",
+        "83556",
+        "83556"
+      ]
+    },
+    {
+      "class_key": "pulled_pork_sandwich",
+      "source_name": "USDA FoodData Central FNDDS",
+      "source_version": "FNDDS 2021-2023 (2024-10-31 release)",
+      "source_record_id": "2706975",
+      "name": "Barbecue pork sandwich, on white bun",
+      "provenance_url": "https://fdc.nal.usda.gov/food-details/2706975/nutrients",
+      "retrieved_at": "2026-12-03T04:23:54.547835+00:00",
+      "mapping_note": "{\"match_note\": \"Biến thể sandwich thịt heo BBQ trên bánh mì trắng.\", \"portion_basis\": \"source_measure_scaled\", \"portion_note\": \"Khẩu phần tham khảo quy đổi từ đơn vị của nguồn, theo thứ tự Nhỏ/Vừa/Lớn: 1 × 1 miniature/slider (90 g), 1 × 1 regular sandwich (180 g), 1 × 1 large sandwich (270 g). Có thể nhập gram thực tế.\"}",
+      "reviewed": "true",
+      "display_name_vi": "",
+      "kcal_per_100g": "243.00",
+      "protein_per_100g": "15.00",
+      "carbohydrate_per_100g": "24.90",
+      "fat_per_100g": "8.83",
+      "small_grams": "90.00",
+      "medium_grams": "180.00",
+      "large_grams": "270.00",
+      "notes": {
+        "match_note": "Biến thể sandwich thịt heo BBQ trên bánh mì trắng.",
+        "portion_basis": "source_measure_scaled",
+        "portion_note": "Khẩu phần tham khảo quy đổi từ đơn vị của nguồn, theo thứ tự Nhỏ/Vừa/Lớn: 1 × 1 miniature/slider (90 g), 1 × 1 regular sandwich (180 g), 1 × 1 large sandwich (270 g). Có thể nhập gram thực tế."
+      },
+      "source_portion_ids": [
+        "296668",
+        "296666",
+        "296667"
+      ]
+    },
+    {
+      "class_key": "ramen",
+      "source_name": "USDA FoodData Central FNDDS",
+      "source_version": "FNDDS 2021-2023 (2024-10-31 release)",
+      "source_record_id": "2709153",
+      "name": "Ramen bowl, NFS",
+      "provenance_url": "https://fdc.nal.usda.gov/food-details/2709153/nutrients",
+      "retrieved_at": "2026-12-03T04:23:54.547835+00:00",
+      "mapping_note": "{\"match_note\": \"Tham chiếu cho biến thể ghi ở tên nguồn. Công thức thực tế có thể khác.\", \"portion_basis\": \"source_measure_scaled\", \"portion_note\": \"Khẩu phần tham khảo quy đổi từ đơn vị của nguồn, theo thứ tự Nhỏ/Vừa/Lớn: 1 × 1 cup (245 g), 1.5 × 1 cup (245 g), 2 × 1 cup (245 g). Có thể nhập gram thực tế.\"}",
+      "reviewed": "true",
+      "display_name_vi": "",
+      "kcal_per_100g": "127.00",
+      "protein_per_100g": "7.13",
+      "carbohydrate_per_100g": "14.00",
+      "fat_per_100g": "4.57",
+      "small_grams": "245.00",
+      "medium_grams": "367.50",
+      "large_grams": "490.00",
+      "notes": {
+        "match_note": "Tham chiếu cho biến thể ghi ở tên nguồn. Công thức thực tế có thể khác.",
+        "portion_basis": "source_measure_scaled",
+        "portion_note": "Khẩu phần tham khảo quy đổi từ đơn vị của nguồn, theo thứ tự Nhỏ/Vừa/Lớn: 1 × 1 cup (245 g), 1.5 × 1 cup (245 g), 2 × 1 cup (245 g). Có thể nhập gram thực tế."
+      },
+      "source_portion_ids": [
+        "305821",
+        "305821",
+        "305821"
+      ]
+    },
+    {
+      "class_key": "ravioli",
+      "source_name": "USDA FoodData Central FNDDS",
+      "source_version": "FNDDS 2021-2023 (2024-10-31 release)",
+      "source_record_id": "2708760",
+      "name": "Ravioli, NS as to filling, no sauce",
+      "provenance_url": "https://fdc.nal.usda.gov/food-details/2708760/nutrients",
+      "retrieved_at": "2026-12-03T04:23:54.547835+00:00",
+      "mapping_note": "{\"match_note\": \"Chưa tính sốt.\", \"portion_basis\": \"source_measure_scaled\", \"portion_note\": \"Khẩu phần tham khảo quy đổi từ đơn vị của nguồn, theo thứ tự Nhỏ/Vừa/Lớn: 0.5 × 1 cup (160 g), 1 × 1 cup (160 g), 1.5 × 1 cup (160 g). Có thể nhập gram thực tế.\"}",
+      "reviewed": "true",
+      "display_name_vi": "",
+      "kcal_per_100g": "185.00",
+      "protein_per_100g": "10.30",
+      "carbohydrate_per_100g": "19.90",
+      "fat_per_100g": "6.97",
+      "small_grams": "80.00",
+      "medium_grams": "160.00",
+      "large_grams": "240.00",
+      "notes": {
+        "match_note": "Chưa tính sốt.",
+        "portion_basis": "source_measure_scaled",
+        "portion_note": "Khẩu phần tham khảo quy đổi từ đơn vị của nguồn, theo thứ tự Nhỏ/Vừa/Lớn: 0.5 × 1 cup (160 g), 1 × 1 cup (160 g), 1.5 × 1 cup (160 g). Có thể nhập gram thực tế."
+      },
+      "source_portion_ids": [
+        "304824",
+        "304824",
+        "304824"
+      ]
+    },
+    {
+      "class_key": "red_velvet_cake",
+      "source_name": "USDA FoodData Central FNDDS",
+      "source_version": "FNDDS 2021-2023 (2024-10-31 release)",
+      "source_record_id": "2707884",
+      "name": "Cake or cupcake, red velvet",
+      "provenance_url": "https://fdc.nal.usda.gov/food-details/2707884/nutrients",
+      "retrieved_at": "2026-12-03T04:23:54.547835+00:00",
+      "mapping_note": "{\"match_note\": \"Tham chiếu cho biến thể ghi ở tên nguồn. Công thức thực tế có thể khác.\", \"portion_basis\": \"source_measure_scaled\", \"portion_note\": \"Khẩu phần tham khảo quy đổi từ đơn vị của nguồn, theo thứ tự Nhỏ/Vừa/Lớn: 0.33 × 1 piece/slice, any size (200 g), 0.5 × 1 piece/slice, any size (200 g), 0.75 × 1 piece/slice, any size (200 g). Có thể nhập gram thực tế.\"}",
+      "reviewed": "true",
+      "display_name_vi": "",
+      "kcal_per_100g": "355.00",
+      "protein_per_100g": "2.79",
+      "carbohydrate_per_100g": "54.40",
+      "fat_per_100g": "14.60",
+      "small_grams": "66.00",
+      "medium_grams": "100.00",
+      "large_grams": "150.00",
+      "notes": {
+        "match_note": "Tham chiếu cho biến thể ghi ở tên nguồn. Công thức thực tế có thể khác.",
+        "portion_basis": "source_measure_scaled",
+        "portion_note": "Khẩu phần tham khảo quy đổi từ đơn vị của nguồn, theo thứ tự Nhỏ/Vừa/Lớn: 0.33 × 1 piece/slice, any size (200 g), 0.5 × 1 piece/slice, any size (200 g), 0.75 × 1 piece/slice, any size (200 g). Có thể nhập gram thực tế."
+      },
+      "source_portion_ids": [
+        "300253",
+        "300253",
+        "300253"
+      ]
+    },
+    {
+      "class_key": "risotto",
+      "source_name": "UK CoFID",
+      "source_version": "2021",
+      "source_record_id": "11-999",
+      "name": "Risotto, plain, homemade",
+      "provenance_url": "https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid",
+      "retrieved_at": "2026-12-03T04:23:54.547835+00:00",
+      "mapping_note": "{\"match_note\": \"Risotto cơ bản làm tại nhà theo CoFID, chưa tính thịt hoặc hải sản thêm.\", \"portion_basis\": \"design_assumption\", \"portion_note\": \"Khẩu phần Nhỏ/Vừa/Lớn là quy ước của ứng dụng: 120.00/240.00/360.00 g. Có thể nhập gram thực tế.\"}",
+      "reviewed": "true",
+      "display_name_vi": "",
+      "kcal_per_100g": "184.00",
+      "protein_per_100g": "3.30",
+      "carbohydrate_per_100g": "35.60",
+      "fat_per_100g": "4.70",
+      "small_grams": "120.00",
+      "medium_grams": "240.00",
+      "large_grams": "360.00",
+      "notes": {
+        "match_note": "Risotto cơ bản làm tại nhà theo CoFID, chưa tính thịt hoặc hải sản thêm.",
+        "portion_basis": "design_assumption",
+        "portion_note": "Khẩu phần Nhỏ/Vừa/Lớn là quy ước của ứng dụng: 120.00/240.00/360.00 g. Có thể nhập gram thực tế."
+      },
+      "source_nutrient_basis_grams": "100",
+      "source_nutrient_values": {
+        "kcal_per_100g": "184",
+        "protein_per_100g": "3.3",
+        "carbohydrate_per_100g": "35.6",
+        "fat_per_100g": "4.7"
+      }
+    },
+    {
+      "class_key": "samosa",
+      "source_name": "USDA FoodData Central FNDDS",
+      "source_version": "FNDDS 2021-2023 (2024-10-31 release)",
+      "source_record_id": "2708730",
+      "name": "Samosa",
+      "provenance_url": "https://fdc.nal.usda.gov/food-details/2708730/nutrients",
+      "retrieved_at": "2026-12-03T04:23:54.547835+00:00",
+      "mapping_note": "{\"match_note\": \"Tham chiếu cho biến thể ghi ở tên nguồn. Công thức thực tế có thể khác.\", \"portion_basis\": \"source_measure_scaled\", \"portion_note\": \"Khẩu phần tham khảo quy đổi từ đơn vị của nguồn, theo thứ tự Nhỏ/Vừa/Lớn: 2 × 1 small/individual (25 g), 1 × 1 regular/large (100 g), 1.5 × 1 regular/large (100 g). Có thể nhập gram thực tế.\"}",
+      "reviewed": "true",
+      "display_name_vi": "",
+      "kcal_per_100g": "310.00",
+      "protein_per_100g": "5.14",
+      "carbohydrate_per_100g": "33.20",
+      "fat_per_100g": "17.50",
+      "small_grams": "50.00",
+      "medium_grams": "100.00",
+      "large_grams": "150.00",
+      "notes": {
+        "match_note": "Tham chiếu cho biến thể ghi ở tên nguồn. Công thức thực tế có thể khác.",
+        "portion_basis": "source_measure_scaled",
+        "portion_note": "Khẩu phần tham khảo quy đổi từ đơn vị của nguồn, theo thứ tự Nhỏ/Vừa/Lớn: 2 × 1 small/individual (25 g), 1 × 1 regular/large (100 g), 1.5 × 1 regular/large (100 g). Có thể nhập gram thực tế."
+      },
+      "source_portion_ids": [
+        "304696",
+        "304697",
+        "304697"
+      ]
+    },
+    {
+      "class_key": "sashimi",
+      "source_name": "Taverna Racilor",
+      "source_version": "Nutrition menu 2023",
+      "source_record_id": "tuna-sashimi",
+      "name": "Tuna sashimi",
+      "provenance_url": "https://tavernaracilor.ro/wp-content/uploads/2023/06/30.06Meniu-Taverna-Racilor-Timisoara.pdf#page=65",
+      "retrieved_at": "2026-12-03T04:23:54.547835+00:00",
+      "mapping_note": "{\"match_note\": \"Sashimi cá ngừ theo menu Taverna Racilor, thành phần thay đổi với cá và đồ ăn kèm.\", \"portion_basis\": \"source_measure_scaled\", \"portion_note\": \"Khẩu phần tham khảo quy đổi từ đơn vị của nguồn, theo thứ tự Nhỏ/Vừa/Lớn: 0.5 × 1 phần theo menu (150 g), 1 × 1 phần theo menu (150 g), 1.5 × 1 phần theo menu (150 g). Có thể nhập gram thực tế.\"}",
+      "reviewed": "true",
+      "display_name_vi": "",
+      "kcal_per_100g": "113.77",
+      "protein_per_100g": "12.14",
+      "carbohydrate_per_100g": "3.97",
+      "fat_per_100g": "5.03",
+      "small_grams": "75.00",
+      "medium_grams": "150.00",
+      "large_grams": "225.00",
+      "notes": {
+        "match_note": "Sashimi cá ngừ theo menu Taverna Racilor, thành phần thay đổi với cá và đồ ăn kèm.",
+        "portion_basis": "source_measure_scaled",
+        "portion_note": "Khẩu phần tham khảo quy đổi từ đơn vị của nguồn, theo thứ tự Nhỏ/Vừa/Lớn: 0.5 × 1 phần theo menu (150 g), 1 × 1 phần theo menu (150 g), 1.5 × 1 phần theo menu (150 g). Có thể nhập gram thực tế."
+      },
+      "source_nutrient_basis_grams": "100",
+      "source_nutrient_values": {
+        "kcal_per_100g": "113.77",
+        "protein_per_100g": "12.14",
+        "carbohydrate_per_100g": "3.97",
+        "fat_per_100g": "5.03"
+      }
+    },
+    {
+      "class_key": "scallops",
+      "source_name": "USDA FoodData Central FNDDS",
+      "source_version": "FNDDS 2021-2023 (2024-10-31 release)",
+      "source_record_id": "2706357",
+      "name": "Scallops, grilled",
+      "provenance_url": "https://fdc.nal.usda.gov/food-details/2706357/nutrients",
+      "retrieved_at": "2026-12-03T04:23:54.547835+00:00",
+      "mapping_note": "{\"match_note\": \"Tham chiếu cho biến thể ghi ở tên nguồn. Công thức thực tế có thể khác.\", \"portion_basis\": \"source_measure_scaled\", \"portion_note\": \"Khẩu phần tham khảo quy đổi từ đơn vị của nguồn, theo thứ tự Nhỏ/Vừa/Lớn: 4 × 1 scallop (15 g), 8 × 1 scallop (15 g), 12 × 1 scallop (15 g). Có thể nhập gram thực tế.\"}",
+      "reviewed": "true",
+      "display_name_vi": "",
+      "kcal_per_100g": "108.00",
+      "protein_per_100g": "15.30",
+      "carbohydrate_per_100g": "4.04",
+      "fat_per_100g": "2.89",
+      "small_grams": "60.00",
+      "medium_grams": "120.00",
+      "large_grams": "180.00",
+      "notes": {
+        "match_note": "Tham chiếu cho biến thể ghi ở tên nguồn. Công thức thực tế có thể khác.",
+        "portion_basis": "source_measure_scaled",
+        "portion_note": "Khẩu phần tham khảo quy đổi từ đơn vị của nguồn, theo thứ tự Nhỏ/Vừa/Lớn: 4 × 1 scallop (15 g), 8 × 1 scallop (15 g), 12 × 1 scallop (15 g). Có thể nhập gram thực tế."
+      },
+      "source_portion_ids": [
+        "295039",
+        "295039",
+        "295039"
+      ]
+    },
+    {
+      "class_key": "seaweed_salad",
+      "source_name": "University of Maryland Dining",
+      "source_version": "Dining nutrition label",
+      "source_record_id": "090572",
+      "name": "Goma Wakame Seaweed Salad",
+      "provenance_url": "https://nutrition.umd.edu/label.aspx?RecNumAndPort=090572%2A1",
+      "retrieved_at": "2026-12-03T04:23:54.547835+00:00",
+      "mapping_note": "{\"match_note\": \"Salad rong biển wakame có sốt mè theo công thức phục vụ tại UMD.\", \"portion_basis\": \"source_measure_scaled\", \"portion_note\": \"Khẩu phần tham khảo quy đổi từ đơn vị của nguồn, theo thứ tự Nhỏ/Vừa/Lớn: 1 × cỡ phần 1 oz quy đổi sang gram (28.349523125 g), 2 × cỡ phần 1 oz quy đổi sang gram (28.349523125 g), 3 × cỡ phần 1 oz quy đổi sang gram (28.349523125 g). Có thể nhập gram thực tế.\"}",
+      "reviewed": "true",
+      "display_name_vi": "",
+      "kcal_per_100g": "141.10",
+      "protein_per_100g": "3.17",
+      "carbohydrate_per_100g": "17.28",
+      "fat_per_100g": "7.41",
+      "small_grams": "28.35",
+      "medium_grams": "56.70",
+      "large_grams": "85.05",
+      "notes": {
+        "match_note": "Salad rong biển wakame có sốt mè theo công thức phục vụ tại UMD.",
+        "portion_basis": "source_measure_scaled",
+        "portion_note": "Khẩu phần tham khảo quy đổi từ đơn vị của nguồn, theo thứ tự Nhỏ/Vừa/Lớn: 1 × cỡ phần 1 oz quy đổi sang gram (28.349523125 g), 2 × cỡ phần 1 oz quy đổi sang gram (28.349523125 g), 3 × cỡ phần 1 oz quy đổi sang gram (28.349523125 g). Có thể nhập gram thực tế."
+      },
+      "source_nutrient_basis_grams": "28.349523125",
+      "source_nutrient_values": {
+        "kcal_per_100g": "40",
+        "protein_per_100g": "0.9",
+        "carbohydrate_per_100g": "4.9",
+        "fat_per_100g": "2.1"
+      }
+    },
+    {
+      "class_key": "shrimp_and_grits",
+      "source_name": "USDA FoodData Central Branded",
+      "source_version": "2021-10-28",
+      "source_record_id": "2120942",
+      "name": "Shrimp and Grits",
+      "provenance_url": "https://fdc.nal.usda.gov/food-details/2120942/nutrients",
+      "retrieved_at": "2026-12-03T04:23:54.547835+00:00",
+      "mapping_note": "{\"match_note\": \"Tôm ăn với grits theo nhãn Harris Teeter trong USDA.\", \"portion_basis\": \"source_measure_scaled\", \"portion_note\": \"Khẩu phần tham khảo quy đổi từ đơn vị của nguồn, theo thứ tự Nhỏ/Vừa/Lớn: 0.5 × 1 phần theo bản ghi USDA (204 g), 1 × 1 phần theo bản ghi USDA (204 g), 1.5 × 1 phần theo bản ghi USDA (204 g). Có thể nhập gram thực tế.\"}",
+      "reviewed": "true",
+      "display_name_vi": "",
+      "kcal_per_100g": "147.00",
+      "protein_per_100g": "8.82",
+      "carbohydrate_per_100g": "9.80",
+      "fat_per_100g": "8.33",
+      "small_grams": "102.00",
+      "medium_grams": "204.00",
+      "large_grams": "306.00",
+      "notes": {
+        "match_note": "Tôm ăn với grits theo nhãn Harris Teeter trong USDA.",
+        "portion_basis": "source_measure_scaled",
+        "portion_note": "Khẩu phần tham khảo quy đổi từ đơn vị của nguồn, theo thứ tự Nhỏ/Vừa/Lớn: 0.5 × 1 phần theo bản ghi USDA (204 g), 1 × 1 phần theo bản ghi USDA (204 g), 1.5 × 1 phần theo bản ghi USDA (204 g). Có thể nhập gram thực tế."
+      },
+      "source_nutrient_basis_grams": "100",
+      "source_nutrient_values": {
+        "kcal_per_100g": "147",
+        "protein_per_100g": "8.82",
+        "carbohydrate_per_100g": "9.80",
+        "fat_per_100g": "8.33"
+      }
+    },
+    {
+      "class_key": "spaghetti_bolognese",
+      "source_name": "USDA FoodData Central SR Legacy",
+      "source_version": "SR Legacy 2018-04 (FDC 2019 publication)",
+      "source_record_id": "167680",
+      "name": "Restaurant, Italian, spaghetti with meat sauce",
+      "provenance_url": "https://fdc.nal.usda.gov/food-details/167680/nutrients",
+      "retrieved_at": "2026-12-03T04:23:54.547835+00:00",
+      "mapping_note": "{\"match_note\": \"Tham chiếu spaghetti nhà hàng với sốt thịt, công thức Bolognese có thể khác.\", \"portion_basis\": \"source_measure_scaled\", \"portion_note\": \"Khẩu phần tham khảo quy đổi từ đơn vị của nguồn, theo thứ tự Nhỏ/Vừa/Lớn: 0.33 × 1 serving (554 g), 0.5 × 1 serving (554 g), 0.75 × 1 serving (554 g). Có thể nhập gram thực tế.\"}",
+      "reviewed": "true",
+      "display_name_vi": "",
+      "kcal_per_100g": "121.00",
+      "protein_per_100g": "5.79",
+      "carbohydrate_per_100g": "16.40",
+      "fat_per_100g": "3.59",
+      "small_grams": "182.82",
+      "medium_grams": "277.00",
+      "large_grams": "415.50",
+      "notes": {
+        "match_note": "Tham chiếu spaghetti nhà hàng với sốt thịt, công thức Bolognese có thể khác.",
+        "portion_basis": "source_measure_scaled",
+        "portion_note": "Khẩu phần tham khảo quy đổi từ đơn vị của nguồn, theo thứ tự Nhỏ/Vừa/Lớn: 0.33 × 1 serving (554 g), 0.5 × 1 serving (554 g), 0.75 × 1 serving (554 g). Có thể nhập gram thực tế."
+      },
+      "source_portion_ids": [
+        "81745",
+        "81745",
+        "81745"
+      ]
+    },
+    {
+      "class_key": "spaghetti_carbonara",
+      "source_name": "ANSES Ciqual",
+      "source_version": "2025",
+      "source_record_id": "25135",
+      "name": "Pâtes à la carbonara, préemballées",
+      "provenance_url": "https://doi.org/10.57745/RDMHWY",
+      "retrieved_at": "2026-12-03T04:23:54.547835+00:00",
+      "mapping_note": "{\"match_note\": \"Pasta carbonara đóng gói theo Ciqual, bao gồm spaghetti hoặc tagliatelle.\", \"portion_basis\": \"design_assumption\", \"portion_note\": \"Khẩu phần Nhỏ/Vừa/Lớn là quy ước của ứng dụng: 120.00/240.00/360.00 g. Có thể nhập gram thực tế.\"}",
+      "reviewed": "true",
+      "display_name_vi": "",
+      "kcal_per_100g": "161.00",
+      "protein_per_100g": "5.91",
+      "carbohydrate_per_100g": "14.20",
+      "fat_per_100g": "8.70",
+      "small_grams": "120.00",
+      "medium_grams": "240.00",
+      "large_grams": "360.00",
+      "notes": {
+        "match_note": "Pasta carbonara đóng gói theo Ciqual, bao gồm spaghetti hoặc tagliatelle.",
+        "portion_basis": "design_assumption",
+        "portion_note": "Khẩu phần Nhỏ/Vừa/Lớn là quy ước của ứng dụng: 120.00/240.00/360.00 g. Có thể nhập gram thực tế."
+      },
+      "source_nutrient_basis_grams": "100",
+      "source_nutrient_values": {
+        "kcal_per_100g": "161",
+        "protein_per_100g": "5.91",
+        "carbohydrate_per_100g": "14.2",
+        "fat_per_100g": "8.7"
+      }
+    },
+    {
+      "class_key": "spring_rolls",
+      "source_name": "USDA FoodData Central FNDDS",
+      "source_version": "FNDDS 2021-2023 (2024-10-31 release)",
+      "source_record_id": "2708704",
+      "name": "Roll with meat and/or shrimp, vegetables and rice paper, not fried",
+      "provenance_url": "https://fdc.nal.usda.gov/food-details/2708704/nutrients",
+      "retrieved_at": "2026-12-03T04:23:54.547835+00:00",
+      "mapping_note": "{\"match_note\": \"Chỉ áp cho gỏi cuốn bánh tráng không chiên, có rau và thịt/tôm.\", \"portion_basis\": \"source_measure_scaled\", \"portion_note\": \"Khẩu phần tham khảo quy đổi từ đơn vị của nguồn, theo thứ tự Nhỏ/Vừa/Lớn: 1 × 1 roll (4-1/4\\\" x 1-1/2\\\" dia) (71 g), 2 × 1 roll (4-1/4\\\" x 1-1/2\\\" dia) (71 g), 3 × 1 roll (4-1/4\\\" x 1-1/2\\\" dia) (71 g). Có thể nhập gram thực tế.\"}",
+      "reviewed": "true",
+      "display_name_vi": "",
+      "kcal_per_100g": "112.00",
+      "protein_per_100g": "5.65",
+      "carbohydrate_per_100g": "17.20",
+      "fat_per_100g": "2.65",
+      "small_grams": "71.00",
+      "medium_grams": "142.00",
+      "large_grams": "213.00",
+      "notes": {
+        "match_note": "Chỉ áp cho gỏi cuốn bánh tráng không chiên, có rau và thịt/tôm.",
+        "portion_basis": "source_measure_scaled",
+        "portion_note": "Khẩu phần tham khảo quy đổi từ đơn vị của nguồn, theo thứ tự Nhỏ/Vừa/Lớn: 1 × 1 roll (4-1/4\" x 1-1/2\" dia) (71 g), 2 × 1 roll (4-1/4\" x 1-1/2\" dia) (71 g), 3 × 1 roll (4-1/4\" x 1-1/2\" dia) (71 g). Có thể nhập gram thực tế."
+      },
+      "source_portion_ids": [
+        "304626",
+        "304626",
+        "304626"
+      ]
+    },
+    {
+      "class_key": "steak",
+      "source_name": "USDA FoodData Central FNDDS",
+      "source_version": "FNDDS 2021-2023 (2024-10-31 release)",
+      "source_record_id": "2705824",
+      "name": "Beef, steak, NFS",
+      "provenance_url": "https://fdc.nal.usda.gov/food-details/2705824/nutrients",
+      "retrieved_at": "2026-12-03T04:23:54.547835+00:00",
+      "mapping_note": "{\"match_note\": \"Tham chiếu cho biến thể ghi ở tên nguồn. Công thức thực tế có thể khác.\", \"portion_basis\": \"source_measure_scaled\", \"portion_note\": \"Khẩu phần tham khảo quy đổi từ đơn vị của nguồn, theo thứ tự Nhỏ/Vừa/Lớn: 1 × 1 thin (120 g), 1 × 1 regular (160 g), 1 × 1 thick (240 g). Có thể nhập gram thực tế.\"}",
+      "reviewed": "true",
+      "display_name_vi": "",
+      "kcal_per_100g": "229.00",
+      "protein_per_100g": "27.00",
+      "carbohydrate_per_100g": "0.00",
+      "fat_per_100g": "12.90",
+      "small_grams": "120.00",
+      "medium_grams": "160.00",
+      "large_grams": "240.00",
+      "notes": {
+        "match_note": "Tham chiếu cho biến thể ghi ở tên nguồn. Công thức thực tế có thể khác.",
+        "portion_basis": "source_measure_scaled",
+        "portion_note": "Khẩu phần tham khảo quy đổi từ đơn vị của nguồn, theo thứ tự Nhỏ/Vừa/Lớn: 1 × 1 thin (120 g), 1 × 1 regular (160 g), 1 × 1 thick (240 g). Có thể nhập gram thực tế."
+      },
+      "source_portion_ids": [
+        "292068",
+        "292069",
+        "292070"
+      ]
+    },
+    {
+      "class_key": "strawberry_shortcake",
+      "source_name": "USDA FoodData Central FNDDS",
+      "source_version": "FNDDS 2021-2023 (2024-10-31 release)",
+      "source_record_id": "2707896",
+      "name": "Cake, strawberry shortcake",
+      "provenance_url": "https://fdc.nal.usda.gov/food-details/2707896/nutrients",
+      "retrieved_at": "2026-12-03T04:23:54.547835+00:00",
+      "mapping_note": "{\"match_note\": \"Tham chiếu cho biến thể ghi ở tên nguồn. Công thức thực tế có thể khác.\", \"portion_basis\": \"source_measure_scaled\", \"portion_note\": \"Khẩu phần tham khảo quy đổi từ đơn vị của nguồn, theo thứ tự Nhỏ/Vừa/Lớn: 0.33 × 1 piece/slice, any size (175 g), 0.5 × 1 piece/slice, any size (175 g), 0.75 × 1 piece/slice, any size (175 g). Có thể nhập gram thực tế.\"}",
+      "reviewed": "true",
+      "display_name_vi": "",
+      "kcal_per_100g": "214.00",
+      "protein_per_100g": "3.31",
+      "carbohydrate_per_100g": "40.10",
+      "fat_per_100g": "4.73",
+      "small_grams": "57.75",
+      "medium_grams": "87.50",
+      "large_grams": "131.25",
+      "notes": {
+        "match_note": "Tham chiếu cho biến thể ghi ở tên nguồn. Công thức thực tế có thể khác.",
+        "portion_basis": "source_measure_scaled",
+        "portion_note": "Khẩu phần tham khảo quy đổi từ đơn vị của nguồn, theo thứ tự Nhỏ/Vừa/Lớn: 0.33 × 1 piece/slice, any size (175 g), 0.5 × 1 piece/slice, any size (175 g), 0.75 × 1 piece/slice, any size (175 g). Có thể nhập gram thực tế."
+      },
+      "source_portion_ids": [
+        "300319",
+        "300319",
+        "300319"
+      ]
+    },
+    {
+      "class_key": "tacos",
+      "source_name": "USDA FoodData Central FNDDS",
+      "source_version": "FNDDS 2021-2023 (2024-10-31 release)",
+      "source_record_id": "2708514",
+      "name": "Taco, NFS",
+      "provenance_url": "https://fdc.nal.usda.gov/food-details/2708514/nutrients",
+      "retrieved_at": "2026-12-03T04:23:54.547835+00:00",
+      "mapping_note": "{\"match_note\": \"Tham chiếu cho biến thể ghi ở tên nguồn. Công thức thực tế có thể khác.\", \"portion_basis\": \"source_measure_scaled\", \"portion_note\": \"Khẩu phần tham khảo quy đổi từ đơn vị của nguồn, theo thứ tự Nhỏ/Vừa/Lớn: 1 × 1 small/regular (105 g), 1.5 × 1 small/regular (105 g), 2 × 1 small/regular (105 g). Có thể nhập gram thực tế.\"}",
+      "reviewed": "true",
+      "display_name_vi": "",
+      "kcal_per_100g": "246.00",
+      "protein_per_100g": "15.30",
+      "carbohydrate_per_100g": "15.60",
+      "fat_per_100g": "13.60",
+      "small_grams": "105.00",
+      "medium_grams": "157.50",
+      "large_grams": "210.00",
+      "notes": {
+        "match_note": "Tham chiếu cho biến thể ghi ở tên nguồn. Công thức thực tế có thể khác.",
+        "portion_basis": "source_measure_scaled",
+        "portion_note": "Khẩu phần tham khảo quy đổi từ đơn vị của nguồn, theo thứ tự Nhỏ/Vừa/Lớn: 1 × 1 small/regular (105 g), 1.5 × 1 small/regular (105 g), 2 × 1 small/regular (105 g). Có thể nhập gram thực tế."
+      },
+      "source_portion_ids": [
+        "303219",
+        "303219",
+        "303219"
+      ]
+    },
+    {
+      "class_key": "takoyaki",
+      "source_name": "Nissui",
+      "source_version": "Product nutrition label",
+      "source_record_id": "4902150664216",
+      "name": "Takoyaki 16 pieces",
+      "provenance_url": "https://www.nissui.co.jp/product/00604.html",
+      "retrieved_at": "2026-12-03T04:23:54.547835+00:00",
+      "mapping_note": "{\"match_note\": \"Viên bạch tuộc takoyaki Nissui, chưa tính sốt hoặc topping thêm.\", \"portion_basis\": \"source_measure_scaled\", \"portion_note\": \"Khẩu phần tham khảo quy đổi từ đơn vị của nguồn, theo thứ tự Nhỏ/Vừa/Lớn: 3 × 1 viên 20 g theo nhãn (20 g), 6 × 1 viên 20 g theo nhãn (20 g), 9 × 1 viên 20 g theo nhãn (20 g). Có thể nhập gram thực tế.\"}",
+      "reviewed": "true",
+      "display_name_vi": "",
+      "kcal_per_100g": "150.00",
+      "protein_per_100g": "4.50",
+      "carbohydrate_per_100g": "16.00",
+      "fat_per_100g": "7.50",
+      "small_grams": "60.00",
+      "medium_grams": "120.00",
+      "large_grams": "180.00",
+      "notes": {
+        "match_note": "Viên bạch tuộc takoyaki Nissui, chưa tính sốt hoặc topping thêm.",
+        "portion_basis": "source_measure_scaled",
+        "portion_note": "Khẩu phần tham khảo quy đổi từ đơn vị của nguồn, theo thứ tự Nhỏ/Vừa/Lớn: 3 × 1 viên 20 g theo nhãn (20 g), 6 × 1 viên 20 g theo nhãn (20 g), 9 × 1 viên 20 g theo nhãn (20 g). Có thể nhập gram thực tế."
+      },
+      "source_nutrient_basis_grams": "20",
+      "source_nutrient_values": {
+        "kcal_per_100g": "30",
+        "protein_per_100g": "0.9",
+        "carbohydrate_per_100g": "3.2",
+        "fat_per_100g": "1.5"
+      }
+    },
+    {
+      "class_key": "tiramisu",
+      "source_name": "USDA FoodData Central FNDDS",
+      "source_version": "FNDDS 2021-2023 (2024-10-31 release)",
+      "source_record_id": "2705702",
+      "name": "Tiramisu",
+      "provenance_url": "https://fdc.nal.usda.gov/food-details/2705702/nutrients",
+      "retrieved_at": "2026-12-03T04:23:54.547835+00:00",
+      "mapping_note": "{\"match_note\": \"Tham chiếu cho biến thể ghi ở tên nguồn. Công thức thực tế có thể khác.\", \"portion_basis\": \"source_measure_scaled\", \"portion_note\": \"Khẩu phần tham khảo quy đổi từ đơn vị của nguồn, theo thứ tự Nhỏ/Vừa/Lớn: 0.33 × 1 piece (175 g), 0.5 × 1 piece (175 g), 0.75 × 1 piece (175 g). Có thể nhập gram thực tế.\"}",
+      "reviewed": "true",
+      "display_name_vi": "",
+      "kcal_per_100g": "353.00",
+      "protein_per_100g": "5.65",
+      "carbohydrate_per_100g": "29.40",
+      "fat_per_100g": "23.90",
+      "small_grams": "57.75",
+      "medium_grams": "87.50",
+      "large_grams": "131.25",
+      "notes": {
+        "match_note": "Tham chiếu cho biến thể ghi ở tên nguồn. Công thức thực tế có thể khác.",
+        "portion_basis": "source_measure_scaled",
+        "portion_note": "Khẩu phần tham khảo quy đổi từ đơn vị của nguồn, theo thứ tự Nhỏ/Vừa/Lớn: 0.33 × 1 piece (175 g), 0.5 × 1 piece (175 g), 0.75 × 1 piece (175 g). Có thể nhập gram thực tế."
+      },
+      "source_portion_ids": [
+        "291523",
+        "291523",
+        "291523"
+      ]
+    },
+    {
+      "class_key": "tuna_tartare",
+      "source_name": "Ittica Brianza",
+      "source_version": "Product nutrition label",
+      "source_record_id": "tartare-di-tonno",
+      "name": "Tartare di Tonno",
+      "provenance_url": "https://www.itticabrianza.com/la-nostra-gastronomia/tartare-di-tonno/",
+      "retrieved_at": "2026-12-03T04:23:54.547835+00:00",
+      "mapping_note": "{\"match_note\": \"Cá ngừ tartare theo nhãn, chưa tính sốt hoặc nguyên liệu thêm.\", \"portion_basis\": \"source_measure_scaled\", \"portion_note\": \"Khẩu phần tham khảo quy đổi từ đơn vị của nguồn, theo thứ tự Nhỏ/Vừa/Lớn: 0.5 × 1 phần khoảng 200 g theo nhà sản xuất (200 g), 1 × 1 phần khoảng 200 g theo nhà sản xuất (200 g), 1.5 × 1 phần khoảng 200 g theo nhà sản xuất (200 g). Có thể nhập gram thực tế.\"}",
+      "reviewed": "true",
+      "display_name_vi": "",
+      "kcal_per_100g": "86.00",
+      "protein_per_100g": "20.00",
+      "carbohydrate_per_100g": "0.00",
+      "fat_per_100g": "0.40",
+      "small_grams": "100.00",
+      "medium_grams": "200.00",
+      "large_grams": "300.00",
+      "notes": {
+        "match_note": "Cá ngừ tartare theo nhãn, chưa tính sốt hoặc nguyên liệu thêm.",
+        "portion_basis": "source_measure_scaled",
+        "portion_note": "Khẩu phần tham khảo quy đổi từ đơn vị của nguồn, theo thứ tự Nhỏ/Vừa/Lớn: 0.5 × 1 phần khoảng 200 g theo nhà sản xuất (200 g), 1 × 1 phần khoảng 200 g theo nhà sản xuất (200 g), 1.5 × 1 phần khoảng 200 g theo nhà sản xuất (200 g). Có thể nhập gram thực tế."
+      },
+      "source_nutrient_basis_grams": "100",
+      "source_nutrient_values": {
+        "kcal_per_100g": "86",
+        "protein_per_100g": "20",
+        "carbohydrate_per_100g": "0",
+        "fat_per_100g": "0.4"
+      }
+    },
+    {
+      "class_key": "waffles",
+      "source_name": "USDA FoodData Central FNDDS",
+      "source_version": "FNDDS 2021-2023 (2024-10-31 release)",
+      "source_record_id": "2708312",
+      "name": "Waffle, NFS",
+      "provenance_url": "https://fdc.nal.usda.gov/food-details/2708312/nutrients",
+      "retrieved_at": "2026-12-03T04:23:54.547835+00:00",
+      "mapping_note": "{\"match_note\": \"Tham chiếu cho biến thể ghi ở tên nguồn. Công thức thực tế có thể khác.\", \"portion_basis\": \"source_measure_scaled\", \"portion_note\": \"Khẩu phần tham khảo quy đổi từ đơn vị của nguồn, theo thứ tự Nhỏ/Vừa/Lớn: 1 × 1 small waffle (40 g), 1 × 1 medium waffle (75 g), 1 × 1 large waffle (125 g). Có thể nhập gram thực tế.\"}",
+      "reviewed": "true",
+      "display_name_vi": "",
+      "kcal_per_100g": "309.00",
+      "protein_per_100g": "7.42",
+      "carbohydrate_per_100g": "48.40",
+      "fat_per_100g": "9.49",
+      "small_grams": "40.00",
+      "medium_grams": "75.00",
+      "large_grams": "125.00",
+      "notes": {
+        "match_note": "Tham chiếu cho biến thể ghi ở tên nguồn. Công thức thực tế có thể khác.",
+        "portion_basis": "source_measure_scaled",
+        "portion_note": "Khẩu phần tham khảo quy đổi từ đơn vị của nguồn, theo thứ tự Nhỏ/Vừa/Lớn: 1 × 1 small waffle (40 g), 1 × 1 medium waffle (75 g), 1 × 1 large waffle (125 g). Có thể nhập gram thực tế."
+      },
+      "source_portion_ids": [
+        "302470",
+        "302471",
+        "302472"
+      ]
+    }
+  ]
+}

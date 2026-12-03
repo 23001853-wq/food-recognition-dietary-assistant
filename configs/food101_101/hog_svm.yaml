@@ -1,0 +1,28 @@
+# Resource-limited 101-class baseline: 64px/1764 features, not the POC 128px/8100 profile.
+model_name: hog_svm
+expected_num_classes: 101
+expected_dataset_version: food101-101-v2
+expected_manifest_sha256: 764814cac3f67dd114d0177ea6d0e63f748c935904807876f5dd4f2778db245e
+expected_labels_sha256: a784da8dcf162c6d98c2e8f7a025fec08c732b7d344d88cb43171fa8016c581b
+expected_split_counts: {train: 60598, val: 15150, test: 25250}
+seed: 42
+image_size: [64, 64]
+grayscale: true
+hog:
+  orientations: 9
+  pixels_per_cell: [8, 8]
+  cells_per_block: [2, 2]
+classifier: LinearSVC
+dual: false
+max_iter: 2000
+tol: 0.001
+standard_scaler: true
+c_candidates: [0.1, 1.0]
+selection_metric: macro_f1
+tuning_split: val
+selection_split: val
+device: cpu
+min_available_ram_gib: 5
+reuse_prepared_audit: true
+exclusive_training: true
+report_root: artifacts/reports/food101_101

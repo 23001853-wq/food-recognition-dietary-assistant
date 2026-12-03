@@ -1,0 +1,27 @@
+{
+  "status": "PASS",
+  "linh_v2": {
+    "train": 75748,
+    "test": 25250
+  },
+  "linh_v3": {
+    "train": 68166,
+    "val": 7574,
+    "test": 25250
+  },
+  "linh_test_order_labels_sha_equal": true,
+  "test_samples": 25250,
+  "v2_minus_v3": [
+    "dumplings/180290",
+    "hamburger/3783650",
+    "omelette/2619753",
+    "pancakes/2619752",
+    "pho/51112",
+    "pho/651427",
+    "prime_rib/76271",
+    "steak/97656"
+  ],
+  "main_v2_test_identity_set_equal": true,
+  "main_v2_test_order_equal": false,
+  "note": "No training/evaluation; main V2 has its own 80/20 development split."
+}

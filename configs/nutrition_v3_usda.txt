@@ -1,0 +1,74 @@
+# class_key|fdc_id|portion IDs (one anchor or three)|multipliers (S,M,L)|variant note
+# Single anchor default: 0.5x, 1x, 1.5x. Three measures default: direct USDA weights.
+baby_back_ribs|168377|82988|1,2,3|Phần thịt sườn lưng heo nướng đã bỏ xương, chỉ tính thịt nạc và chưa tính sốt.
+baklava|2708044|301017
+beef_tartare|2706394|295161|0.33,0.5,0.75
+beignets|2708071|301122|1,2,3
+bibimbap|2708950|305363|1,1.5,2
+bread_pudding|2705680|291468
+breakfast_burrito|170787|87260||Biến thể trứng, phô mai và xúc xích.
+bruschetta|2707652|299143,299144,299145
+carrot_cake|2707859|300135|0.33,0.5,0.75
+ceviche|2706463|295376|0.5,0.75,1
+chicken_quesadilla|2708593|303558,303557,303556
+chicken_wings|2706063|293499|1,2,3|Tham chiếu cánh gà nướng có sốt. Cánh gà chiên có thành phần khác.
+chocolate_cake|2707866|300171||Bánh chocolate có phủ kem chocolate.
+chocolate_mousse|168777|83761|0.33,0.5,0.75
+churros|2708070|301120,301119,301119|1,1,2
+clam_chowder|2707139|297235||Biến thể New England.
+club_sandwich|2706993|296738||Bánh mì trắng.
+crab_cakes|2706549|295630
+creme_brulee|2705684|291478|0.25,0.5,0.75
+cup_cakes|2707891|300276,300277,300277|1,1,1.5|Cupcake trắng có kem phủ trắng.
+deviled_eggs|2707181|297347|1,2,3
+donuts|2708062|301088
+dumplings|2708708|304639|2,4,6|Tham chiếu há cảo/bánh nhân hấp.
+edamame|2707436|298121
+eggs_benedict|2707180|297345
+escargots|2706368|295091|6,12,18
+falafel|2707408|298037|2,4,6
+filet_mignon|168722|83644,83643,83643|1,1,1.5|Thăn nội bò đã nướng, không tính sốt.
+foie_gras|171100|87965|1,2,3|Chỉ phù hợp cho pâté foie gras gan ngỗng hun khói, không đại diện gan áp chảo.
+french_onion_soup|2710108|309248
+french_toast|2708335|302613|1,2,3|French toast thường, chưa gồm syrup hoặc topping.
+fried_calamari|2706334|294963
+fried_rice|2708952|305367
+frozen_yogurt|2705451|290818|0.5,0.75,1
+garlic_bread|2707626|298979,298980,298981
+gnocchi|2708722|304676||Gnocchi khoai tây, chưa tính sốt thêm.
+greek_salad|2709830|308407|1,1.5,2|Bản ghi không có sốt trộn salad.
+grilled_cheese_sandwich|2705801|292001
+grilled_salmon|2706287|294674,294674,294675|0.5,1,1
+guacamole|2709307|306381|1,2,4
+gyoza|2708705|304629|2,4,6|Tham chiếu bánh nhân chiên/pot sticker, khác gyoza hấp hoặc nhân chay.
+hot_and_sour_soup|2707136|297225
+hot_dog|2707056|297009||Gồm xúc xích và bánh mì trắng.
+huevos_rancheros|2707191|297403|1,2,3
+hummus|2707402|298023|1,2,4
+lasagna|2708750|304769||Biến thể có thịt.
+macaroni_and_cheese|2708811|304949
+miso_soup|2707455|298175||Tham chiếu súp miso hoặc đậu phụ, không tính đồ ăn kèm.
+mussels|2706350|295015|4,8,12
+nachos|2708576|303488,303488,303487|0.5,1,1
+onion_rings|2710055|309089|4,8,12
+oysters|2706351|295018|3,6,9|Tham chiếu phần thịt hàu sống, không gồm vỏ hay topping.
+pad_thai|2708804|304935
+paella|2706723|296054
+pancakes|2708294|302347,302348,302349|2,2,2
+peking_duck|2706139|293824||Ước tính cho thịt vịt quay có da, không áp cho cả phần có bánh cuốn và sốt.
+pho|2707124|297190|1,1.5,2|Biến thể phở có thịt, không tính rau/sốt thêm.
+pork_chop|2705866|292334,292335,292336
+prime_rib|168679|83556|1,2,3
+pulled_pork_sandwich|2706975|296668,296666,296667||Biến thể sandwich thịt heo BBQ trên bánh mì trắng.
+ramen|2709153|305821|1,1.5,2
+ravioli|2708760|304824||Chưa tính sốt.
+red_velvet_cake|2707884|300253|0.33,0.5,0.75
+samosa|2708730|304696,304697,304697|2,1,1.5
+scallops|2706357|295039|4,8,12
+spaghetti_bolognese|167680|81745|0.33,0.5,0.75|Tham chiếu spaghetti nhà hàng với sốt thịt, công thức Bolognese có thể khác.
+spring_rolls|2708704|304626|1,2,3|Chỉ áp cho gỏi cuốn bánh tráng không chiên, có rau và thịt/tôm.
+steak|2705824|292068,292069,292070
+strawberry_shortcake|2707896|300319|0.33,0.5,0.75
+tacos|2708514|303219|1,1.5,2
+tiramisu|2705702|291523|0.33,0.5,0.75
+waffles|2708312|302470,302471,302472

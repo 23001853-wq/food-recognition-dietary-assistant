@@ -1,0 +1,11 @@
+{
+  "schema_version": "3.0",
+  "dataset_version": "v3",
+  "root": "D:\\food-recognition-dietary-assistant\\food-recognition-dietary-assistant\\data\\raw\\food-101",
+  "sample_only": true,
+  "source_v3_fingerprint": "aa43cfa766982006fe6a3611a49e0f07d35d33d56e54310e923cb5e58fbdbb59",
+  "split_counts": {
+    "train": 101,
+    "val": 101
+  }
+}

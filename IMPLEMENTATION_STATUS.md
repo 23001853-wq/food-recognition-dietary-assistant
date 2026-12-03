@@ -1,5 +1,80 @@
 # Implementation status
 
+## DONE — Danh mục dinh dưỡng Food-101 V3 (2026-12-03)
+
+- Staging và web chính đều trả dữ liệu cho 101/101 lớp. Giữ 10 hồ sơ POC,
+  bổ sung 91 hồ sơ có kcal, protein, carbohydrate, chất béo trên 100 g,
+  ba cỡ phần và mã tham chiếu. Không còn lớp thiếu hồ sơ mặc định.
+- Nguồn và biến thể theo từng lớp nằm trong `data/nutrition/v3/coverage.json`.
+  Cỡ phần quy đổi từ đơn vị nguồn khi có, hoặc ghi rõ là quy ước ứng dụng.
+- `scripts/prepare_nutrition_v3.py` tạo hai CSV V3 từ danh mục POC,
+  các bản ghi USDA và dữ liệu nguồn đã đối chiếu trong `configs/nutrition_v3_*.txt`.
+  Hai Compose V3 nạp CSV qua seed hiện có. Giữ nguyên volume PostgreSQL và
+  production pointer, không cần migration mới.
+- Staging đã kiểm tra 404 lượt khẩu phần và một luồng nhận diện thật, lưu
+  nhật ký, đọc thống kê. Web chính đã kiểm tra lại 404 lượt, dữ liệu 10 món cũ,
+  5 bản ghi nhật ký trong giai đoạn 2024–2026 và catalog mô hình.
+- Bảng dự đoán giữ chữ số có nghĩa và dùng ký hiệu khoa học cho điểm nhỏ.
+  Giữ nguyên EfficientNet-B0 V3 và bố cục Streamlit.
+
+## CURRENT — ResNet18 and HOG/SVM 101-class profiles PREPARED
+
+- Added `configs/food101_101/resnet18_rtx3050.yaml` and `hog_svm.yaml`. Both lock
+  101 labels, food101-101-v2, manifest/label SHA and the same train/val/test counts.
+  Existing POC profiles and the completed EfficientNet101 run are preserved.
+- ResNet18: ImageNet cached weights, batch4/accum4, AMP, maximum15 epochs (1+14),
+  patience4, validation Macro-F1 best checkpoint and epoch resume. Existing training
+  helpers reused; shared PowerShell launcher now accepts -Model (EfficientNet default
+  retained). Outputs/logs remain per-model, in the separate food101_101 namespace.
+- HOG101 resource profile explicitly uses64x64/1764 features (POC128/8100 unchanged),
+  StandardScaler+LinearSVC, C[0.1,1.0], max_iter2000, CPU. Guard requires5GiB available
+  RAM before full allocation/fit. Observed machine free RAM ~1.6GiB at inspection;
+  user should close heavy applications before HOG. No full-fit peak memory claim.
+- Actual preflights: ResNet one real train batch on RTX3050Ti -> [4,101], AMPfloat16,
+  finite backward/update, no checkpoint. HOG four images -> [4,1764], finite features,
+  all 101 label IDs confirmed in train/val; no SVM fit. JSON evidence under
+  artifacts/reports/food101_101/{resnet18,hog_svm}/preflight_*.json.
+- 15 selected tests passed in5.08s; PowerShell syntax and targeted Ruff passed.
+  Added tests cover RAM guard, 64px feature dimensions and common frozen contracts.
+- No full training or Test evaluation launched. HOG has no mid-fit resume; interrupted
+  fits require a new RunId, retaining prior results. Completed model runs are not rerun.
+  Commands and resource/profile differences documented in FOOD101_101_TRAINING.md.
+- Files: two configs, launcher, training helpers (HOG feature preflight/RAM guard and
+  per-trial history), targeted tests, training guide and status/test reports. Website,
+  database, raw images, split data and production pointer untouched.
+
+## CURRENT — EfficientNet-B0 101-class training PREPARED (not fully trained)
+
+- Dedicated config `configs/food101_101/efficientnet_b0_rtx3050.yaml`: frozen manifest
+  food101-101-v2, 60,598 train / 15,150 validation / 25,250 held-out test; fixed 0–100
+  labels and pinned manifest/label SHA256. ImageNet pretrained cache verified locally.
+- Reused model factory (101 outputs), image loader/transforms and training loop. Shared
+  cached-audit manifest contract avoids full image rehash and duplicate metadata parsing;
+  default POC verification behavior remains unchanged. Test images are not opened for training.
+- RTX3050Ti: batch 4, accumulation 4 (effective 16), AMP train/validation, 0 workers,
+  1 head + up to 14 fine-tune epochs, patience 4, best checkpoint by validation Macro-F1.
+- Added initial/epoch-end atomic resume, optimizer/scaler/RNG/early-stopping/history
+  restoration, strict resume contract and safe resume-in-place for unsealed runs only.
+  Interrupted mid-epoch work restarts from the previous completed epoch. A completed
+  final-epoch or early-stopped checkpoint can finalize without unnecessarily retraining.
+- One disposable batch ACTUALLY PASSED on NVIDIA RTX3050Ti Laptop GPU, torch2.9.1+cu126,
+  torchvision0.24.1+cu126: logits [4,101], target IDs [33,37,53,67], AMP float16,
+  finite loss 4.626953125/gradients and one optimizer update. No checkpoint exported.
+  Peak allocated 220.43MiB/reserved246MiB in probe; not a full-run memory guarantee.
+  Report: artifacts/reports/food101_101/efficientnet_b0/preflight_20261101T053508638078.json.
+- 12 selected CPU tests passed (4.78s final targeted run): cached contracts, label order,
+  cross-split SHA/path leakage, initial/epoch resume payload load, accumulation and POC
+  preprocessing equivalence. PowerShell syntax and Ruff checks passed.
+- Launcher `scripts/train_food101_101.ps1` uses existing .venv-cuda, logs to reports,
+  checks competing model training and automatically resumes the same run when rerun.
+  Outputs under artifacts/models/food101_101/efficientnet_b0, separate from POC/production.
+- Added FOOD101_101_TRAINING.md, config, launcher, unit tests; modified only dataset
+  contract/training helpers. No downloads, package installs, DB or website changes.
+- FULL TRAINING NOT STARTED. No 101-class Accuracy/F1 claimed. Agent did not start the
+  launcher/full training; only the explicit one-batch preflight was executed. Production
+  pointer still selects efficientnet_b0/poc10-rtx3050-v1. User runs the single command in
+  FOOD101_101_TRAINING.md. Known cross-label duplicate groups remain train-only warnings.
+
 ## CURRENT MIDTERM NOTEBOOK — executed, CPU-only
 
 Status: DONE. The user-linked nested notebook was empty (0 bytes). Filled it and added
