@@ -3,6 +3,7 @@
   "best_sha256": "ca80912446d0f9033731bd5e49607e958845d75f98d11a7730a5a1917d2aad1b",
   "raw": "data/raw/food-101",
   "samples": "data/splits/v4.3-r1/val.csv",
+  "nutrition": "data/nutrition/v3",
   "top_k": 5,
   "confident_from": 0.6,
   "threshold_evidence": "Chosen on 7,569 val images: 22% warned, 71% of errors warned, 94.4% correct when not warned",

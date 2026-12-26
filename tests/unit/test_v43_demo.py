@@ -31,7 +31,14 @@ def test_doubt_warning_and_nutrition_follow_the_threshold(monkeypatch, top, doub
         app.selectbox[1].select("pizza").run()
         assert len(app.metric) == 4
         app.selectbox[1].select("ramen").run()
-        assert not app.metric and "chưa có dữ liệu" in app.info[0].value
+        assert len(app.metric) == 4 and not app.info
+
+
+def test_every_class_has_reviewed_nutrition():
+    """The configured catalog covers exactly the classes the model can return."""
+    config = PROJECT_ROOT / SETTINGS["export"] / "config.json"
+    labels = json.loads(config.read_text(encoding="utf-8"))["labels"]
+    assert set(demo.references(PROJECT_ROOT / SETTINGS["nutrition"])) == set(labels)
 
 
 def test_real_checkpoint_samples_and_uploads():

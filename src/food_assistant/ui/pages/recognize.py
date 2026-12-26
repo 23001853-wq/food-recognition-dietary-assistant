@@ -36,6 +36,7 @@ def render():
         )
         return
     model = st.selectbox("Mô hình", selectors)
+    details = next(m for m in models if (m.get("selector") or m["name"]) == model)
     if model == "mock":
         st.warning(
             "MOCK AI — Kết quả giả lập xác định, không phải nhận diện thực hoặc kết quả thí nghiệm."
@@ -114,7 +115,7 @@ def render():
                 files={"file": (upload.name, data, upload.type)},
                 data={
                     "model_name": model,
-                    "top_k": 3,
+                    "top_k": details.get("suggestions", 3),
                     **({"crop_box": json.dumps(box)} if box else {}),
                 },
             )
@@ -130,20 +131,26 @@ def render():
     st.markdown(
         '<div class="food-section-label">02 · XÁC NHẬN & DINH DƯỠNG</div>', unsafe_allow_html=True
     )
-    render_predictions(result)
+    best = result["predictions"][0]
+    doubtful = best["score"] < details.get("confident_from", 0)
+    render_predictions(result, doubtful)
     by_id = {f["id"]: f for f in foods}
     ids = list(by_id) + ["other"]
     predicted = next(
-        (f["id"] for f in foods if f["dataset_key"] == result["predictions"][0]["class_key"]),
+        (f["id"] for f in foods if f["dataset_key"] == best["class_key"]),
         "other",
     )
     selected = st.selectbox(
         "Xác nhận hoặc sửa món",
         ids,
-        index=ids.index(predicted),
+        index=None if doubtful else ids.index(predicted),
+        placeholder="Chọn món đúng",
         format_func=lambda i: "Món khác / chưa hỗ trợ" if i == "other" else food_label(by_id[i]),
         key="confirmed_food",
     )
+    if selected is None:
+        st.info("Chọn món đúng để xem dinh dưỡng và lưu bữa ăn.")
+        return
     custom = st.text_input("Tên món khác") if selected == "other" else None
     portion = st.selectbox("Khẩu phần", list(PORTION_LABELS), index=1, format_func=portion_label)
     context = (result["prediction_id"], selected, portion)

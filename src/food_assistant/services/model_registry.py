@@ -138,6 +138,8 @@ class ModelRegistry:
                     "trained",
                     "training_samples",
                     "validation_samples",
+                    "suggestions",
+                    "confident_from",
                 )
                 if key in data
             }

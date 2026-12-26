@@ -29,7 +29,7 @@ def _load(version):
         raise ValueError("Model differs from the frozen selection")
     bundle = load_demo(EXPORT)
     source = dict(bundle[0], raw=SETTINGS["raw"], manifest=SETTINGS["samples"])
-    return bundle, examples(source), references()
+    return bundle, examples(source), references(PROJECT_ROOT / SETTINGS["nutrition"])
 
 
 def _name(key):
