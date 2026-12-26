@@ -1,0 +1,17 @@
+{
+  "inventory": "1234587450a274caed82c813cbf0104a1d504005250300151c210d60624330a5",
+  "base": "manifest-auto-v2",
+  "run": "deadline",
+  "per_class": {
+    "train": 40,
+    "val": 10
+  },
+  "side": 160,
+  "resize": 184,
+  "threads": 4,
+  "batch": 16,
+  "epochs": 4,
+  "lr": 0.006,
+  "patience": 3,
+  "model": "efficientnet_b0"
+}

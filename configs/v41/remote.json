@@ -1,0 +1,15 @@
+{
+  "preflight_id": "linhonnh/v41-gpu-data-preflight",
+  "dataset_sources": [
+    "dansbecker/food-101"
+  ],
+  "accelerator": "NvidiaTeslaT4",
+  "timeout_seconds": 600,
+  "visual_id": "linhonnh/v41-full-visual-cleaning",
+  "assets_id": "linhonnh/food-v41-training-assets",
+  "visual_timeout_seconds": 14400,
+  "poll_seconds": 30,
+  "staging": "artifacts/kaggle/v41-remote-preflight",
+  "report": "reports/v4.1/training_preparation",
+  "visual_version": 2
+}

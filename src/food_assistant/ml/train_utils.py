@@ -8,6 +8,7 @@ import os
 import random
 import re
 import subprocess
+import tempfile
 import time
 import warnings
 from collections import Counter
@@ -377,6 +378,7 @@ def run_training(name):
                 name,
                 len(train.labels["labels"]),
                 pretrained=not args.no_pretrained and args.resume is None,
+                hub_weights=True,
             ).to(device)
             optimizer = torch.optim.AdamW(
                 model.parameters(), lr=config["head_lr"], weight_decay=config["weight_decay"]
@@ -736,9 +738,43 @@ def _validate_training_dry_run(name, config):
 
 
 def save_checkpoint(value, target):
-    pending = target.with_name(target.name + ".pending")
-    torch.save(value, pending)
-    pending.replace(target)
+    """Atomically save a torch payload and a SHA-256 sidecar for resume validation."""
+    target = Path(target)
+    target.parent.mkdir(parents=True, exist_ok=True)
+    descriptor, pending_name = tempfile.mkstemp(
+        prefix=f".{target.name}.", suffix=".pending", dir=target.parent
+    )
+    pending = Path(pending_name)
+    try:
+        with os.fdopen(descriptor, "wb") as handle:
+            torch.save(value, handle)
+            handle.flush()
+            os.fsync(handle.fileno())
+        with pending.open("rb") as handle:
+            digest = hashlib.file_digest(handle, "sha256").hexdigest()
+        os.replace(pending, target)
+        write_json(
+            target.with_name(target.name + ".sha256.json"),
+            {"schema_version": "1.0", "sha256": digest, "complete": True},
+        )
+    finally:
+        pending.unlink(missing_ok=True)
+
+
+def load_verified_torch_checkpoint(path, map_location="cpu"):
+    """Load a checkpoint only when its complete sidecar and payload digest agree."""
+    target = Path(path)
+    sidecar = target.with_name(target.name + ".sha256.json")
+    if not target.is_file() or not sidecar.is_file():
+        raise ValueError("Checkpoint is missing or has no completed checksum sidecar")
+    evidence = json.loads(sidecar.read_text(encoding="utf-8"))
+    if evidence.get("complete") is not True:
+        raise ValueError("Checkpoint checksum evidence is incomplete")
+    with target.open("rb") as handle:
+        actual = hashlib.file_digest(handle, "sha256").hexdigest()
+    if actual != evidence.get("sha256"):
+        raise ValueError("Checkpoint checksum mismatch")
+    return torch.load(target, map_location=map_location, weights_only=True)
 
 
 def read_resume_contract(checkpoint, name, dataset, preproc, config):
@@ -854,7 +890,8 @@ def check_batch(name, train, val, config):
         raise ValueError("GPU preflight requires CUDA")
     pointer = PROJECT_ROOT / "artifacts/production/current.json"
     before = hashlib.sha256(pointer.read_bytes()).hexdigest()
-    model = create_model(name, len(train.labels["labels"]), pretrained=True).to(device).train()
+    classes = len(train.labels["labels"])
+    model = create_model(name, classes, pretrained=True, hub_weights=True).to(device).train()
     loader = DataLoader(
         train,
         batch_size=config["batch_size"],

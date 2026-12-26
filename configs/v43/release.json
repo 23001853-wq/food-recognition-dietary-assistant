@@ -1,0 +1,20 @@
+{
+  "version": "v4.3-r1",
+  "target": "data/splits/v4.3-r1",
+  "candidates": "artifacts/reports/v42/kaggle-output/sscd_candidates.csv",
+  "review": "artifacts/reports/v43/review-v43.json",
+  "inventory": "artifacts/reports/v41/1234587450a274caed82c813cbf0104a1d504005250300151c210d60624330a5",
+  "minimum_similarity": 0.6,
+  "test_fraction": 0.25,
+  "val_fraction": 0.075,
+  "seed": 42,
+  "amendments": [
+    {
+      "left": "escargots/3667329",
+      "right": "escargots/3688869",
+      "from": "INDEPENDENT_IMAGE",
+      "to": "SAME_INSTANCE",
+      "reason": "Reviewer confirmed the correction on 2026-12-25 after a consistency check"
+    }
+  ]
+}

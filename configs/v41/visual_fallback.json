@@ -1,0 +1,7 @@
+{
+  "threads": 6,
+  "batch": 16,
+  "inventory": "artifacts/reports/v41/1234587450a274caed82c813cbf0104a1d504005250300151c210d60624330a5",
+  "output": "artifacts/reports/v41/full-visual-local",
+  "report": "reports/v4.1/full_visual"
+}
