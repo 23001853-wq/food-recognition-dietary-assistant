@@ -261,6 +261,7 @@ __marimo__/
 # Local V3 deployments and credentials
 /artifacts/v3-deployment/
 /artifacts/v43-deployment/
+/artifacts/v43-cv-deployment/
 /artifacts/feature_cache/
 /artifacts/hog_v3_preflight/
 *.ipynb.bak

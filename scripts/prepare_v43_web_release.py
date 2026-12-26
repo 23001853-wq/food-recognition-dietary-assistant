@@ -79,6 +79,8 @@ def prepare(root=PROJECT_ROOT, cfg=None):
                 pretrained=True,
                 suggestions=demo["top_k"],
                 confident_from=demo["confident_from"],
+                denoise_if_needed=True,
+                explains=True,
                 source_sha256=final["best_sha256"],
                 manifest_sha256=final["manifest_sha256"],
             ),

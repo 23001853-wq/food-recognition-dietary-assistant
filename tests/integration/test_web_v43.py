@@ -1,14 +1,18 @@
 """Exercise the v4.3 release through the real API, database and recognition page."""
 
+import base64
 import csv
 import importlib.util
+import io
 import shutil
 from types import SimpleNamespace
 from urllib.parse import urlsplit
 
 import httpx
+import numpy as np
 import pytest
 import streamlit as st
+from PIL import Image
 from sqlalchemy.orm import sessionmaker
 from streamlit.testing.v1 import AppTest
 
@@ -137,6 +141,7 @@ def test_page_suggests_five_and_waits_when_doubtful(web, pictures, monkeypatch, 
     assert not app.exception and not app.error
     assert len(app.session_state["recognition_result"]["predictions"]) == 5
     assert bool(app.warning) is doubtful
+    assert any(e.label == "Mô hình nhìn vào đâu?" for e in app.expander)
     saves = [b for b in app.button if b.label == "Xác nhận và lưu"]
     assert bool(saves) is not doubtful
     if doubtful:
@@ -150,6 +155,29 @@ def test_page_suggests_five_and_waits_when_doubtful(web, pictures, monkeypatch, 
     assert not app.exception and app.session_state["recognition_saved"]
     meal = web.get("/api/v1/meals/" + app.session_state["recognition_saved"]).json()
     assert float(meal["items"][0]["estimated_kcal"]) > 0
+
+
+def test_noisy_and_dark_uploads_are_reported(web, pictures):
+    """Noise is filtered and darkness flagged, while a normal photo is left alone."""
+    image = np.asarray(ImageService().validate_and_decode(pictures["pizza"], "image/jpeg"))
+    noisy, draw = image.copy(), np.random.default_rng(0).random(image.shape[:2])
+    noisy[draw < 0.05], noisy[draw > 0.95] = 0, 255
+    cases = ((image, False, False), (noisy, True, False), (image // 6, False, True))
+    for pixels, denoised, dark in cases:
+        stream = io.BytesIO()
+        Image.fromarray(pixels).save(stream, "PNG")
+        files = {"file": ("a.png", stream.getvalue(), "image/png")}
+        response = web.post("/api/v1/explanations", files=files, data={"model_name": "production"})
+        assert response.status_code == 200, response.text
+        found = response.json()
+        assert (found["denoised"], found["dark"]) == (denoised, dark)
+        overlay = Image.open(io.BytesIO(base64.b64decode(found["overlay_png"])))
+        assert overlay.size == (224, 224)
+        ranked = web.post(
+            "/api/v1/predictions", files=files, data={"model_name": "production"}
+        ).json()["predictions"]
+        assert ranked[0]["class_key"] == found["class_key"]
+        assert ranked[0]["score"] == pytest.approx(found["score"], abs=1e-4)
 
 
 def test_model_list_shows_test_results(web):

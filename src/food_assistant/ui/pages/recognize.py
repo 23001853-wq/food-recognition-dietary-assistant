@@ -12,7 +12,7 @@ from food_assistant.services.image_service import ImageService
 from food_assistant.ui.client import APIClient, disclaimer, food_label
 from food_assistant.ui.components.image_cropper import render_cropper
 from food_assistant.ui.components.nutrition_editor import render_estimate
-from food_assistant.ui.components.prediction_card import render_predictions
+from food_assistant.ui.components.prediction_card import render_explanation, render_predictions
 from food_assistant.ui.labels import PORTION_LABELS, meal_label, portion_label
 
 
@@ -109,15 +109,18 @@ def render():
         st.session_state.pop("confirm_food_checkbox", None)
     if st.button("Phân tích", type="primary"):
         with st.spinner("Đang phân tích ảnh..."):
+            files = {"file": (upload.name, data, upload.type)}
+            options = {"model_name": model, **({"crop_box": json.dumps(box)} if box else {})}
             result = api.request(
                 "POST",
                 "/api/v1/predictions",
-                files={"file": (upload.name, data, upload.type)},
-                data={
-                    "model_name": model,
-                    "top_k": details.get("suggestions", 3),
-                    **({"crop_box": json.dumps(box)} if box else {}),
-                },
+                files=files,
+                data={**options, "top_k": details.get("suggestions", 3)},
+            )
+            st.session_state["recognition_explanation"] = (
+                api.request("POST", "/api/v1/explanations", files=files, data=options)
+                if result and details.get("explains")
+                else None
             )
         if result:
             st.session_state["recognition_result"] = result
@@ -134,6 +137,8 @@ def render():
     best = result["predictions"][0]
     doubtful = best["score"] < details.get("confident_from", 0)
     render_predictions(result, doubtful)
+    if st.session_state.get("recognition_explanation"):
+        render_explanation(st.session_state["recognition_explanation"])
     by_id = {f["id"]: f for f in foods}
     ids = list(by_id) + ["other"]
     predicted = next(

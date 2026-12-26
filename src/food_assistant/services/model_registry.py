@@ -73,6 +73,42 @@ class Release:
             self.model.to(self.device).eval()
             self.transform = build_transform(self.preproc)
 
+    def clean(self, image):
+        """Median-filter noisy uploads when this release was packaged with that step."""
+        if not self.config.get("denoise_if_needed"):
+            return image, False
+        from food_assistant.ml.quality import denoise_if_needed
+
+        return denoise_if_needed(image)
+
+    def explain(self, image):
+        """Return image quality, whether it was filtered, and a Grad-CAM overlay."""
+        import numpy as np
+        from PIL import Image
+
+        from food_assistant.ml.gradcam import grad_cam
+        from food_assistant.ml.quality import DARK_LIMIT, measure_quality, standardize
+
+        if self.config["model_name"] == "hog_svm":
+            raise AppError("EXPLANATION_UNAVAILABLE", "Mô hình này không hỗ trợ Grad-CAM", 422)
+        quality = measure_quality(standardize(image))
+        cleaned, filtered = self.clean(image)
+        batch = self.transform(cleaned).unsqueeze(0).to(self.device)
+        heat, index, score = grad_cam(self.model, batch)
+        mean, std = (np.array(self.preproc[key]) for key in ("mean", "std"))
+        pixels = np.clip(batch[0].cpu().permute(1, 2, 0).numpy() * std + mean, 0, 1)
+        # Blue to red, without needing a plotting library in the web service.
+        colour = np.stack([np.clip(1.5 - np.abs(4 * heat - c), 0, 1) for c in (3, 2, 1)], 2)
+        overlay = Image.fromarray(np.rint((pixels * 0.6 + colour * 0.4) * 255).astype(np.uint8))
+        return dict(
+            quality=quality,
+            dark=quality["brightness"] < DARK_LIMIT,
+            denoised=filtered,
+            class_key=self.labels["labels"][index]["class_key"],
+            score=score,
+            overlay=overlay,
+        )
+
     def predict(self, image, top_k=3):
         import numpy as np
         import torch
@@ -89,6 +125,7 @@ class Release:
             scores = np.exp(decision - max(decision))
             scores /= scores.sum()
         else:
+            image, _ = self.clean(image)
             with torch.inference_mode():
                 scores = (
                     self.model(self.transform(image).unsqueeze(0).to(self.device))
@@ -140,6 +177,7 @@ class ModelRegistry:
                     "validation_samples",
                     "suggestions",
                     "confident_from",
+                    "explains",
                 )
                 if key in data
             }
