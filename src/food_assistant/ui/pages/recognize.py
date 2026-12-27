@@ -12,7 +12,7 @@ from food_assistant.services.image_service import ImageService
 from food_assistant.ui.client import APIClient, disclaimer, food_label
 from food_assistant.ui.components.image_cropper import render_cropper
 from food_assistant.ui.components.nutrition_editor import render_estimate
-from food_assistant.ui.components.prediction_card import render_predictions
+from food_assistant.ui.components.prediction_card import render_explanation, render_predictions
 from food_assistant.ui.labels import PORTION_LABELS, meal_label, portion_label
 
 
@@ -36,6 +36,7 @@ def render():
         )
         return
     model = st.selectbox("Mô hình", selectors)
+    details = next(m for m in models if (m.get("selector") or m["name"]) == model)
     if model == "mock":
         st.warning(
             "MOCK AI — Kết quả giả lập xác định, không phải nhận diện thực hoặc kết quả thí nghiệm."
@@ -108,15 +109,18 @@ def render():
         st.session_state.pop("confirm_food_checkbox", None)
     if st.button("Phân tích", type="primary"):
         with st.spinner("Đang phân tích ảnh..."):
+            files = {"file": (upload.name, data, upload.type)}
+            options = {"model_name": model, **({"crop_box": json.dumps(box)} if box else {})}
             result = api.request(
                 "POST",
                 "/api/v1/predictions",
-                files={"file": (upload.name, data, upload.type)},
-                data={
-                    "model_name": model,
-                    "top_k": 3,
-                    **({"crop_box": json.dumps(box)} if box else {}),
-                },
+                files=files,
+                data={**options, "top_k": details.get("suggestions", 3)},
+            )
+            st.session_state["recognition_explanation"] = (
+                api.request("POST", "/api/v1/explanations", files=files, data=options)
+                if result and details.get("explains")
+                else None
             )
         if result:
             st.session_state["recognition_result"] = result
@@ -130,20 +134,28 @@ def render():
     st.markdown(
         '<div class="food-section-label">02 · XÁC NHẬN & DINH DƯỠNG</div>', unsafe_allow_html=True
     )
-    render_predictions(result)
+    best = result["predictions"][0]
+    doubtful = best["score"] < details.get("confident_from", 0)
+    render_predictions(result, doubtful)
+    if st.session_state.get("recognition_explanation"):
+        render_explanation(st.session_state["recognition_explanation"])
     by_id = {f["id"]: f for f in foods}
     ids = list(by_id) + ["other"]
     predicted = next(
-        (f["id"] for f in foods if f["dataset_key"] == result["predictions"][0]["class_key"]),
+        (f["id"] for f in foods if f["dataset_key"] == best["class_key"]),
         "other",
     )
     selected = st.selectbox(
         "Xác nhận hoặc sửa món",
         ids,
-        index=ids.index(predicted),
+        index=None if doubtful else ids.index(predicted),
+        placeholder="Chọn món đúng",
         format_func=lambda i: "Món khác / chưa hỗ trợ" if i == "other" else food_label(by_id[i]),
         key="confirmed_food",
     )
+    if selected is None:
+        st.info("Chọn món đúng để xem dinh dưỡng và lưu bữa ăn.")
+        return
     custom = st.text_input("Tên món khác") if selected == "other" else None
     portion = st.selectbox("Khẩu phần", list(PORTION_LABELS), index=1, format_func=portion_label)
     context = (result["prediction_id"], selected, portion)

@@ -1,0 +1,10 @@
+{
+  "release": "data/splits/v4.3-r1",
+  "manifest_sha256": "b9b644aa97b27de198fe2bd357dc27390ec114e071989a9b87c234f09bb05674",
+  "raw": "data/raw/food-101",
+  "run": "artifacts/reports/v43/compare-3-models-v1/v43_efficientnet_b0",
+  "best_sha256": "ca80912446d0f9033731bd5e49607e958845d75f98d11a7730a5a1917d2aad1b",
+  "selection": "Highest validation macro-F1 of three models (0.8474), smallest file; confirmed by the user on 2026-12-26 before any Test scoring",
+  "output": "artifacts/reports/v43/final-test",
+  "rehearsal_tolerance": 0.003
+}

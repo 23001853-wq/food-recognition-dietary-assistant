@@ -1,6 +1,8 @@
 """Local single-user API. No public/multi-user authentication is implied."""
 
+import base64
 import hashlib
+import io
 import json
 import logging
 from datetime import date, datetime, timedelta
@@ -139,6 +141,37 @@ def create_app(settings=None, engine=None):
         service = NutritionService(session)
         return service.estimate(service.lookup(food_id), portion, grams, manual_kcal)
 
+    async def read_image(file, crop_box):
+        """Decode one upload and apply the optional manual crop."""
+        limit = settings.max_upload_mb * 1024 * 1024
+        data = await file.read(limit + 1)
+        await file.close()
+        image = ImageService(limit, settings.max_image_pixels).validate_and_decode(
+            data, file.content_type
+        )
+        if not crop_box:
+            return data, image, None
+        try:
+            box = json.loads(crop_box)
+            return data, CropService.crop(image, box), box
+        except (TypeError, ValueError) as exc:
+            raise AppError("INVALID_CROP", "crop_box phải là JSON [x1,y1,x2,y2]", 422) from exc
+
+    @app.post("/api/v1/explanations")
+    async def explain(
+        file: UploadFile = File(...),
+        model_name: str = Form(settings.default_model),
+        crop_box: str | None = Form(None),
+    ):
+        """Describe image quality and show where the model looked; nothing is stored."""
+        from food_assistant.services.model_registry import ModelRegistry
+
+        _, image, _ = await read_image(file, crop_box)
+        found = ModelRegistry(settings).load(model_name).explain(image)
+        stream = io.BytesIO()
+        found.pop("overlay").save(stream, format="PNG")
+        return {**found, "overlay_png": base64.b64encode(stream.getvalue()).decode()}
+
     @app.post("/api/v1/predictions", response_model=PredictionResult)
     async def predict(
         file: UploadFile = File(...),
@@ -147,19 +180,7 @@ def create_app(settings=None, engine=None):
         crop_box: str | None = Form(None),
         session=Depends(get_session, scope="function"),
     ):
-        limit = settings.max_upload_mb * 1024 * 1024
-        data = await file.read(limit + 1)
-        await file.close()
-        image = ImageService(limit, settings.max_image_pixels).validate_and_decode(
-            data, file.content_type
-        )
-        box = None
-        if crop_box:
-            try:
-                box = json.loads(crop_box)
-                image = CropService.crop(image, box)
-            except (TypeError, ValueError) as exc:
-                raise AppError("INVALID_CROP", "crop_box phải là JSON [x1,y1,x2,y2]", 422) from exc
+        data, image, box = await read_image(file, crop_box)
         result = InferenceService(settings).predict(image, model_name, top_k)
         # Store response metadata for retrieval/meal provenance; raw uploads are opt-in.
         image_path = None

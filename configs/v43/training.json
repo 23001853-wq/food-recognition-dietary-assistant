@@ -1,0 +1,41 @@
+{
+  "release": "data/splits/v4.3-r1",
+  "duplicates": {
+    "human_review_minimum": 0.6,
+    "automatic_threshold": 0.7,
+    "note": "v4.3-r1 follows the human label of every pair >= 0.60. The 0.70 threshold is recommended for new images without review; no pair >= 0.70 crosses splits in v4.3-r1."
+  },
+  "weights_sha256": {
+    "efficientnet_b0": "7f5810bc96def8f7552d5b7e68d53c4786f81167d28291b21c0d90e1fca14934",
+    "mobilenet_v3_large": "8738ca797c879b547d18bbd15da5736ff2557b2036a9af72225393ca61759a04",
+    "resnet50": "0676ba61b6795bbe1773cffd859882e5e297624d384b6993f7c9e683e722fb8a"
+  },
+  "job": {
+    "split_policy": "regrouped",
+    "smoke": false,
+    "pretrained": true,
+    "device": "cuda",
+    "amp": true,
+    "epochs": 12,
+    "patience": 12,
+    "batch": 64,
+    "lr": 0.0003,
+    "workers": 4,
+    "seed": 42,
+    "schedule": "cosine",
+    "label_smoothing": 0.1
+  },
+  "kaggle": {
+    "assets_id": "linhonnh/food-v43-training-assets",
+    "kernel_id": "linhonnh/v43-compare-3-models",
+    "raw_id": "dansbecker/food-101",
+    "weights_id": "linhonnh/pretrained",
+    "accelerator": "NvidiaTeslaT4",
+    "enable_internet": true
+  },
+  "models": [
+    "efficientnet_b0",
+    "mobilenet_v3_large",
+    "resnet50"
+  ]
+}

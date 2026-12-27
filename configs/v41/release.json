@@ -1,0 +1,11 @@
+{
+  "version": "v4.1-r1",
+  "source": "artifacts/reports/v41/manifest-auto-v2",
+  "inventory": "artifacts/reports/v41/1234587450a274caed82c813cbf0104a1d504005250300151c210d60624330a5",
+  "target": "data/splits/v4.1-r1",
+  "allowed_exclusions": [
+    "exact_pixel_same_label_duplicate",
+    "exact_pixel_cross_label_requires_label_review",
+    "official_test_checksum_overlap"
+  ]
+}

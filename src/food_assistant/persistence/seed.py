@@ -38,12 +38,11 @@ VI_NAMES = {
 }
 
 
-def seed(session):
+def seed(session, catalog_dir=None, labels_path=None):
     if session.get(User, DEMO_USER_ID) is None:
         session.add(User(id=DEMO_USER_ID, display_name="Local demo"))
-    config = json.loads(
-        (PROJECT_ROOT / "data/nutrition/label_catalog.json").read_text(encoding="utf-8")
-    )
+    labels_path = labels_path or PROJECT_ROOT / "data/nutrition/label_catalog.json"
+    config = json.loads(labels_path.read_text(encoding="utf-8"))
     for label in config["labels"]:
         key = label["class_key"]
         if session.scalar(select(FoodClass).where(FoodClass.dataset_key == key)) is None:
@@ -56,7 +55,7 @@ def seed(session):
                 )
             )
     session.flush()
-    return seed_nutrition(session)
+    return seed_nutrition(session, catalog_dir)
 
 
 def seed_nutrition(session, catalog_dir=None):

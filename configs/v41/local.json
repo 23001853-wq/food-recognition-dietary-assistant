@@ -1,0 +1,17 @@
+{
+  "raw": "data/raw/food-101",
+  "v3": "data/splits/v3",
+  "output": "artifacts/reports/v41",
+  "classes": 101,
+  "train_per_class": 750,
+  "test_per_class": 250,
+  "workers": 6,
+  "shard": 500,
+  "dark": 10,
+  "bright": 245,
+  "seed": 42,
+  "side": 320,
+  "batch": 16,
+  "k": 5,
+  "dim": 512
+}
